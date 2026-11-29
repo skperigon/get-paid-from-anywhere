@@ -1,7 +1,7 @@
 ---
 order: 39
 idea: 44
-status: ready
+status: published
 path: "guides/us-bank-account-without-us-address"
 title: "US business bank account without a US address (checked 2026-11-27)"
 h1: "US business bank account without a US address"
