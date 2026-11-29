@@ -85,6 +85,12 @@
           "value": "Standard payouts on a rolling, weekly or monthly schedule are free. Instant Payouts cost 1.5% of volume, minimum 50 cents",
           "source": "https://stripe.com/pricing",
           "checkedOn": "2026-11-17"
+        },
+        {
+          "label": "Canada",
+          "value": "Canada is a supported Stripe country (not Extended network). Domestic card pricing 2.9% + CA$0.30 per successful transaction, plus 0.8% for international cards and 2% if currency conversion is required.",
+          "source": "https://stripe.com/en-ca/pricing",
+          "checkedOn": "2026-11-28"
         }
       ],
       "sellerCountries": {
@@ -1088,6 +1094,12 @@
           "value": "The registered address can be a registration agency or attorney. The trading address must be a physical place of business, such as an office or coworking space; PO boxes, registration agencies, mail forwarding services and similar virtual addresses are not accepted. Whether the trading address can be outside the US is not stated on that page (unknown).",
           "source": "https://wise.com/us/blog/wise-business-account-requirements-us",
           "checkedOn": "2026-11-27"
+        },
+        {
+          "label": "Canadian business pricing",
+          "value": "On Wise's Canada site: registration free; account details to receive in 22 currencies 55 CAD; receiving a USD wire or Swift payment 6.11 USD fixed per payment; domestic CAD transfers in free.",
+          "source": "https://wise.com/ca/pricing/business",
+          "checkedOn": "2026-11-28"
         }
       ],
       "sellerCountries": {
@@ -1395,13 +1407,13 @@
           "label": "Prohibited countries",
           "value": "Based on residence, not citizenship. Sanctioned: Cuba, Iran, North Korea and Russian-occupied regions of Ukraine. 48 more prohibited countries, including Bangladesh, Croatia, Indonesia, Latvia, Nepal, Nigeria, Pakistan, the Philippines, Ukraine and Vietnam. Also applies to businesses that operate or do business in those countries. Citizens of a listed country who reside elsewhere may still be eligible after review.",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
-          "checkedOn": "2026-11-25"
+          "checkedOn": "2026-11-28"
         },
         {
           "label": "International founders",
           "value": "Supports US-registered companies with founders living outside the US. Requires existing or planned US operations. Principal place of business may be US or international; registered agent, P.O. box and UPS Store addresses are not accepted.",
           "source": "https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account",
-          "checkedOn": "2026-11-26"
+          "checkedOn": "2026-11-28"
         },
         {
           "label": "Monthly fee",
@@ -1413,37 +1425,49 @@
           "label": "International wires",
           "value": "USD international wires free on the published plans. Non-USD wires carry a 1% currency exchange fee.",
           "source": "https://mercury.com/pricing",
-          "checkedOn": "2026-11-25"
+          "checkedOn": "2026-11-28"
         },
         {
           "label": "Banking partners",
           "value": "Choice Financial Group and Column N.A., Members FDIC. Mercury is a fintech company, not an FDIC-insured bank.",
           "source": "https://mercury.com/pricing",
-          "checkedOn": "2026-11-25"
+          "checkedOn": "2026-11-28"
         },
         {
           "label": "Documents",
           "value": "State-filed formation document; IRS EIN document (CP575, 147c or returned SS-4, or an IRS EIN confirmation screenshot temporarily); ID for each 25%+ owner and one person with operating control. International applicants may provide a passport. You can apply with a completed SS-4 and provide the official EIN within 90 days of approval.",
           "source": "https://support.mercury.com/hc/en-us/articles/28770957425172-Gathering-your-documents",
-          "checkedOn": "2026-11-26"
+          "checkedOn": "2026-11-28"
         },
         {
           "label": "Address rules",
           "value": "Legal address must be a physical US address, not a P.O. box. Physical address can be a verifiable residential or international address; P.O. boxes, virtual addresses, mail centers and registered agent addresses are not accepted. Each beneficial owner gives the physical address where they live.",
           "source": "https://support.mercury.com/hc/en-us/articles/28769699533588-Company-address-requirements",
-          "checkedOn": "2026-11-25"
+          "checkedOn": "2026-11-28"
         },
         {
           "label": "Prohibited industries",
           "value": "Money services businesses and crypto exchanges, adult entertainment, cannabis, internet gambling, and trusts. Accounts hold fiat currency only.",
           "source": "https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account",
-          "checkedOn": "2026-11-25"
+          "checkedOn": "2026-11-28"
         },
         {
           "label": "Receiving non-USD wires",
           "value": "USD accounts only. Receives international wires in 139 non-USD currencies, converted to USD on arrival. Column N.A. converts at the mid-market rate; Choice Financial Group uses intermediary banks that typically add a 2% to 3% markup. Mercury fee for receiving international wires: unknown (not listed on the pricing page).",
           "source": "https://support.mercury.com/hc/en-us/articles/34750478414740-Receiving-non-USD-payments",
-          "checkedOn": "2026-11-25"
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "label": "Sending non-USD wires",
+          "value": "Outgoing international wires can be converted from USD to 40+ currencies, including CAD, EUR and GBP, for a 1% currency conversion fee at the mid-market rate on business days. Currencies not listed must be sent in USD.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28772836414228-Sending-non-USD-international-wires",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "label": "Founders in Canada",
+          "value": "Canada is not on Mercury's prohibited countries list. The company must still be formed and registered in the US or a US territory; a Canadian-only company does not qualify.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-11-28"
         }
       ],
       "sellerCountries": {
