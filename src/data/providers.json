@@ -91,6 +91,12 @@
           "value": "Canada is a supported Stripe country (not Extended network). Domestic card pricing 2.9% + CA$0.30 per successful transaction, plus 0.8% for international cards and 2% if currency conversion is required.",
           "source": "https://stripe.com/en-ca/pricing",
           "checkedOn": "2026-11-28"
+        },
+        {
+          "label": "Businesses outside supported countries",
+          "value": "Stripe's global page offers Stripe Treasury with stablecoins, accessible from the USA and 100+ other countries, and says payments are not supported yet. It also points to Stripe Atlas to form a US company.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-11-29"
         }
       ],
       "sellerCountries": {
@@ -116,7 +122,7 @@
           "status": "not-listed",
           "note": "Bangladesh is not on Stripe's global availability list.",
           "source": "https://stripe.com/global",
-          "checkedOn": "2026-11-17"
+          "checkedOn": "2026-11-29"
         },
         "brazil": {
           "status": "listed",
@@ -190,15 +196,15 @@
       "facts": [
         {
           "label": "Setup fee",
-          "value": "$500 one-time. Stripe says this includes government fees, next-day expedited processing and the first year of registered agent service.",
+          "value": "$500 one-time. Stripe says this includes Delaware filing fees, next-day incorporation and the first year of registered agent service.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-11-10"
+          "checkedOn": "2026-11-29"
         },
         {
           "label": "Registered agent after year one",
-          "value": "$100 per year, renews automatically",
+          "value": "$100 per year after the first year.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-11-09"
+          "checkedOn": "2026-11-29"
         },
         {
           "label": "State",
@@ -210,7 +216,13 @@
           "label": "Non-US founders",
           "value": "Stripe says you can apply from almost anywhere. Its terms exclude founders and business activity in Cuba, Iran, North Korea, Syria and the Crimean region of Ukraine.",
           "source": "https://stripe.com/legal/atlas",
-          "checkedOn": "2026-11-09"
+          "checkedOn": "2026-11-29"
+        },
+        {
+          "label": "EIN timing",
+          "value": "One to two business days with a US Social Security number, US company address and US phone number. Without all three, it can take several weeks.",
+          "source": "https://stripe.com/atlas",
+          "checkedOn": "2026-11-29"
         }
       ],
       "sellerCountries": {
@@ -230,9 +242,10 @@
           "source": "https://paystack.com/stripe/nigeria"
         },
         "bangladesh": {
-          "status": "unknown",
-          "note": "Founder country eligibility was not verified.",
-          "source": "https://stripe.com/atlas"
+          "status": "not-excluded",
+          "note": "Stripe says founders from anywhere in the world can use Atlas. Bangladesh is not among the prohibited jurisdictions in the Atlas terms (Cuba, Iran, North Korea, Syria, Crimea). Stripe still reviews the company before it can take payments.",
+          "source": "https://stripe.com/legal/atlas",
+          "checkedOn": "2026-11-29"
         },
         "brazil": {
           "status": "unknown",
@@ -345,7 +358,7 @@
           "status": "not-excluded",
           "note": "Bangladesh is not on Paddle's unsupported list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-11-29"
         },
         "brazil": {
           "status": "not-excluded",
@@ -705,7 +718,7 @@
           "status": "listed",
           "note": "Bangladesh is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-11-29"
         },
         "brazil": {
           "status": "not-listed",
@@ -885,7 +898,7 @@
           "status": "grandfathered-only",
           "note": "Existing merchants from before March 23, 2026 are kept. New Bangladeshi merchants are not eligible.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-11-29"
         },
         "brazil": {
           "status": "listed",
@@ -1063,7 +1076,7 @@
           "label": "USD account details",
           "value": "Available when your address is in an eligible country. Unavailable for addresses in a published list that includes Bangladesh, Nigeria, Pakistan, Serbia, Sri Lanka, Türkiye, the UAE, Ukraine and Nevada, among others. Wise Business cannot get USD details if the US business has an address in Bangladesh, Cameroon, China, Nigeria or Pakistan, or the personal profile has an address in those countries or Ukraine.",
           "source": "https://wise.com/help/articles/2810318/can-i-get-usd-account-details",
-          "checkedOn": "2026-11-26"
+          "checkedOn": "2026-11-29"
         },
         {
           "label": "Setup fee",
@@ -1125,7 +1138,7 @@
           "status": "not-excluded",
           "note": "Bangladesh is not on Wise's unsupported list. Wise confirms business support during sign-up.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-11-05"
+          "checkedOn": "2026-11-29"
         },
         "brazil": {
           "status": "conditional",
@@ -1331,7 +1344,7 @@
           "status": "not-listed",
           "note": "Bangladesh is not on Airwallex's eligible list. A US-registered company is eligible.",
           "source": "https://help.airwallex.com/hc/en-gb/articles/4408591334937-Eligible-Countries-and-Territories",
-          "checkedOn": "2026-11-05"
+          "checkedOn": "2026-11-29"
         },
         "brazil": {
           "status": "listed",
@@ -1493,7 +1506,7 @@
           "status": "prohibited",
           "note": "Bangladesh is on Mercury's prohibited list (by residence).",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
-          "checkedOn": "2026-11-25"
+          "checkedOn": "2026-11-29"
         },
         "brazil": {
           "status": "not-excluded",
@@ -1766,7 +1779,7 @@
           "status": "not-excluded",
           "note": "Bangladesh is not on Relay's prohibited countries list. Relay still requires a US-registered business with US operating presence and a physical US address for beneficial owners.",
           "source": "https://relayfi.com/hc/en-us/articles/10239600121748-Prohibited-Countries/",
-          "checkedOn": "2026-11-05"
+          "checkedOn": "2026-11-29"
         },
         "brazil": {
           "status": "not-excluded",
