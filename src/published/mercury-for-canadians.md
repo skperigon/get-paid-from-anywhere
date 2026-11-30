@@ -1,7 +1,7 @@
 ---
 order: 40
 idea: 45
-status: ready
+status: published
 path: "guides/mercury-for-canadians"
 title: "Mercury for Canadians: can you open an account? (checked 2026-11-28)"
 h1: "Mercury for Canadians"
