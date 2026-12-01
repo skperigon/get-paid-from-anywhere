@@ -54,7 +54,13 @@
           "label": "Managed Payments eligibility",
           "value": "Stripe merchant of record product for digital goods: software, video games, digital media, online courses and training, and electronically supplied services. Products must be fully automated; live 1-1 coaching does not qualify. Physical goods, professional services and live events are not supported. Business must be based in US, Canada, listed European countries, Australia, Hong Kong, Japan or Singapore. Direct integrations only; Connect platforms and Express accounts are not supported. Customers in China, Cuba, Iran, Kosovo, North Korea, Russia, Syria, Ascension Island and Tristan da Cunha are restricted.",
           "source": "https://docs.stripe.com/payments/managed-payments/eligibility",
-          "checkedOn": "2026-11-19"
+          "checkedOn": "2026-11-30"
+        },
+        {
+          "label": "Managed Payments and services",
+          "value": "Professional services such as consulting, marketing, design, development or tech support are not supported by Managed Payments. Products with human intervention, such as live 1-1 coaching, do not qualify.",
+          "source": "https://docs.stripe.com/payments/managed-payments/eligibility",
+          "checkedOn": "2026-11-30"
         },
         {
           "label": "International cards (US pricing page)",
@@ -66,13 +72,19 @@
           "label": "Managed Payments fee (US pricing page)",
           "value": "3.5% per successful Managed Payments transaction, in addition to Payments fees",
           "source": "https://stripe.com/pricing",
-          "checkedOn": "2026-11-17"
+          "checkedOn": "2026-11-30"
         },
         {
           "label": "Billing fee (US pricing page)",
           "value": "Pay as you go: 0.7% of Billing volume. Pay monthly plans start at $620 per month on a 1-year contract",
           "source": "https://stripe.com/pricing",
           "checkedOn": "2026-11-17"
+        },
+        {
+          "label": "Invoicing fee (US pricing page)",
+          "value": "Invoicing Starter: 0.4% per paid invoice.",
+          "source": "https://stripe.com/pricing",
+          "checkedOn": "2026-11-30"
         },
         {
           "label": "Stripe Tax (US pricing page)",
@@ -302,7 +314,13 @@
           "label": "Product rules",
           "value": "Built for software companies, including B2B SaaS, consumer software and games. Prohibits physical products, human services unrelated to software, and a long list of forbidden categories on the AUP page (last updated 13 April 2026 on that page).",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle",
-          "checkedOn": "2026-11-07"
+          "checkedOn": "2026-11-30"
+        },
+        {
+          "label": "Services",
+          "value": "Human services not related to a software offering are prohibited, for example pure consulting or advisory services, legal advice, coaching, IT services and access to a community of experts. Technical support services are a restricted category.",
+          "source": "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle",
+          "checkedOn": "2026-11-30"
         },
         {
           "label": "Digital products",
@@ -644,7 +662,7 @@
           "label": "Fees",
           "value": "Starter (free): 5% + 50 cents. Pro ($20/month): 3.8% + 40 cents. Growth ($100/month): 3.6% + 35 cents. Scale ($400/month): 3.4% + 30 cents. International cards +1.5%.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-11-30"
         },
         {
           "label": "Dispute fee",
@@ -674,7 +692,13 @@
           "label": "Product rules",
           "value": "Accepts Software and SaaS; digital products including templates, eBooks, PDFs, code, icons, fonts, design assets, photos, videos, audio and similar assets; and premium content and access including Discord or GitHub access, courses and subscription content. eBooks also appear on the restricted list that needs closer review. Not designed for primary human services or physical goods. Long prohibited and restricted lists on the acceptable use policy (effective October 1, 2026 on that page).",
           "source": "https://polar.sh/docs/merchant-of-record/acceptable-use",
-          "checkedOn": "2026-11-18"
+          "checkedOn": "2026-11-30"
+        },
+        {
+          "label": "Services",
+          "value": "Human services are a prohibited category in the acceptable use policy effective October 1, 2026. Polar says it is not designed for a company whose primary offering is human services.",
+          "source": "https://polar.sh/docs/merchant-of-record/acceptable-use",
+          "checkedOn": "2026-11-30"
         },
         {
           "label": "Withdrawals",
@@ -848,7 +872,13 @@
           "label": "Product rules",
           "value": "Welcomes SaaS and AI products, digital goods, and templates, plugins and apps. E-books and written digital publications (guides, playbooks, reports or downloadable written content) often require extra review. Courses are not named as a welcomed or prohibited category. Prohibits manual digital services where most value is human labour (custom design, development, coaching, freelancing or consulting), physical goods, and many other categories on the merchant acceptance policy. Also excluded: games and in-game items, and hosting, servers and infrastructure services.",
           "source": "https://docs.dodopayments.com/miscellaneous/merchant-acceptance",
-          "checkedOn": "2026-11-17"
+          "checkedOn": "2026-11-30"
+        },
+        {
+          "label": "Services",
+          "value": "Manual digital services are not supported: custom design, development, coaching, freelancing or consulting. In-person services and licensed professional services (legal, accounting, medical) are also excluded. Productised services (a fixed digital product delivered the same way to every buyer, with no customised or consultative work) may be approved after review.",
+          "source": "https://docs.dodopayments.com/miscellaneous/merchant-acceptance",
+          "checkedOn": "2026-11-30"
         },
         {
           "label": "AI products",
