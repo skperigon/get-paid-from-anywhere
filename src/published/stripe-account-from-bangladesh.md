@@ -1,7 +1,7 @@
 ---
 order: 41
 idea: 46
-status: ready
+status: published
 path: "guides/stripe-account-from-bangladesh"
 title: "Can you open a Stripe account from Bangladesh? (checked 2026-11-29)"
 h1: "Stripe account from Bangladesh"
