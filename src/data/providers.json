@@ -1143,6 +1143,12 @@
           "value": "On Wise's Canada site: registration free; account details to receive in 22 currencies 55 CAD; receiving a USD wire or Swift payment 6.11 USD fixed per payment; domestic CAD transfers in free.",
           "source": "https://wise.com/ca/pricing/business",
           "checkedOn": "2026-11-28"
+        },
+        {
+          "label": "US business pricing",
+          "value": "On Wise US business pricing: registration free; holding money free; account details to receive in 22 currencies 31 USD; receiving domestic (non-wire) payments free; receiving USD wire or Swift payments 6.11 USD each; sending and converting from 0.23% depending on currency.",
+          "source": "https://wise.com/us/pricing/business",
+          "checkedOn": "2026-12-01"
         }
       ],
       "sellerCountries": {
@@ -1334,9 +1340,9 @@
         },
         {
           "label": "Fees",
-          "value": "unknown",
-          "source": "https://www.airwallex.com/",
-          "checkedOn": "2026-11-05"
+          "value": "US Explore plan $0 per user a month (up to 10 free spend users), Grow $12 per user a month plus a platform fee, charged per legal entity. No setup fee, no monthly maintenance fee and no minimum balance on the business account. FX 0.5% above interbank for major currencies, 1% for others. Swift transfers $15 to $25 each. Fees for receiving money are not listed on the pricing page (unknown).",
+          "source": "https://www.airwallex.com/us/pricing",
+          "checkedOn": "2026-12-01"
         },
         {
           "label": "SSN or ITIN",
@@ -1460,15 +1466,15 @@
         },
         {
           "label": "Monthly fee",
-          "value": "$0 base plan. Mercury Plus is $35 per month, or $29.90 per month with annual pricing. Mercury Pro is $350 per month, or $299 per month with annual pricing.",
+          "value": "$0 base plan with no minimum balance, overdraft fees or account opening fees. Mercury Plus is $35 per month, or $29.90 per month with annual pricing. Mercury Pro is $350 per month, or $299 per month with annual pricing.",
           "source": "https://mercury.com/pricing",
-          "checkedOn": "2026-11-25"
+          "checkedOn": "2026-12-01"
         },
         {
           "label": "International wires",
-          "value": "USD international wires free on the published plans. Non-USD wires carry a 1% currency exchange fee.",
+          "value": "USD international wires free to send (SHA), or a flat $15 with OUR so Mercury covers intermediary fees. Non-USD wires carry a 1% currency exchange fee. Non-USD card transactions carry a 3% currency exchange fee. ACH and domestic wires free to send and receive.",
           "source": "https://mercury.com/pricing",
-          "checkedOn": "2026-11-28"
+          "checkedOn": "2026-12-01"
         },
         {
           "label": "Banking partners",
@@ -1784,6 +1790,12 @@
           "value": "A registered agent address can be the legal address, including for non-US residents, but not the operating address or a personal address. The operating address can be a home address (domestic or international) or a physical office; registered agent addresses, PO boxes, virtual mailboxes and mailbox rental services are not accepted. Every owner gives a verifiable personal residential address. The required-documents page separately lists a physical US address for every beneficial owner, so whether a non-US home address is enough is unknown.",
           "source": "https://relayfi.com/hc/en-us/articles/23792837830676-Using-a-Registered-Agent-Address-and-Operating-Address-for-Your-Business/",
           "checkedOn": "2026-11-27"
+        },
+        {
+          "label": "Pricing",
+          "value": "Starter $0 a month, Grow $30 a month, Scale $90 a month (limited-time discount from $120). No minimum balance and no overdraft fees. Receiving ACH, domestic wires and international wires $0 on all plans. Outgoing domestic wires $8 on Starter, $5 on Grow and Scale. Outgoing Swift international wires $25, $22 or $20 by plan; local-network international wires $5, $3 or $1.50. Same-day ACH $1 on Starter. Currency exchange as little as 1%.",
+          "source": "https://relayfi.com/pricing",
+          "checkedOn": "2026-12-01"
         }
       ],
       "sellerCountries": {
