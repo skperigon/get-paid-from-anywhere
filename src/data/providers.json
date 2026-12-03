@@ -522,7 +522,7 @@
         },
         {
           "label": "Unsupported buyer countries",
-          "value": "Lemon Squeezy accepts purchases from all countries except: Central African Republic, Cuba, Democratic People’s Republic of Korea, Democratic Republic of the Congo, Eritrea, Guinea-Bissau, Iran, Iraq, Lebanon, Libya, Mali, North Korea, Russian Federation, Somalia, South Sudan, Sudan, Syrian Arab Republic and Yemen.",
+          "value": "Lemon Squeezy accepts purchases from all countries except: Central African Republic, Cuba, Democratic People\u2019s Republic of Korea, Democratic Republic of the Congo, Eritrea, Guinea-Bissau, Iran, Iraq, Lebanon, Libya, Mali, North Korea, Russian Federation, Somalia, South Sudan, Sudan, Syrian Arab Republic and Yemen.",
           "source": "https://docs.lemonsqueezy.com/help/getting-started/supported-countries",
           "checkedOn": "2026-11-04"
         },
@@ -1104,7 +1104,7 @@
         },
         {
           "label": "USD account details",
-          "value": "Available when your address is in an eligible country. Unavailable for addresses in a published list that includes Bangladesh, Nigeria, Pakistan, Serbia, Sri Lanka, Türkiye, the UAE, Ukraine and Nevada, among others. Wise Business cannot get USD details if the US business has an address in Bangladesh, Cameroon, China, Nigeria or Pakistan, or the personal profile has an address in those countries or Ukraine.",
+          "value": "Available when your address is in an eligible country. Unavailable for addresses in a published list that includes Bangladesh, Nigeria, Pakistan, Serbia, Sri Lanka, T\u00fcrkiye, the UAE, Ukraine and Nevada, among others. Wise Business cannot get USD details if the US business has an address in Bangladesh, Cameroon, China, Nigeria or Pakistan, or the personal profile has an address in those countries or Ukraine.",
           "source": "https://wise.com/help/articles/2810318/can-i-get-usd-account-details",
           "checkedOn": "2026-11-29"
         },
@@ -1737,6 +1737,88 @@
           "value": "Commercial business address with a unique suite number. $49 per year with 15 scans, or $99 per year with 20 scans and an office lease. Registered agent service includes 10 free scans a year of non-state mail.",
           "source": "https://www.northwestregisteredagent.com/mail-forwarding",
           "checkedOn": "2026-11-27"
+        }
+      ],
+      "sellerCountries": {}
+    },
+    {
+      "slug": "zenbusiness",
+      "name": "ZenBusiness",
+      "category": "US company formation",
+      "website": "https://www.zenbusiness.com/",
+      "affiliateUrl": "https://www.zenbusiness.com/",
+      "summary": "US LLC formation with Starter, Pro and Premium packages. Accepts non-US citizens.",
+      "merchantOfRecord": {
+        "value": "No",
+        "note": "Formation service.",
+        "source": "https://www.zenbusiness.com/pricing-formation-plans/",
+        "checkedOn": "2026-12-03"
+      },
+      "facts": [
+        {
+          "label": "Starter package",
+          "value": "$0 plus state fees, one time, and does not renew. Includes name search, articles filing, dashboard access, a 100% accuracy guarantee, a free first year of Worry-Free Compliance (then $199 a year if you keep it), lifetime support and Velo AI guidance. Processing is 7-10 business days, with a $79 option to upgrade to 1-day processing.",
+          "source": "https://www.zenbusiness.com/pricing-formation-plans/",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "label": "Pro and Premium packages",
+          "value": "Pro is $199 plus state fees, then renews at $199 a year. It includes everything in Starter plus 1-day processing, an operating agreement template, an EIN, the logo builder kit and a business insurance quote. Premium is $299 plus state fees, then renews at $299 a year, and adds a domain with privacy, business email, the business documents library, Advanced Compliance Protection and a business advisor consultation.",
+          "source": "https://www.zenbusiness.com/pricing-formation-plans/",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "label": "Registered agent and EIN add-ons",
+          "value": "The comparison table lists registered agent service at $199 a year on every package. The same page's FAQ says the first year is $99, then $199 a year, and that registered agent service and the $149 EIN and business documents bundle are billed after the LLC is approved, not at checkout. A standalone EIN is listed at $99.",
+          "source": "https://www.zenbusiness.com/pricing-formation-plans/",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "label": "Non-US founders",
+          "value": "ZenBusiness says non-US citizens can form and own a US LLC, including foreign individuals and companies, and that you do not need a visa or a particular immigration status to form or own one.",
+          "source": "https://www.zenbusiness.com/llc-for-non-us-residents/",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "sellerCountries": {}
+    },
+    {
+      "slug": "bizee",
+      "name": "Bizee",
+      "category": "US company formation",
+      "website": "https://www.bizee.com/",
+      "affiliateUrl": "https://www.bizee.com/",
+      "summary": "US LLC, C Corp, S Corp and nonprofit formation. Formerly Incfile. Accepts non-US residents.",
+      "merchantOfRecord": {
+        "value": "No",
+        "note": "Formation service.",
+        "source": "https://www.bizee.com/llc",
+        "checkedOn": "2026-12-03"
+      },
+      "facts": [
+        {
+          "label": "Formation packages",
+          "value": "Basic $0 plus state fee, Standard $199 plus state fee, Premium $299 plus state fee. Each is a one-time payment. Each package is eligible for one free year of registered agent service.",
+          "source": "https://www.bizee.com/llc",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "label": "Registered agent renewal",
+          "value": "Standalone registered agent service is $149 a year. When you form a business through Bizee, the first year is included and the service renews at $149 a year at the current rate.",
+          "source": "https://bizee.com/business-management/registered-agent",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "label": "EIN service",
+          "value": "Bizee offers an EIN / tax ID filing service at $70.",
+          "source": "https://bizee.com/ein",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "label": "Non-US founders",
+          "value": "Bizee says a non-US resident can own a US LLC alone or with other members, and so can a foreign company. You do not need an SSN or ITIN to get the LLC's EIN: on Form SS-4 the responsible party enters \"foreign\" on line 7b if they do not have and cannot get an SSN or ITIN. Bizee also says it can get the EIN for you.",
+          "source": "https://bizee.com/llc-guides/can-non-us-residents-be-llc-members",
+          "checkedOn": "2026-12-03"
         }
       ],
       "sellerCountries": {}

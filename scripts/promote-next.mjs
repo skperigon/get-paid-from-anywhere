@@ -14,6 +14,8 @@ const DRAFTS = path.join(ROOT, 'drafts');
 const PUBLISHED = path.join(ROOT, 'src', 'published');
 const MAX_AGE_DAYS = 30;
 const dryRun = process.argv.includes('--dry-run');
+const maxArg = process.argv.find((a) => a.startsWith('--max='));
+const MAX_PROMOTE = Math.max(1, Number(maxArg ? maxArg.slice(6) : 1) || 1);
 
 function frontmatter(text) {
   const m = text.match(/^---\n([\s\S]*?)\n---/);
@@ -41,33 +43,32 @@ const ready = drafts.filter((d) => d.fm.status === 'ready');
 if (!ready.length) {
   console.log(`No ready drafts. ${drafts.length} planned drafts remain. Nothing promoted.`);
   setOutput('promoted', '');
+  setOutput('commit_message', '');
   process.exit(0);
 }
 
-const d = ready[0];
-const problems = [];
-if (!d.fm.path) problems.push('missing path');
-if (!d.fm.title || !d.fm.description) problems.push('missing title or description');
-if (!d.fm._hasSources) problems.push('missing sources list');
-if (!d.fm.checkedOn) problems.push('missing checkedOn');
-else {
-  const age = (Date.now() - Date.parse(d.fm.checkedOn)) / 86400000;
-  if (Number.isNaN(age) || age > MAX_AGE_DAYS) problems.push(`checkedOn ${d.fm.checkedOn} is older than ${MAX_AGE_DAYS} days; recheck facts first`);
-}
-if (d.text.includes('\u2014')) problems.push('contains an em dash');
-if (/\bPLANNED\b/.test(d.text)) problems.push('still contains PLANNED placeholder');
-const existing = fs.existsSync(PUBLISHED) ? fs.readdirSync(PUBLISHED) : [];
-for (const f of existing) {
-  const fm = frontmatter(fs.readFileSync(path.join(PUBLISHED, f), 'utf8'));
-  if (fm.path === d.fm.path) problems.push(`path ${d.fm.path} already published in ${f}`);
-}
-if (problems.length) {
-  console.error(`Refusing to promote ${d.f}:\n - ${problems.join('\n - ')}`);
-  process.exit(1);
+function problemsOf(d, existing, promotedPaths) {
+  const problems = [];
+  if (!d.fm.path) problems.push('missing path');
+  if (!d.fm.title || !d.fm.description) problems.push('missing title or description');
+  if (!d.fm._hasSources) problems.push('missing sources list');
+  if (!d.fm.checkedOn) problems.push('missing checkedOn');
+  else {
+    const age = (Date.now() - Date.parse(d.fm.checkedOn)) / 86400000;
+    if (Number.isNaN(age) || age > MAX_AGE_DAYS) problems.push(`checkedOn ${d.fm.checkedOn} is older than ${MAX_AGE_DAYS} days; recheck facts first`);
+  }
+  if (d.text.includes('\u2014')) problems.push('contains an em dash');
+  if (/\bPLANNED\b/.test(d.text)) problems.push('still contains PLANNED placeholder');
+  for (const f of existing) {
+    const fm = frontmatter(fs.readFileSync(path.join(PUBLISHED, f), 'utf8'));
+    if (fm.path === d.fm.path) problems.push(`path ${d.fm.path} already published in ${f}`);
+  }
+  if (promotedPaths.includes(d.fm.path)) problems.push(`path ${d.fm.path} already promoted in this run`);
+  return problems;
 }
 
 // Internal links to pages that are not live yet (shown as plain text until they publish).
-function liveRoutes() {
+function liveRoutes(existing, extraPaths) {
   const routes = new Set(['']);
   const pagesDir = path.join(ROOT, 'src', 'pages');
   for (const e of fs.readdirSync(pagesDir, { withFileTypes: true })) {
@@ -81,28 +82,51 @@ function liveRoutes() {
     const fm = frontmatter(fs.readFileSync(path.join(PUBLISHED, f), 'utf8'));
     if (fm.path) routes.add(fm.path);
   }
-  routes.add(d.fm.path);
+  for (const p of extraPaths) routes.add(p);
   return routes;
 }
-const live = liveRoutes();
-const pending = [...new Set([...d.text.matchAll(/\]\((\/[^)\s#?]*)[^)]*\)/g)].map((m) => m[1]))]
-  .filter((href) => !live.has(href.replace(/^\/+|\/+$/g, '')));
-if (pending.length) {
-  console.log(`Note: ${d.f} links to ${pending.length} page(s) not live yet; they will show as plain text until published:`);
-  pending.forEach((h) => {
-    const queued = drafts.find((x) => x.fm.path === h.replace(/^\/+|\/+$/g, ''));
-    console.log(`  - ${h} ${queued ? `(queued: ${queued.f}, status ${queued.fm.status})` : '(no draft for this path)'}`);
-  });
+
+function notePending(d, existing, extraPaths) {
+  const live = liveRoutes(existing, extraPaths);
+  const pending = [...new Set([...d.text.matchAll(/\]\((\/[^)\s#?]*)[^)]*\)/g)].map((m) => m[1]))]
+    .filter((href) => !live.has(href.replace(/^\/+|\/+$/g, '')));
+  if (pending.length) {
+    console.log(`Note: ${d.f} links to ${pending.length} page(s) not live yet; they will show as plain text until published:`);
+    pending.forEach((h) => {
+      const queued = drafts.find((x) => x.fm.path === h.replace(/^\/+|\/+$/g, ''));
+      console.log(`  - ${h} ${queued ? `(queued: ${queued.f}, status ${queued.fm.status})` : '(no draft for this path)'}`);
+    });
+  }
 }
 
-const target = path.join(PUBLISHED, d.f.replace(/^\d+-/, ''));
-if (dryRun) {
-  console.log(`[dry run] Would promote ${d.f} -> ${path.relative(ROOT, target)} (/${d.fm.path}/)`);
-} else {
-  fs.mkdirSync(PUBLISHED, { recursive: true });
-  const text = d.text.replace(/\nstatus: ready\n/, '\nstatus: published\n');
-  fs.writeFileSync(target, text);
-  fs.unlinkSync(path.join(DRAFTS, d.f));
-  console.log(`Promoted ${d.f} -> ${path.relative(ROOT, target)} (/${d.fm.path}/)`);
+const existing = fs.existsSync(PUBLISHED) ? fs.readdirSync(PUBLISHED) : [];
+const promoted = [];
+for (const d of ready.slice(0, MAX_PROMOTE)) {
+  const problems = problemsOf(d, existing, promoted.map((x) => x.path));
+  if (problems.length) {
+    if (promoted.length) {
+      console.error(`Stopping after ${promoted.length} promotion(s). Refusing ${d.f}:\n - ${problems.join('\n - ')}`);
+      break;
+    }
+    console.error(`Refusing to promote ${d.f}:\n - ${problems.join('\n - ')}`);
+    process.exit(1);
+  }
+  notePending(d, existing, [...promoted.map((x) => x.path), d.fm.path]);
+  const target = path.join(PUBLISHED, d.f.replace(/^\d+-/, ''));
+  if (dryRun) {
+    console.log(`[dry run] Would promote ${d.f} -> ${path.relative(ROOT, target)} (/${d.fm.path}/)`);
+  } else {
+    fs.mkdirSync(PUBLISHED, { recursive: true });
+    const text = d.text.replace(/\nstatus: ready\n/, '\nstatus: published\n');
+    fs.writeFileSync(target, text);
+    fs.unlinkSync(path.join(DRAFTS, d.f));
+    console.log(`Promoted ${d.f} -> ${path.relative(ROOT, target)} (/${d.fm.path}/)`);
+    existing.push(path.basename(target));
+  }
+  promoted.push({ file: d.f, path: d.fm.path });
 }
-setOutput('promoted', d.fm.path);
+
+const paths = promoted.map((x) => x.path);
+setOutput('promoted', paths.join(' '));
+setOutput('commit_message', paths.length ? `Publish ${paths.map((p) => `/${p}/`).join(', ')}` : '');
+if (!promoted.length) console.log('Nothing promoted.');

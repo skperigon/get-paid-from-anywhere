@@ -7,7 +7,7 @@ Live site: https://founderpayouts.com/
 ## Publishing
 
 - Hosted on GitHub Pages (Settings > Pages > Source: GitHub Actions).
-- `.github/workflows/nightly.yml` runs nightly at 06:00 UTC (2:00 AM New York on EDT, 1:00 AM on EST): promotes the next ready draft, checks style and links, builds, commits the promoted page and deploys. Pushes to `main` and manual runs build and deploy without promoting.
+- `.github/workflows/nightly.yml` runs at 06:00 UTC (1:00 AM ET on EST, 2:00 AM ET on EDT) and again at 16:00 UTC (11:00 AM ET on EST, 12:00 PM ET on EDT) as a backup: promotes up to 3 ready drafts, checks style and links, builds, commits the promoted pages, deploys, and submits each new URL to IndexNow. Pushes to `main` and manual runs build and deploy without promoting unless the promote input is ticked.
 - Every run is gated on the repo variable `PUBLISH_ENABLED`. **To stop publishing, set `PUBLISH_ENABLED` to `false`** (Settings > Secrets and variables > Actions > Variables), or disable the workflow in the Actions tab.
 - `SITE_URL` (repo variable) is the full public URL, including the subpath. It sets Astro `site` and `base`, canonical URLs, the sitemap and robots.txt.
 
@@ -20,7 +20,7 @@ Live site: https://founderpayouts.com/
 - `scripts/promote-next.mjs`: moves the next ready draft into `src/published/`. Refuses drafts with no sources, no `checkedOn`, a `checkedOn` older than 30 days, an em dash, or a duplicate path.
 - `scripts/check-links.mjs`: internal link check on `dist/` (`--external` also requests outbound links).
 - `scripts/check-style.mjs`: fails on em dashes.
-- `.github/workflows/nightly.yml`: nightly promote, build, link check, GitHub Pages deploy; also deploys on push to `main`. Gated on repo variable `PUBLISH_ENABLED=true`.
+- `.github/workflows/nightly.yml`: promote up to 3 ready drafts, build, link check, GitHub Pages deploy, IndexNow; also deploys on push to `main`. Gated on repo variable `PUBLISH_ENABLED=true`.
 - `deploy/cloudflare-pages-step.yml`: optional Cloudflare Pages deploy step.
 - `assets/icon.svg`, `assets/og.svg`: sources for the favicon and Open Graph image. Run `node scripts/make-images.mjs` after editing them; it writes the PNGs into `public/` (commit them).
 - `src/components/ProviderTable.astro`: filterable, sortable comparison table built from `providers.json`.

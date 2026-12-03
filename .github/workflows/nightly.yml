@@ -1,22 +1,24 @@
 # Publish workflow for GitHub Pages.
-# - Nightly (schedule): promote the next ready draft (scripts/promote-next.mjs and its
-#   safety checks), style check, build, internal link check, commit the promoted page, deploy.
+# - Nightly (schedule): promote up to 3 ready drafts (scripts/promote-next.mjs --max=3 and its
+#   safety checks), style check, build, internal link check, commit the promoted pages, deploy.
+# - Two cron triggers: 06:00 UTC, and a 16:00 UTC backup if the overnight run starts late.
 # - Push to main and manual runs: build, check and deploy only (no promotion unless the
 #   manual "promote" input is ticked).
-# - After a nightly deploy that published a page, the new URL is submitted to IndexNow.
+# - After a nightly deploy that published pages, each new URL is submitted to IndexNow.
 # Everything is gated on the repo variable PUBLISH_ENABLED == 'true'.
 # Emergency stop: set PUBLISH_ENABLED to "false" (or disable this workflow in the Actions tab).
 name: publish
 
 on:
   schedule:
-    - cron: '0 6 * * *'   # 06:00 UTC = 2:00 AM New York while on EDT, 1:00 AM on EST
+    - cron: '0 6 * * *'    # 06:00 UTC = 1:00 AM ET on EST, 2:00 AM ET on EDT
+    - cron: '0 16 * * *'   # 16:00 UTC = 11:00 AM ET on EST, 12:00 PM ET on EDT (backup if overnight starts late)
   push:
     branches: [main]
   workflow_dispatch:
     inputs:
       promote:
-        description: 'Also promote the next ready draft'
+        description: 'Also promote up to 3 ready drafts'
         type: boolean
         default: false
 
@@ -45,20 +47,20 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
-      - name: Promote next ready draft
+      - name: Promote up to 3 ready drafts
         id: promote
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.promote) }}
-        run: node scripts/promote-next.mjs
+        run: node scripts/promote-next.mjs --max=3
       - run: npm run check:style
       - run: npm run build
       - run: npm run check:links
-      - name: Commit promoted page
+      - name: Commit promoted pages
         if: ${{ steps.promote.outputs.promoted != '' }}
         run: |
           git config user.name "nightly-publish"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A drafts src/published
-          git commit -m "Publish /${{ steps.promote.outputs.promoted }}/"
+          git commit -m "${{ steps.promote.outputs.commit_message }}"
           git push
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
@@ -75,8 +77,8 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
 
-  # Tell IndexNow (Bing, Yandex and others) about the page published tonight.
-  # Runs only after a successful deploy and only when a page was promoted.
+  # Tell IndexNow (Bing, Yandex and others) about each page published in this run.
+  # Runs only after a successful deploy and only when at least one page was promoted.
   indexnow:
     needs: [build, deploy]
     if: ${{ needs.build.outputs.promoted != '' }}
@@ -89,5 +91,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Submit new URL to IndexNow
-        run: node scripts/indexnow-submit.mjs "${{ needs.build.outputs.promoted }}" "$SITE_URL/" || true
+      - name: Submit new URLs to IndexNow
+        run: node scripts/indexnow-submit.mjs ${{ needs.build.outputs.promoted }} "$SITE_URL/" || true
