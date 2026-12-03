@@ -1,7 +1,8 @@
 ---
-import { fmtDate, u } from '../site.js';
+import { fmtDate, u, affiliateProviders } from '../site.js';
 const { date, sources } = Astro.props;
+const hasAff = affiliateProviders().length > 0;
 ---
 <p class="byline">
-  Checked against the providers' own pages on {fmtDate(date)}{sources ? <>, {sources} sources</> : null}. <a href={u('/methodology/')}>How we pick</a>. <a href={u('/affiliate-disclosure/')}>No paid placements</a>.
+  Checked against the providers' own pages on {fmtDate(date)}{sources ? <>, {sources} sources</> : null}. <a href={u('/methodology/')}>How we pick</a>. {hasAff ? <>Some links are affiliate links and are marked. <a href={u('/affiliate-disclosure/')}>Disclosure</a>. No paid placements.</> : <a href={u('/affiliate-disclosure/')}>No paid placements</a>}.
 </p>

@@ -1,0 +1,100 @@
+---
+order: 300
+idea: 300
+status: published
+path: "stripe-alternatives"
+title: "Stripe alternatives for founders outside supported countries (checked 2026-12-03)"
+h1: "Stripe alternatives"
+description: "Stripe is in about 50 countries. If yours is not one, here is how to get paid: merchants of record, a US company and bank account, and country guides. Sourced and dated 2026-12-03."
+checkedOn: "2026-12-03"
+sources:
+  - "https://stripe.com/global"
+  - "https://polar.sh/docs/merchant-of-record/supported-countries"
+faqs:
+  - q: "What is the best Stripe alternative?"
+    a: "There is no single best one. For software and digital products, a merchant of record such as Polar, Dodo Payments, Creem or Paddle can pay you out where Stripe does not. For services, a US company with a US bank account and Stripe is the usual route."
+  - q: "Why is Stripe not available in my country?"
+    a: "Stripe opens accounts only in the countries on its global availability page. On 2026-12-03 it listed 51 countries and territories, some of them in Preview or Extended network."
+  - q: "Can I use Stripe without a US company?"
+    a: "Only if your country is on Stripe's list. If it is not, you can use Stripe through a US company, for example one formed with Stripe Atlas."
+  - q: "Do merchants of record handle sales tax?"
+    a: "Yes. A merchant of record sells to the customer in its own name and takes on sales tax and VAT. Polar says it takes on the liability for sales tax in every country you sell to."
+---
+
+Short version: Stripe works in about 50 countries. If yours is not one of them, you have two routes: a merchant of record that pays out to your country, or a US company with a US bank account and Stripe. Stripe's own global availability page, checked 2026-12-03, is the source for the list.
+
+## Why you cannot find Stripe in your country
+
+Stripe only opens accounts in countries on its [global availability page](https://stripe.com/global). On 2026-12-03 that page listed 51 countries. India and Indonesia were marked Preview. Cote d'Ivoire, Ghana, Kenya, Nigeria and South Africa were marked Extended network. Countries such as Vietnam, Turkey, Pakistan, Bangladesh, the Philippines, Egypt, Sri Lanka, Colombia, Argentina and Ukraine were not on it.
+
+## The two routes
+
+| | Merchant of record | US company + Stripe |
+| --- | --- | --- |
+| What it is | A provider sells to your customer and pays you out | Your own US LLC or corporation with a US bank account |
+| Best for | Software and digital products | Services, SaaS at scale, anything Stripe supports |
+| Handles sales tax and VAT | Yes, the provider does | No, you do |
+| Needs a US company | No | Yes |
+| Where to start | [Polar alternatives](/guides/polar-alternatives/), [Dodo Payments countries](/guides/dodo-payments-supported-countries/) | [Stripe Atlas alternatives](/guides/stripe-atlas-alternatives/), [US bank accounts](/guides/us-bank-account-for-non-resident-llc/) |
+
+## Stripe alternatives by country
+
+- [Stripe account from Bangladesh](/guides/stripe-account-from-bangladesh/)
+- [Stripe alternatives for African founders](/guides/stripe-alternatives-africa/)
+- [Stripe alternatives for Argentina](/guides/stripe-alternatives-argentina/)
+- [Stripe alternatives for Colombia](/guides/stripe-alternatives-colombia/)
+- [Stripe alternatives for Ghana](/guides/stripe-alternatives-ghana/)
+- [Stripe alternatives for Sri Lanka](/guides/stripe-alternatives-sri-lanka/)
+- [Stripe alternatives for Turkey](/guides/stripe-alternatives-turkey/)
+- [Stripe alternatives for Ukraine](/guides/stripe-alternatives-ukraine/)
+- [Stripe alternatives for Vietnam](/guides/stripe-alternatives-vietnam/)
+- [All country pages](/countries/)
+
+## Provider comparisons
+
+- [Dodo Payments vs Paddle](/compare/dodo-payments-vs-paddle/)
+- [Dodo Payments vs Stripe](/compare/dodo-payments-vs-stripe/)
+- [Polar vs Creem](/compare/polar-vs-creem/)
+- [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/)
+- [Polar vs Gumroad](/compare/polar-vs-gumroad/)
+- [Polar vs Lemon Squeezy](/compare/polar-vs-lemon-squeezy/)
+- [Polar vs Paddle](/compare/polar-vs-paddle/)
+- [Polar vs Stripe](/compare/polar-vs-stripe/)
+
+## Sell what you make
+
+- [Merchant of record for AI apps: who accepts AI products](/sell/ai-apps/)
+- [How to charge for a Chrome extension](/sell/chrome-extensions/)
+- [Merchant of record for digital products: ebooks, templates and courses](/sell/digital-products/)
+- [Selling a Mac app outside the App Store](/sell/mac-apps/)
+- [Merchant of record for freelancers](/sell/freelancers/)
+- [Merchant of record for SaaS: how it works and who offers it](/sell/saas/)
+
+## US company and bank account guides
+
+- [Free US business bank account for non-residents](/guides/free-us-bank-account-for-non-residents/)
+- [Mercury for Canadians](/guides/mercury-for-canadians/)
+- [Mercury for non-US residents](/guides/mercury-for-non-us-residents/)
+- [Stripe Atlas alternatives](/guides/stripe-atlas-alternatives/)
+- [US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/)
+- [US business bank account without an SSN](/guides/us-bank-account-without-ssn/)
+- [US business bank account without a US address](/guides/us-bank-account-without-us-address/)
+- [Wyoming vs Delaware LLC for non-residents](/guides/wyoming-vs-delaware-llc-for-non-residents/)
+
+## Replacing a specific platform
+
+- [Gumroad alternatives for sellers in India](/guides/gumroad-alternatives-india/)
+- [Gumroad alternatives for sellers in Pakistan](/guides/gumroad-alternatives-pakistan/)
+- [Moving off Lemon Squeezy: alternatives](/guides/lemon-squeezy-alternatives/)
+- [Paddle alternatives](/guides/paddle-alternatives/)
+- [Polar alternatives](/guides/polar-alternatives/)
+- [Stripe Atlas alternatives](/guides/stripe-atlas-alternatives/)
+
+## How to choose
+
+1. Check whether your country is on Stripe's list. If it is, start there.
+2. If you sell software or digital products, check whether a merchant of record lists your country.
+3. If you sell services, plan a US company and a US bank account.
+4. Price the whole path, including payout fees. Base rates are only part of the cost.
+
+This is information, not legal, tax or financial advice. Every fact on this site links to the provider's own page with the date we checked it.

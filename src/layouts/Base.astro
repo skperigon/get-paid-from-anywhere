@@ -40,9 +40,10 @@ if (dateModified) {
     headline: title,
     description,
     dateModified,
+    datePublished: Astro.props.datePublished || dateModified,
     image: ogImage,
     mainEntityOfPage: canonical,
-    author: publisher,
+    author: { '@type': 'Organization', name: SITE_NAME, url: new URL(u('/about/'), Astro.site).href },
     publisher,
   });
 }
@@ -55,6 +56,7 @@ if (faqs.length) {
 }
 const path = Astro.url.pathname;
 const nav = [
+  { name: 'Stripe alternatives', path: '/stripe-alternatives/' },
   { name: 'Countries', path: '/countries/' },
   { name: 'Providers', path: '/providers/' },
   { name: 'Guides', path: '/guides/' },
@@ -219,7 +221,7 @@ details > summary { cursor:pointer; font-weight:600; color:var(--ink); }
     <div>
       <div class="fbrand">{SITE_NAME}</div>
       <nav aria-label="Footer">
-        <a href={u('/countries/')}>Countries</a><a href={u('/providers/')}>Providers</a><a href={u('/guides/')}>Guides</a><a href={u('/methodology/')}>How we pick</a><a href={u('/about/')}>About</a><a href={u('/affiliate-disclosure/')}>Affiliate disclosure</a><a href={u('/data/providers.json')}>Dataset (JSON)</a>
+        <a href={u('/stripe-alternatives/')}>Stripe alternatives</a><a href={u('/countries/')}>Countries</a><a href={u('/providers/')}>Providers</a><a href={u('/guides/')}>Guides</a><a href={u('/methodology/')}>How we pick</a><a href={u('/about/')}>About</a><a href={u('/affiliate-disclosure/')}>Affiliate disclosure</a><a href={u('/data/providers.json')}>Dataset (JSON)</a>
       </nav>
     </div>
     <div class="ftext">

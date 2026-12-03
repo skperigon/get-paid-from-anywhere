@@ -1,7 +1,7 @@
 ---
 order: 43
 idea: 48
-status: ready
+status: published
 path: "guides/free-us-bank-account-for-non-residents"
 title: "Free US business bank account for non-residents: what each one costs (checked 2026-12-01)"
 h1: "Free US business bank account for non-residents"

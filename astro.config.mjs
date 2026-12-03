@@ -42,12 +42,32 @@ const lastmods = sitemapDates();
 
 // Prefix root-relative links in markdown (for example "/country/india/") with the base path,
 // and mark outbound links nofollow.
+// Affiliate swap: a markdown link to a provider's plain website becomes that provider's
+// affiliateUrl (from providers.json) once one is set, marked sponsored and labeled.
+// Nothing changes while affiliateUrl equals website.
+const affMap = new Map();
+try {
+  const norm = (x) => x.replace(/^https?:\/\/(www\.)?/, '').replace(/\/+$/, '').toLowerCase();
+  const pj = JSON.parse(readFileSync(join(rootDir, 'src/data/providers.json'), 'utf8'));
+  for (const p of pj.providers || []) {
+    if (p.affiliateUrl && p.website && p.affiliateUrl !== p.website) affMap.set(norm(p.website), p.affiliateUrl);
+  }
+  affMap.norm = norm;
+} catch {}
+
 function rehypeBaseLinks() {
   const visit = (node) => {
     if (node.type === 'element' && node.tagName === 'a' && node.properties) {
       const href = node.properties.href;
       if (typeof href === 'string' && href.startsWith('/') && !href.startsWith('//') && prefix && !href.startsWith(prefix + '/')) {
         node.properties.href = prefix + href;
+      }
+      if (typeof href === 'string' && affMap.size && /^https?:\/\//.test(href) && affMap.has(affMap.norm(href))) {
+        node.properties.href = affMap.get(affMap.norm(href));
+        node.properties.rel = ['sponsored', 'nofollow', 'noopener'];
+        node.children = [...(node.children || []), { type: 'element', tagName: 'small', properties: { className: ['aff-note'] }, children: [{ type: 'text', value: ' (affiliate link)' }] }];
+        (node.children || []).forEach(visit);
+        return;
       }
       // Outbound links in markdown: not endorsements, so nofollow. Affiliate links are never written in markdown.
       if (typeof href === 'string' && /^https?:\/\//.test(href) && !href.startsWith(site)) {
