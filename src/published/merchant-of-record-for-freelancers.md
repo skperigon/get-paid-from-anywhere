@@ -1,7 +1,7 @@
 ---
 order: 42
 idea: 47
-status: ready
+status: published
 path: "sell/freelancers"
 title: "Merchant of record for freelancers: who accepts services? (checked 2026-11-30)"
 h1: "Merchant of record for freelancers"
