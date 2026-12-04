@@ -1,7 +1,7 @@
 ---
 order: 47
 idea: 47
-status: ready
+status: published
 path: "compare/doola-vs-northwest-registered-agent"
 title: "doola vs Northwest Registered Agent for non-US founders (checked 2026-12-03)"
 h1: "doola vs Northwest Registered Agent"
