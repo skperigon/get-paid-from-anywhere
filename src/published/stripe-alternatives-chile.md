@@ -1,11 +1,11 @@
 ---
-order: 45
-idea: 45
-status: ready
-path: "guides/stripe-alternatives-peru"
-title: "Stripe alternatives for Peru: how to get paid (checked 2026-12-03)"
-h1: "Stripe alternatives for Peru"
-description: "Stripe does not list Peru on its global availability page (checked 2026-12-03), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem list Peru for payouts. Fees, payout rules and the US company route, each with a source and a checked date."
+order: 44
+idea: 44
+status: published
+path: "guides/stripe-alternatives-chile"
+title: "Stripe alternatives for Chile: how to get paid (checked 2026-12-03)"
+h1: "Stripe alternatives for Chile"
+description: "Stripe does not list Chile on its global availability page (checked 2026-12-03), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem list Chile for payouts. Fees, payout rules and the US company route, each with a source and a checked date."
 checkedOn: "2026-12-03"
 sources:
   - "https://stripe.com/global"
@@ -17,23 +17,23 @@ sources:
   - "https://www.creem.io/pricing"
   - "https://docs.creem.io/merchant-of-record/finance/payouts"
 faqs:
-  - q: "Can I use Stripe in Peru?"
-    a: "Not directly. Stripe's global availability page did not list Peru on 2026-12-03. You can use Stripe through a US company, for example one formed with Stripe Atlas, after you check Atlas's own country exclusions."
-  - q: "What is the best Stripe alternative in Peru?"
-    a: "It depends on what you sell. On 2026-12-03, Polar, Dodo Payments and Creem all listed Peru for payouts. Compare their fees, payout costs and product rules before you pick."
-  - q: "Do I need a US company to get paid from Peru?"
-    a: "Not always. A merchant of record that lists Peru can pay you out without one. A US company opens more providers but adds cost, tax filings and the need for a US bank account."
+  - q: "Can I use Stripe in Chile?"
+    a: "Not directly. Stripe's global availability page did not list Chile on 2026-12-03. You can use Stripe through a US company, for example one formed with Stripe Atlas, after you check Atlas's own country exclusions."
+  - q: "What is the best Stripe alternative in Chile?"
+    a: "It depends on what you sell. On 2026-12-03, Polar, Dodo Payments and Creem all listed Chile for payouts. Compare their fees, payout costs and product rules before you pick."
+  - q: "Do I need a US company to get paid from Chile?"
+    a: "Not always. A merchant of record that lists Chile can pay you out without one. A US company opens more providers but adds cost, tax filings and the need for a US bank account."
   - q: "Are these fees the final cost?"
     a: "No. They are the base rates on each price page. Payout fees, currency conversion, dispute fees and extra card fees can apply. Check each provider's pricing page."
 ---
 
-Short version: Stripe does not list Peru on its global availability page (checked 2026-12-03), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem list Peru for payouts.
+Short version: Stripe does not list Chile on its global availability page (checked 2026-12-03), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem list Chile for payouts.
 
-If you live in Peru and want to take card payments from customers abroad, you have two real routes. The first is a merchant of record that pays out to Peru. The second is a US company with a US bank account and Stripe. Facts below come from each provider's own pages, checked on 2026-12-03.
+If you live in Chile and want to take card payments from customers abroad, you have two real routes. The first is a merchant of record that pays out to Chile. The second is a US company with a US bank account and Stripe. Facts below come from each provider's own pages, checked on 2026-12-03.
 
-## Who pays out to Peru, checked 2026-12-03
+## Who pays out to Chile, checked 2026-12-03
 
-| Provider | Peru on its list? | Base fee on its price page | Source |
+| Provider | Chile on its list? | Base fee on its price page | Source |
 | --- | --- | --- | --- |
 | [Stripe](/provider/stripe/) | Not listed | 2.9% + 30 cents on US cards (US pricing page) | [Stripe global availability](https://stripe.com/global) |
 | [Polar](/provider/polar/) | Listed | 5% + 50 cents on the free plan, as low as 3.4% + 30 cents on a paid plan | [Polar supported countries](https://polar.sh/docs/merchant-of-record/supported-countries), [Polar fees](https://polar.sh/docs/merchant-of-record/fees) |
@@ -61,8 +61,8 @@ Stripe's global page says you can incorporate a US company from anywhere with St
 ## What to do this week
 
 1. Decide what you sell. Software and digital downloads fit a merchant of record. Services usually do not.
-2. Check the provider's list for Peru again on the day you apply, because these lists change.
-3. If a merchant of record lists Peru, open an account there first. It is the fastest route.
+2. Check the provider's list for Chile again on the day you apply, because these lists change.
+3. If a merchant of record lists Chile, open an account there first. It is the fastest route.
 4. If none does, or you sell services, plan the US company route and price it.
 
 This page is information, not legal, tax or financial advice.

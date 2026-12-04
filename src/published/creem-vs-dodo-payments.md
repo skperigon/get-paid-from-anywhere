@@ -1,7 +1,7 @@
 ---
 order: 46
 idea: 46
-status: ready
+status: published
 path: "compare/creem-vs-dodo-payments"
 title: "Creem vs Dodo Payments for non-US founders (checked 2026-12-03)"
 h1: "Creem vs Dodo Payments"
