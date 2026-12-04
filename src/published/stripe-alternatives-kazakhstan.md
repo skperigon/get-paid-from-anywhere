@@ -1,7 +1,7 @@
 ---
 order: 50
 idea: 50
-status: ready
+status: published
 path: "guides/stripe-alternatives-kazakhstan"
 title: "Stripe alternatives for Kazakhstan: how to get paid (checked 2026-12-03)"
 h1: "Stripe alternatives for Kazakhstan"
