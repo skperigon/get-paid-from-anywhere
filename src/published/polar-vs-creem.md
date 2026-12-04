@@ -58,7 +58,7 @@ Payout costs, covered next, come on top.
 
 ## How you get paid
 
-- **Polar:** payouts go through Stripe Connect Express. Polar says it adds no markup and passes on Stripe's payout fees: $2 per month of active payouts, 0.25% + 25 cents per payout, and currency conversion from 0.25% in the EU to 1% elsewhere. You withdraw manually and choose when. Polar says it will trigger a payout itself if a balance sits unwithdrawn for several months.
+- **Polar:** payouts go through Stripe Connect Express. Polar says it adds no markup and passes on Stripe's payout fees: 0.25% + 25 cents per payout, a cross-border transfer fee of 0% to 1.25% depending on the payout account's country, and $2 on a payout when there was no other payout in the previous 30 days ([Polar payouts](https://polar.sh/docs/features/finance/payouts), checked 2026-12-03). You withdraw manually and choose when. Polar says it will trigger a payout itself if a balance sits unwithdrawn for several months.
 - **Creem:** payouts run on the 1st and 15th of each month once your balance reaches 50 USD or 50 EUR and you press withdraw. Bank transfers cost 7 USD or EUR, or 1% of the payout, whichever is higher, plus any conversion fee from its banking partners. USDC payouts on the Polygon network cost 2% of the payout. China-based individuals are paid by Alipay. Creem says payments may be held 7 to 12 days for risk review before they can be paid out.
 
 On a $1,000 payout, by our arithmetic: Polar's Stripe fees are $2.75 plus the $2 monthly fee, before currency conversion. Creem's bank transfer fee is $10, before any conversion fee.

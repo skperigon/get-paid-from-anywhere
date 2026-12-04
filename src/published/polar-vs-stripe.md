@@ -53,7 +53,7 @@ Polar's own example on its fees page applies the fees to the total transaction v
 
 ## How you get paid
 
-- **Polar:** payouts go through Stripe Connect Express. Polar says it adds no markup and passes on Stripe's payout fees: $2 per month of active payouts, 0.25% + 25 cents per payout, and currency conversion from 0.25% in the EU to 1% elsewhere. You withdraw manually and choose when.
+- **Polar:** payouts go through Stripe Connect Express. Polar says it adds no markup and passes on Stripe's payout fees: 0.25% + 25 cents per payout, a cross-border transfer fee of 0% to 1.25% depending on the payout account's country, and $2 on a payout when there was no other payout in the previous 30 days ([Polar payouts](https://polar.sh/docs/features/finance/payouts), checked 2026-12-03). You withdraw manually and choose when.
 - **Stripe:** you get paid to your own bank account on a rolling, weekly or monthly schedule, and Stripe says standard payouts are free. Instant Payouts cost 1.5% of the payout, minimum 50 cents.
 
 Sources: [Polar fees](https://polar.sh/docs/merchant-of-record/fees) and [Stripe pricing](https://stripe.com/pricing).

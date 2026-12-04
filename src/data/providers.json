@@ -522,7 +522,7 @@
         },
         {
           "label": "Unsupported buyer countries",
-          "value": "Lemon Squeezy accepts purchases from all countries except: Central African Republic, Cuba, Democratic People\u2019s Republic of Korea, Democratic Republic of the Congo, Eritrea, Guinea-Bissau, Iran, Iraq, Lebanon, Libya, Mali, North Korea, Russian Federation, Somalia, South Sudan, Sudan, Syrian Arab Republic and Yemen.",
+          "value": "Lemon Squeezy accepts purchases from all countries except: Central African Republic, Cuba, Democratic People’s Republic of Korea, Democratic Republic of the Congo, Eritrea, Guinea-Bissau, Iran, Iraq, Lebanon, Libya, Mali, North Korea, Russian Federation, Somalia, South Sudan, Sudan, Syrian Arab Republic and Yemen.",
           "source": "https://docs.lemonsqueezy.com/help/getting-started/supported-countries",
           "checkedOn": "2026-11-04"
         },
@@ -672,9 +672,9 @@
         },
         {
           "label": "Payout fees",
-          "value": "Stripe payout fees passed through: $2 per month with active payouts, 0.25% + 25 cents per payout, and cross-border FX from 0.25% (EU) to 1% elsewhere.",
-          "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-11-23"
+          "value": "Stripe payout fees passed through with no markup: 0.25% + 25 cents per payout, a cross-border transfer fee of 0% to 1.25% depending on the payout account country (0.25% for euro countries and the UK), and a $2 active payout account fee when there was no other payout in the previous 30 days.",
+          "source": "https://polar.sh/docs/features/finance/payouts",
+          "checkedOn": "2026-12-03"
         },
         {
           "label": "Early Member rate",
@@ -1104,7 +1104,7 @@
         },
         {
           "label": "USD account details",
-          "value": "Available when your address is in an eligible country. Unavailable for addresses in a published list that includes Bangladesh, Nigeria, Pakistan, Serbia, Sri Lanka, T\u00fcrkiye, the UAE, Ukraine and Nevada, among others. Wise Business cannot get USD details if the US business has an address in Bangladesh, Cameroon, China, Nigeria or Pakistan, or the personal profile has an address in those countries or Ukraine.",
+          "value": "Available when your address is in an eligible country. Unavailable for addresses in a published list that includes Bangladesh, Nigeria, Pakistan, Serbia, Sri Lanka, Türkiye, the UAE, Ukraine and Nevada, among others. Wise Business cannot get USD details if the US business has an address in Bangladesh, Cameroon, China, Nigeria or Pakistan, or the personal profile has an address in those countries or Ukraine.",
           "source": "https://wise.com/help/articles/2810318/can-i-get-usd-account-details",
           "checkedOn": "2026-11-29"
         },
