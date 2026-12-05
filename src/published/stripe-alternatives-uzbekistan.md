@@ -1,11 +1,11 @@
 ---
-order: 52
-idea: 52
-status: ready
-path: "guides/stripe-alternatives-armenia"
-title: "Stripe alternatives for Armenia: how to get paid (checked 2026-12-04)"
-h1: "Stripe alternatives for Armenia"
-description: "Stripe does not list Armenia on its global availability page (checked 2026-12-04), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem list Armenia for payouts. Fees, payout rules and the US company route, each with a source and a checked date."
+order: 53
+idea: 53
+status: published
+path: "guides/stripe-alternatives-uzbekistan"
+title: "Stripe alternatives for Uzbekistan: how to get paid (checked 2026-12-04)"
+h1: "Stripe alternatives for Uzbekistan"
+description: "Stripe does not list Uzbekistan on its global availability page (checked 2026-12-04), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem list Uzbekistan for payouts. Fees, payout rules and the US company route, each with a source and a checked date."
 checkedOn: "2026-12-04"
 sources:
   - "https://stripe.com/global"
@@ -20,23 +20,23 @@ sources:
   - "https://www.creem.io/pricing"
   - "https://docs.creem.io/merchant-of-record/finance/payouts"
 faqs:
-  - q: "Can I use Stripe in Armenia?"
-    a: "Not directly. Stripe's global availability page did not list Armenia on 2026-12-04. You can use Stripe through a US company, for example one formed with Stripe Atlas, which says founders can apply from almost anywhere in the world. Check Atlas's own terms first."
-  - q: "What is the best Stripe alternative in Armenia?"
-    a: "It depends on what you sell. On 2026-12-04, Polar, Dodo Payments and Creem all listed Armenia for payouts. Compare their fees, payout costs and product rules before you pick."
-  - q: "Do I need a US company to get paid from Armenia?"
-    a: "Not always. A merchant of record that lists Armenia can pay you out without one. A US company opens more providers but adds cost, tax filings and the need for a US bank account."
+  - q: "Can I use Stripe in Uzbekistan?"
+    a: "Not directly. Stripe's global availability page did not list Uzbekistan on 2026-12-04. You can use Stripe through a US company, for example one formed with Stripe Atlas, which says founders can apply from almost anywhere in the world. Check Atlas's own terms first."
+  - q: "What is the best Stripe alternative in Uzbekistan?"
+    a: "It depends on what you sell. On 2026-12-04, Polar, Dodo Payments and Creem all listed Uzbekistan for payouts. Compare their fees, payout costs and product rules before you pick."
+  - q: "Do I need a US company to get paid from Uzbekistan?"
+    a: "Not always. A merchant of record that lists Uzbekistan can pay you out without one. A US company opens more providers but adds cost, tax filings and the need for a US bank account."
   - q: "Are these fees the final cost?"
     a: "No. They are the base rates on each price page. Payout fees, currency conversion, dispute fees and extra card fees can apply. Check each provider's pricing page."
 ---
 
-Short version: Stripe does not list Armenia on its global availability page (checked 2026-12-04), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem list Armenia for payouts.
+Short version: Stripe does not list Uzbekistan on its global availability page (checked 2026-12-04), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem list Uzbekistan for payouts.
 
-If you live in Armenia and want to take card payments from customers abroad, you have two real routes. The first is a merchant of record that pays out to Armenia. The second is a US company with a US bank account and Stripe. Facts below come from each provider's own pages, checked on 2026-12-04.
+If you live in Uzbekistan and want to take card payments from customers abroad, you have two real routes. The first is a merchant of record that pays out to Uzbekistan. The second is a US company with a US bank account and Stripe. Facts below come from each provider's own pages, checked on 2026-12-04.
 
-## Who pays out to Armenia, checked 2026-12-04
+## Who pays out to Uzbekistan, checked 2026-12-04
 
-| Provider | Armenia on its list? | Base fee on its price page | Source |
+| Provider | Uzbekistan on its list? | Base fee on its price page | Source |
 | --- | --- | --- | --- |
 | [Stripe](/provider/stripe/) | Not listed | 2.9% + 30 cents on US domestic cards (US pricing page) | [Stripe global availability](https://stripe.com/global), [Stripe pricing](https://stripe.com/pricing) |
 | [Polar](/provider/polar/) | Listed | 5% + 50 cents on the free plan, as low as 3.4% + 30 cents on a paid plan | [Polar supported countries](https://polar.sh/docs/merchant-of-record/supported-countries), [Polar fees](https://polar.sh/docs/merchant-of-record/fees) |
@@ -55,7 +55,7 @@ Payout costs come on top of the sale fee:
 - Creem's payout fee is 7 EUR/USD or 1% of the payout, whichever is higher ([Creem payouts](https://docs.creem.io/merchant-of-record/finance/payouts)).
 - Dodo Payments decides eligibility by the country that issued the government ID you verify with, not by where the company is registered. Standard payouts are free, with a $5 fee on payouts under $1,000, and USD SWIFT payouts cost $25, per its pricing page.
 
-Compare the options in more detail: [Polar vs Creem](/compare/polar-vs-creem/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/) and [Creem vs Dodo Payments](/compare/creem-vs-dodo-payments/). The [Stripe alternatives](/stripe-alternatives/) hub lists every country guide. Nearby guides: [Stripe alternatives for Turkey](/guides/stripe-alternatives-turkey/) and [Stripe alternatives for Kazakhstan](/guides/stripe-alternatives-kazakhstan/).
+Compare the options in more detail: [Polar vs Creem](/compare/polar-vs-creem/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/) and [Creem vs Dodo Payments](/compare/creem-vs-dodo-payments/). The [Stripe alternatives](/stripe-alternatives/) hub lists every country guide. Nearby guides: [Stripe alternatives for Kazakhstan](/guides/stripe-alternatives-kazakhstan/) and [Stripe alternatives for Turkey](/guides/stripe-alternatives-turkey/).
 
 ## Route 2: a US company and a US bank account
 
@@ -64,8 +64,8 @@ Stripe Atlas says founders can apply online from almost anywhere in the world to
 ## What to do this week
 
 1. Decide what you sell. Software and digital downloads fit a merchant of record. Services usually do not.
-2. Check the provider's list for Armenia again on the day you apply, because these lists change.
-3. If a merchant of record lists Armenia, open an account there first. It is the fastest route.
+2. Check the provider's list for Uzbekistan again on the day you apply, because these lists change.
+3. If a merchant of record lists Uzbekistan, open an account there first. It is the fastest route.
 4. If none does, or you sell services, plan the US company route and price it.
 
 Verify every fee and rule with the provider before you sign up. This page is information, not legal, tax or financial advice.

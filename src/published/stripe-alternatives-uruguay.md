@@ -1,7 +1,7 @@
 ---
 order: 51
 idea: 51
-status: ready
+status: published
 path: "guides/stripe-alternatives-uruguay"
 title: "Stripe alternatives for Uruguay: how to get paid (checked 2026-12-04)"
 h1: "Stripe alternatives for Uruguay"
