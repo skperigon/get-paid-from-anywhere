@@ -1,7 +1,7 @@
 ---
 order: 55
 idea: 55
-status: ready
+status: published
 path: "guides/stripe-alternatives-dominican-republic"
 title: "Stripe alternatives for the Dominican Republic: how to get paid (checked 2026-12-04)"
 h1: "Stripe alternatives for the Dominican Republic"
