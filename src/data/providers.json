@@ -189,6 +189,42 @@
           "note": "Egypt is not on Stripe's global availability list.",
           "source": "https://stripe.com/global",
           "checkedOn": "2026-11-24"
+        },
+        "uruguay": {
+          "status": "not-listed",
+          "note": "Uruguay is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-04"
+        },
+        "armenia": {
+          "status": "not-listed",
+          "note": "Armenia is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-04"
+        },
+        "uzbekistan": {
+          "status": "not-listed",
+          "note": "Uzbekistan is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-04"
+        },
+        "saudi-arabia": {
+          "status": "not-listed",
+          "note": "Saudi Arabia is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-04"
+        },
+        "dominican-republic": {
+          "status": "not-listed",
+          "note": "Dominican Republic is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-04"
+        },
+        "tunisia": {
+          "status": "not-listed",
+          "note": "Tunisia is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-04"
         }
       }
     },
@@ -815,6 +851,42 @@
           "note": "Serbia is on Polar's payout country list (Stripe Connect Express).",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
           "checkedOn": "2026-11-23"
+        },
+        "uruguay": {
+          "status": "listed",
+          "note": "Uruguay is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-04"
+        },
+        "armenia": {
+          "status": "listed",
+          "note": "Armenia is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-04"
+        },
+        "uzbekistan": {
+          "status": "listed",
+          "note": "Uzbekistan is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-04"
+        },
+        "saudi-arabia": {
+          "status": "listed",
+          "note": "Saudi Arabia is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-04"
+        },
+        "dominican-republic": {
+          "status": "listed",
+          "note": "Dominican Republic is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-04"
+        },
+        "tunisia": {
+          "status": "listed",
+          "note": "Tunisia is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-04"
         }
       }
     },
@@ -1001,6 +1073,42 @@
           "note": "Serbia is on Dodo Payments' accepted countries list. Eligibility follows the country of your government ID.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
           "checkedOn": "2026-11-23"
+        },
+        "uruguay": {
+          "status": "listed",
+          "note": "Uruguay is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-04"
+        },
+        "armenia": {
+          "status": "listed",
+          "note": "Armenia is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-04"
+        },
+        "uzbekistan": {
+          "status": "listed",
+          "note": "Uzbekistan is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-04"
+        },
+        "saudi-arabia": {
+          "status": "listed",
+          "note": "Saudi Arabia is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-04"
+        },
+        "dominican-republic": {
+          "status": "listed",
+          "note": "Dominican Republic is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-04"
+        },
+        "tunisia": {
+          "status": "listed",
+          "note": "Tunisia is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-04"
         }
       }
     },
