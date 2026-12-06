@@ -1,11 +1,11 @@
 ---
-order: 62
-idea: 62
-status: ready
-path: "guides/stripe-alternatives-qatar"
-title: "Stripe alternatives for Qatar: how to get paid (checked 2026-12-05)"
-h1: "Stripe alternatives for Qatar"
-description: "Stripe does not list Qatar on its global availability page (checked 2026-12-05), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem list Qatar for payouts. Fees, payout rules and the US company route, each with a source and a checked date."
+order: 60
+idea: 60
+status: published
+path: "guides/stripe-alternatives-albania"
+title: "Stripe alternatives for Albania: how to get paid (checked 2026-12-05)"
+h1: "Stripe alternatives for Albania"
+description: "Stripe does not list Albania on its global availability page (checked 2026-12-05), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem list Albania for payouts. Fees, payout rules and the US company route, each with a source and a checked date."
 checkedOn: "2026-12-05"
 sources:
   - "https://stripe.com/global"
@@ -20,23 +20,23 @@ sources:
   - "https://www.creem.io/pricing"
   - "https://docs.creem.io/merchant-of-record/finance/payouts"
 faqs:
-  - q: "Can I use Stripe in Qatar?"
-    a: "Not directly. Stripe's global availability page did not list Qatar on 2026-12-05. You can use Stripe through a US company, for example one formed with Stripe Atlas, which says founders can apply from almost anywhere in the world. Check Atlas's own terms first."
-  - q: "What is the best Stripe alternative in Qatar?"
-    a: "It depends on what you sell. On 2026-12-05, Polar, Dodo Payments and Creem all listed Qatar for payouts. Compare their fees, payout costs and product rules before you pick."
-  - q: "Do I need a US company to get paid from Qatar?"
-    a: "Not always. A merchant of record that lists Qatar can pay you out without one. A US company opens more providers but adds cost, tax filings and the need for a US bank account."
+  - q: "Can I use Stripe in Albania?"
+    a: "Not directly. Stripe's global availability page did not list Albania on 2026-12-05. You can use Stripe through a US company, for example one formed with Stripe Atlas, which says founders can apply from almost anywhere in the world. Check Atlas's own terms first."
+  - q: "What is the best Stripe alternative in Albania?"
+    a: "It depends on what you sell. On 2026-12-05, Polar, Dodo Payments and Creem all listed Albania for payouts. Compare their fees, payout costs and product rules before you pick."
+  - q: "Do I need a US company to get paid from Albania?"
+    a: "Not always. A merchant of record that lists Albania can pay you out without one. A US company opens more providers but adds cost, tax filings and the need for a US bank account."
   - q: "Are these fees the final cost?"
     a: "No. They are the base rates on each price page. Payout fees, currency conversion, dispute fees and extra card fees can apply. Check each provider's pricing page."
 ---
 
-Short version: Stripe does not list Qatar on its global availability page (checked 2026-12-05), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem list Qatar for payouts.
+Short version: Stripe does not list Albania on its global availability page (checked 2026-12-05), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem list Albania for payouts.
 
-If you live in Qatar and want to take card payments from customers abroad, you have two real routes. The first is a merchant of record that pays out to Qatar. The second is a US company with a US bank account and Stripe. Facts below come from each provider's own pages, checked on 2026-12-05.
+If you live in Albania and want to take card payments from customers abroad, you have two real routes. The first is a merchant of record that pays out to Albania. The second is a US company with a US bank account and Stripe. Facts below come from each provider's own pages, checked on 2026-12-05.
 
-## Who pays out to Qatar, checked 2026-12-05
+## Who pays out to Albania, checked 2026-12-05
 
-| Provider | Qatar on its list? | Base fee on its price page | Source |
+| Provider | Albania on its list? | Base fee on its price page | Source |
 | --- | --- | --- | --- |
 | [Stripe](/provider/stripe/) | Not listed | 2.9% + 30 cents on US domestic cards (US pricing page) | [Stripe global availability](https://stripe.com/global), [Stripe pricing](https://stripe.com/pricing) |
 | [Polar](/provider/polar/) | Listed | 5% + 50 cents on the free Starter plan, as low as 3.4% + 30 cents on the $400 a month Scale plan, +1.5% for cards issued outside the US | [Polar supported countries](https://polar.sh/docs/merchant-of-record/supported-countries), [Polar fees](https://polar.sh/docs/merchant-of-record/fees) |
@@ -55,7 +55,7 @@ Payout costs come on top of the sale fee:
 - Creem's payout fee is 7 EUR/USD or 1% of the payout, whichever is higher ([Creem payouts](https://docs.creem.io/merchant-of-record/finance/payouts)).
 - Dodo Payments decides eligibility by the country that issued the government ID you verify with, not by where the company is registered. Standard payouts are free, with a $5 fee on payouts under $1,000, and USD SWIFT payouts cost $25, per its pricing page.
 
-Compare the options in more detail: [Polar vs Creem](/compare/polar-vs-creem/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/) and [Creem vs Dodo Payments](/compare/creem-vs-dodo-payments/). The [Stripe alternatives](/stripe-alternatives/) hub lists every country guide. Nearby guides: [Stripe alternatives for Saudi Arabia](/guides/stripe-alternatives-saudi-arabia/) and [getting paid in the UAE](/country/uae/).
+Compare the options in more detail: [Polar vs Creem](/compare/polar-vs-creem/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/) and [Creem vs Dodo Payments](/compare/creem-vs-dodo-payments/). The [Stripe alternatives](/stripe-alternatives/) hub lists every country guide. Nearby guides: [getting paid in Serbia](/country/serbia/) and [Stripe alternatives for Turkey](/guides/stripe-alternatives-turkey/).
 
 ## Route 2: a US company and a US bank account
 
@@ -64,8 +64,8 @@ Stripe Atlas says founders can apply online from almost anywhere in the world to
 ## What to do this week
 
 1. Decide what you sell. Software and digital downloads fit a merchant of record. Services usually do not.
-2. Check the provider's list for Qatar again on the day you apply, because these lists change.
-3. If a merchant of record lists Qatar, open an account there first. It is the fastest route.
+2. Check the provider's list for Albania again on the day you apply, because these lists change.
+3. If a merchant of record lists Albania, open an account there first. It is the fastest route.
 4. If none does, or you sell services, plan the US company route and price it.
 
 Verify every fee and rule with the provider before you sign up. This page is information, not legal, tax or financial advice.
