@@ -225,6 +225,42 @@
           "note": "Tunisia is not on Stripe's global availability list.",
           "source": "https://stripe.com/global",
           "checkedOn": "2026-12-04"
+        },
+        "paraguay": {
+          "status": "not-listed",
+          "note": "Paraguay is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-05"
+        },
+        "guatemala": {
+          "status": "not-listed",
+          "note": "Guatemala is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-05"
+        },
+        "panama": {
+          "status": "not-listed",
+          "note": "Panama is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-05"
+        },
+        "albania": {
+          "status": "not-listed",
+          "note": "Albania is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-05"
+        },
+        "bahrain": {
+          "status": "not-listed",
+          "note": "Bahrain is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-05"
+        },
+        "qatar": {
+          "status": "not-listed",
+          "note": "Qatar is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-05"
         }
       }
     },
@@ -887,6 +923,42 @@
           "note": "Tunisia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
           "checkedOn": "2026-12-04"
+        },
+        "paraguay": {
+          "status": "listed",
+          "note": "Paraguay is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-05"
+        },
+        "guatemala": {
+          "status": "listed",
+          "note": "Guatemala is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-05"
+        },
+        "panama": {
+          "status": "listed",
+          "note": "Panama is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-05"
+        },
+        "albania": {
+          "status": "listed",
+          "note": "Albania is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-05"
+        },
+        "bahrain": {
+          "status": "listed",
+          "note": "Bahrain is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-05"
+        },
+        "qatar": {
+          "status": "listed",
+          "note": "Qatar is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-05"
         }
       }
     },
@@ -1109,6 +1181,42 @@
           "note": "Tunisia is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
           "checkedOn": "2026-12-04"
+        },
+        "paraguay": {
+          "status": "listed",
+          "note": "Paraguay is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-05"
+        },
+        "guatemala": {
+          "status": "listed",
+          "note": "Guatemala is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-05"
+        },
+        "panama": {
+          "status": "listed",
+          "note": "Panama is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-05"
+        },
+        "albania": {
+          "status": "listed",
+          "note": "Albania is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-05"
+        },
+        "bahrain": {
+          "status": "listed",
+          "note": "Bahrain is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-05"
+        },
+        "qatar": {
+          "status": "listed",
+          "note": "Qatar is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-05"
         }
       }
     },
