@@ -1,7 +1,7 @@
 ---
 order: 58
 idea: 58
-status: ready
+status: published
 path: "guides/stripe-alternatives-guatemala"
 title: "Stripe alternatives for Guatemala: how to get paid (checked 2026-12-05)"
 h1: "Stripe alternatives for Guatemala"
