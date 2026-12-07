@@ -18,7 +18,7 @@ sources:
   - "https://docs.lemonsqueezy.com/help/getting-started/prohibited-products"
   - "https://polar.sh/docs/merchant-of-record/supported-countries"
   - "https://polar.sh/docs/merchant-of-record/fees"
-  - "https://polar.sh/docs/merchant-of-record/acceptable-use"
+  - "https://polar.sh/legal/acceptable-use-policy"
   - "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories"
   - "https://www.payoneer.com/pricing/"
   - "https://www.payoneer.com/resources/country-guides/payoneer-individual-account-in-pakistan/"
@@ -62,7 +62,7 @@ This page is not tax, legal or banking advice. It does not cover State Bank of P
 | Stripe | Pakistan is not on Stripe's global availability page | Not applicable | Not applicable |
 | [Paddle](/provider/paddle/) | Not on Paddle's unsupported country list, which covers 28 countries and regions | 5% + 50 cents per checkout transaction | Monthly. By wire or Payoneer. Minimum threshold $100 |
 | [Lemon Squeezy](/provider/lemon-squeezy/) (closed to new sellers) | Pakistan was on the bank payout list. Lemon Squeezy also says PayPal payouts work in 200+ countries | 5% + 50 cents, plus 1.5% for international transactions, 1.5% for PayPal and 0.5% for subscriptions | By bank (via Stripe) or PayPal. 1% per bank payout outside the US. PayPal: 3%, capped at $30 per payout outside the US |
-| [Polar](/provider/polar/) | Pakistan is on the payout country list (Stripe Connect Express) | Starter: 5% + 50 cents, plus 1.5% for international cards. Paid plans from $20 a month lower the rate | Manual withdrawals. Stripe payout fees are passed through: $2 a month with active payouts, 0.25% + 25 cents per payout, cross-border conversion from 0.25% to 1% |
+| [Polar](/provider/polar/) | Pakistan is on the payout country list (Stripe Connect Express) | Starter: 5% + 50 cents, plus 1.5% for international cards. Paid plans from $20 a month lower the rate | Manual withdrawals. Stripe payout fees are passed through: 0.25% + 25 cents per payout, a cross-border fee of 0% to 1.25% by payout country, and $2 on a payout after 30 days with no other payout |
 | [Dodo Payments](/provider/dodo-payments/) | Pakistan is not on the accepted countries list | Not applicable for Pakistan | Not applicable for Pakistan |
 
 Sources: [Stripe global availability](https://stripe.com/global), [Paddle supported countries](https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle), [Paddle pricing](https://www.paddle.com/pricing), [Paddle payouts](https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid), [Lemon Squeezy supported countries](https://docs.lemonsqueezy.com/help/getting-started/supported-countries), [Lemon Squeezy fees](https://docs.lemonsqueezy.com/help/getting-started/fees), [Polar supported countries](https://polar.sh/docs/merchant-of-record/supported-countries), [Polar fees](https://polar.sh/docs/merchant-of-record/fees) and [Dodo accepted countries](https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories).
@@ -85,7 +85,7 @@ Its [prohibited products page](https://docs.lemonsqueezy.com/help/getting-starte
 
 Polar pays out through Stripe Connect Express to residents and businesses in the countries on its list, and Pakistan is on it. Polar says this works even where regular Stripe payments are unavailable, because Polar is the merchant of record and only uses Stripe for payouts. It also says Stripe Connect Express must support your business type in your country for individual sellers. We did not check Stripe's Connect requirements for Pakistan, so whether an individual can register is unknown here.
 
-Polar's [acceptable use policy](https://polar.sh/docs/merchant-of-record/acceptable-use) (effective October 1, 2026 on that page) allows software and SaaS, digital products and premium content. It excludes human services and physical goods. eBooks, AI content generation tools and marketing tools are listed as needing closer review.
+Polar's [acceptable use policy](https://polar.sh/legal/acceptable-use-policy) (effective October 1, 2026 on that page) allows software and SaaS, digital products and premium content. It excludes human services and physical goods. eBooks, AI content generation tools and marketing tools are listed as needing closer review.
 
 ### Dodo Payments
 

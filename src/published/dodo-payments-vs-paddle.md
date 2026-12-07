@@ -3,10 +3,10 @@ order: 18
 idea: 22
 status: published
 path: "compare/dodo-payments-vs-paddle"
-title: "Dodo Payments vs Paddle: fees, countries and rules (checked 2026-11-01)"
+title: "Dodo Payments vs Paddle: fees, countries and rules (checked 2026-12-06)"
 h1: "Dodo Payments vs Paddle"
 description: "Dodo Payments and Paddle are both merchants of record for software. How their fees, payouts, country rules and product rules compare, with a source and date for every fact."
-checkedOn: "2026-11-01"
+checkedOn: "2026-12-06"
 sources:
   - "https://dodopayments.com/pricing"
   - "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories"
@@ -18,20 +18,20 @@ sources:
   - "https://www.paddle.com/help/manage/get-paid/is-there-a-fee-taken-for-payouts"
 faqs:
   - q: "Is Dodo Payments cheaper than Paddle?"
-    a: "It depends on the sale. On 2026-11-01, Dodo listed 4% + 40 cents for US domestic cards, plus 1.5% for international cards and 0.5% for subscriptions. Paddle listed one rate of 5% + 50 cents per checkout transaction. On a one-time sale to a US card, Dodo is cheaper. On a subscription paid with a non-US card, Dodo's rate adds up to 6% + 40 cents, and Paddle can come out cheaper."
+    a: "It depends on the sale. On 2026-12-06, Dodo listed 4% + 40 cents for US domestic cards, plus 1.5% for international cards and 0.5% for subscriptions. Paddle listed one rate of 5% + 50 cents per checkout transaction. On a one-time sale to a US card, Dodo is cheaper. On a subscription paid with a non-US card, Dodo's rate adds up to 6% + 40 cents, and Paddle can come out cheaper."
   - q: "Which countries does Paddle accept that Dodo does not?"
-    a: "Among the countries we checked on 2026-11-01, Pakistan and Kenya were not on Paddle's unsupported list and not on Dodo's accepted list. Nigeria, Bangladesh, Egypt and Morocco were not on Paddle's unsupported list, while Dodo keeps only existing merchants from them."
+    a: "Among the countries we checked on 2026-12-06, Pakistan and Kenya were not on Paddle's unsupported list and not on Dodo's accepted list. Nigeria, Bangladesh, Egypt and Morocco were not on Paddle's unsupported list, while Dodo keeps only existing merchants from them."
   - q: "Which countries does Dodo accept that Paddle does not?"
-    a: "Among the countries we checked on 2026-11-01, Zimbabwe and Mali were on Dodo's accepted list and on Paddle's unsupported list."
+    a: "Among the countries we checked on 2026-12-06, Zimbabwe and Mali were on Dodo's accepted list and on Paddle's unsupported list."
   - q: "How often does Paddle pay out?"
     a: "Once a month. Paddle says balances over your payout threshold (minimum $100) convert to a payout on the 1st and are sent by the 15th. You cannot withdraw on demand."
 ---
 
-Dodo Payments and Paddle are both merchants of record: they sell to your customer, handle sales tax and VAT, and pay you out. Both serve software sellers. They differ on fees, payout schedule, which countries they accept and which products they allow. Facts below come from each provider's own pages, checked on 2026-11-01.
+Dodo Payments and Paddle are both merchants of record: they sell to your customer, handle sales tax and VAT, and pay you out. Both serve software sellers. They differ on fees, payout schedule, which countries they accept and which products they allow. Facts below come from each provider's own pages, checked on 2026-12-06.
 
 ## Fees compared
 
-| Fee (checked 2026-11-01) | [Dodo Payments](/provider/dodo-payments/) | [Paddle](/provider/paddle/) |
+| Fee (checked 2026-12-06) | [Dodo Payments](/provider/dodo-payments/) | [Paddle](/provider/paddle/) |
 | --- | --- | --- |
 | Base card rate | 4% + 40 cents for US domestic cards and wallets | 5% + 50 cents per checkout transaction |
 | International cards | +1.5% | No surcharge listed. Paddle says its pricing is all-inclusive |
@@ -66,9 +66,9 @@ Sources: [Paddle payout schedule](https://www.paddle.com/help/manage/get-paid/wh
 ## Who can sign up
 
 - **Dodo Payments:** eligibility goes by the country that issued your government ID. For a company, Dodo checks the country of incorporation plus the ID country of every director and beneficial owner. Registering a company in a listed country does not by itself make you eligible, per its [accepted countries page](https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories). Since March 23, 2026, merchants from Bangladesh, Egypt, Equatorial Guinea, Eritrea, Marshall Islands, Micronesia, Morocco, Nauru, Nigeria, Tuvalu and Ukraine are grandfathered: existing merchants stay, new ones are not accepted.
-- **Paddle:** Paddle says it works with software businesses anywhere except a [list of unsupported countries](https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle). On 2026-11-01 that list included Afghanistan, Belarus, Burma (Myanmar), Central African Republic, Cuba, Democratic Republic of Congo, Haiti, Iran, Iraq, Libya, Mali, Nicaragua, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, Venezuela, Yemen and Zimbabwe, plus the Crimea, Donetsk, Kherson, Luhansk and Zaporizhzhia regions of Ukraine. Paddle says the list can change and it may ask for more information before releasing a payment.
+- **Paddle:** Paddle says it works with software businesses anywhere except a [list of unsupported countries](https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle). On 2026-12-06 that list included Afghanistan, Antarctica, Belarus, Burma (Myanmar), Central African Republic, Cuba, Democratic Republic of Congo, Haiti, Iran, Iraq, Libya, Mali, Netherlands Antilles, Nicaragua, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, Venezuela, Yemen and Zimbabwe, plus the Crimea, Donetsk, Kherson, Luhansk and Zaporizhzhia regions of Ukraine. Paddle says the list can change and it may ask for more information before releasing a payment.
 
-### Country differences (checked 2026-11-01)
+### Country differences (checked 2026-12-06)
 
 | Country | Dodo Payments | Paddle |
 | --- | --- | --- |
@@ -101,6 +101,6 @@ If your product is near any of these lines, read the full policy before you appl
 - Seller in Pakistan, Kenya, Nigeria, Bangladesh, Egypt or Morocco: Paddle, since Dodo does not take new merchants from these countries.
 - Seller in Zimbabwe or Mali: Dodo Payments, since Paddle lists these countries as unsupported.
 - Selling games: Paddle names games as a fit, while Dodo prohibits gaming and virtual-goods environments.
-- Need cash more than once a month: Dodo, since Paddle pays out monthly.
+- Payout timing: Paddle pays out once a month. Dodo's pricing page does not state a payout schedule (checked 2026-12-06), so ask Dodo how often it pays out if timing matters.
 
 See also [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/), [Polar vs Lemon Squeezy (closed to new sellers)](/compare/polar-vs-lemon-squeezy/) and [all providers](/providers/).

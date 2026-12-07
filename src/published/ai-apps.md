@@ -13,7 +13,7 @@ sources:
   - "https://docs.lemonsqueezy.com/help/getting-started/prohibited-products"
   - "https://docs.lemonsqueezy.com/help/getting-started/activate-your-store"
   - "https://docs.lemonsqueezy.com/help/getting-started/fees"
-  - "https://polar.sh/docs/merchant-of-record/acceptable-use"
+  - "https://polar.sh/legal/acceptable-use-policy"
   - "https://polar.sh/docs/merchant-of-record/fees"
   - "https://docs.dodopayments.com/miscellaneous/merchant-acceptance"
   - "https://dodopayments.com/pricing"
@@ -47,7 +47,7 @@ This page covers AI software, AI content generators, chatbots and AI features so
 | [Dodo Payments](/provider/dodo-payments/) | Welcomes SaaS and AI products | Often requires review (text, image, video, voice) | Explicit AI content, NSFW chatbots, AI companions, low-value AI PDFs, unauthorized resale of AI APIs | 4% + 40 cents for US domestic cards and wallets |
 | [Stripe](/provider/stripe/) Managed Payments | Supports software and electronically supplied services for eligible businesses | Not named on the eligibility page | Not named on the eligibility page. Professional services and human-delivered work do not qualify | Not shown as a clear public rate in the page content we read |
 
-Sources: [Paddle acceptable use](https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle), [Lemon Squeezy prohibited products](https://docs.lemonsqueezy.com/help/getting-started/prohibited-products), [Polar acceptable use](https://polar.sh/docs/merchant-of-record/acceptable-use), [Dodo merchant acceptance](https://docs.dodopayments.com/miscellaneous/merchant-acceptance), [Stripe Managed Payments eligibility](https://docs.stripe.com/payments/managed-payments/eligibility), plus each provider's fee page listed below.
+Sources: [Paddle acceptable use](https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle), [Lemon Squeezy prohibited products](https://docs.lemonsqueezy.com/help/getting-started/prohibited-products), [Polar acceptable use](https://polar.sh/legal/acceptable-use-policy), [Dodo merchant acceptance](https://docs.dodopayments.com/miscellaneous/merchant-acceptance), [Stripe Managed Payments eligibility](https://docs.stripe.com/payments/managed-payments/eligibility), plus each provider's fee page listed below.
 
 ## What each provider says about AI
 
@@ -77,7 +77,7 @@ Other prohibited items that can apply to AI products: services of any kind, prod
 
 ### Polar
 
-Polar's [acceptable use policy](https://polar.sh/docs/merchant-of-record/acceptable-use) (effective date on that page: October 1, 2026) lists software and SaaS as acceptable. AI shows up in three places.
+Polar's [acceptable use policy](https://polar.sh/legal/acceptable-use-policy) (effective date on that page: October 1, 2026) lists software and SaaS as acceptable. AI shows up in three places.
 
 Prohibited:
 

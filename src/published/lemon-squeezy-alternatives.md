@@ -20,7 +20,7 @@ sources:
   - "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid"
   - "https://polar.sh/docs/merchant-of-record/fees"
   - "https://polar.sh/docs/merchant-of-record/supported-countries"
-  - "https://polar.sh/docs/merchant-of-record/acceptable-use"
+  - "https://polar.sh/legal/acceptable-use-policy"
   - "https://dodopayments.com/pricing"
   - "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories"
   - "https://docs.dodopayments.com/miscellaneous/merchant-acceptance"
@@ -107,7 +107,7 @@ Paddle's flat rate is the cheapest here once international and subscription surc
 | --- | --- | --- | --- | --- |
 | Schedule | Twice a month | Monthly. Balances over your threshold (minimum $100) convert on the 1st and are sent by the 15th | Manual withdrawals that you start | unknown. Not stated on the pricing page |
 | Method | Bank payout or PayPal | Wire transfer or Payoneer | Stripe Connect Express | unknown. The pricing page lists standard payouts and USD SWIFT payouts |
-| Payout fees | Bank: free to US banks, 1% per payout outside the US. PayPal: 50 cents in the US, 3% capped at $30 outside the US | None for most countries. A $15 SWIFT fee may apply in some | Stripe's fees passed through: $2 a month with active payouts, 0.25% + 25 cents per payout, and FX from 0.25% to 1% | Free, with a $5 fee on payouts under $1,000. USD SWIFT payouts $25 |
+| Payout fees | Bank: free to US banks, 1% per payout outside the US. PayPal: 50 cents in the US, 3% capped at $30 outside the US | None for most countries. A $15 SWIFT fee may apply in some | Stripe's fees passed through: 0.25% + 25 cents per payout, a cross-border fee of 0% to 1.25% by payout country, and $2 on a payout after 30 days with no other payout | Free, with a $5 fee on payouts under $1,000. USD SWIFT payouts $25 |
 
 Sources: [Lemon Squeezy pricing](https://www.lemonsqueezy.com/pricing), [Lemon Squeezy fees](https://docs.lemonsqueezy.com/help/getting-started/fees), [Paddle payouts](https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid), [Polar fees](https://polar.sh/docs/merchant-of-record/fees) and [Dodo pricing](https://dodopayments.com/pricing).
 
@@ -143,7 +143,7 @@ Sources: [Lemon Squeezy supported countries](https://docs.lemonsqueezy.com/help/
 | Polar | Software and SaaS, digital products, premium content and access | Physical goods, human services, marketplaces, job boards. Directories, eBooks, AI content generation, marketing tools and VPNs get closer review |
 | Dodo Payments | SaaS and AI products, digital goods, templates, plugins and apps | 32 prohibited categories, including manual services, physical goods, gaming and virtual goods, hosting and VPNs, marketplaces. AI content generation, marketing tools, e-books and productised services get extra review |
 
-Sources: [Lemon Squeezy prohibited products](https://docs.lemonsqueezy.com/help/getting-started/prohibited-products), [Paddle acceptable use](https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle), [Polar acceptable use](https://polar.sh/docs/merchant-of-record/acceptable-use) and [Dodo merchant acceptance](https://docs.dodopayments.com/miscellaneous/merchant-acceptance). Each lists more categories than shown here.
+Sources: [Lemon Squeezy prohibited products](https://docs.lemonsqueezy.com/help/getting-started/prohibited-products), [Paddle acceptable use](https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle), [Polar acceptable use](https://polar.sh/legal/acceptable-use-policy) and [Dodo merchant acceptance](https://docs.dodopayments.com/miscellaneous/merchant-acceptance). Each lists more categories than shown here.
 
 ## What about Stripe Managed Payments?
 

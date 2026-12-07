@@ -10,7 +10,7 @@ checkedOn: "2026-11-30"
 sources:
   - "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle"
   - "https://www.paddle.com/pricing"
-  - "https://polar.sh/docs/merchant-of-record/acceptable-use"
+  - "https://polar.sh/legal/acceptable-use-policy"
   - "https://polar.sh/docs/merchant-of-record/fees"
   - "https://docs.dodopayments.com/miscellaneous/merchant-acceptance"
   - "https://dodopayments.com/pricing"
@@ -66,7 +66,7 @@ The wording leaves room for services that come with your own software, such as o
 
 ### Polar
 
-Polar's [acceptable use policy](https://polar.sh/docs/merchant-of-record/acceptable-use) (effective October 1, 2026) says Polar serves software companies and should not be used if your primary offering is human services. "Human services" is number 2 on its prohibited list. Acceptable products are software, digital products such as templates and ebooks, and premium content and access such as courses and Discord or GitHub access. Fee on the free Starter plan: 5% + 50 cents, plus 1.5% for cards issued outside the US, from [Polar fees](https://polar.sh/docs/merchant-of-record/fees).
+Polar's [acceptable use policy](https://polar.sh/legal/acceptable-use-policy) (effective October 1, 2026) says Polar serves software companies and should not be used if your primary offering is human services. "Human services" is number 2 on its prohibited list. Acceptable products are software, digital products such as templates and ebooks, and premium content and access such as courses and Discord or GitHub access. Fee on the free Starter plan: 5% + 50 cents, plus 1.5% for cards issued outside the US, from [Polar fees](https://polar.sh/docs/merchant-of-record/fees).
 
 ### Dodo Payments
 

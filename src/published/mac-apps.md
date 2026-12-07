@@ -18,7 +18,7 @@ sources:
   - "https://docs.lemonsqueezy.com/help/getting-started/fees"
   - "https://docs.lemonsqueezy.com/help/licensing/generating-license-keys"
   - "https://docs.lemonsqueezy.com/help/licensing/license-api"
-  - "https://polar.sh/docs/merchant-of-record/acceptable-use"
+  - "https://polar.sh/legal/acceptable-use-policy"
   - "https://polar.sh/docs/merchant-of-record/fees"
   - "https://polar.sh/docs/features/benefits/license-keys"
   - "https://docs.dodopayments.com/miscellaneous/merchant-acceptance"
@@ -86,7 +86,7 @@ Fees, from the [Lemon Squeezy fees page](https://docs.lemonsqueezy.com/help/gett
 
 ### Polar
 
-Polar's [acceptable use policy](https://polar.sh/docs/merchant-of-record/acceptable-use) (effective October 1, 2026 on that page) says Polar serves software companies, including B2B SaaS, consumer software and games, and lists license keys as one way Polar can fulfil a sale. Its prohibited list includes viruses and spyware, cheating tools such as macros and hacks, third-party content downloaders and unauthorized resale of software licenses.
+Polar's [acceptable use policy](https://polar.sh/legal/acceptable-use-policy) (effective October 1, 2026 on that page) says Polar serves software companies, including B2B SaaS, consumer software and games, and lists license keys as one way Polar can fulfil a sale. Its prohibited list includes viruses and spyware, cheating tools such as macros and hacks, third-party content downloaders and unauthorized resale of software licenses.
 
 License keys: Polar's [license key benefit](https://polar.sh/docs/features/benefits/license-keys) supports brandable prefixes, expiry for one-time purchases, automatic revocation when a subscription ends, activation limits such as a number of devices, custom validation conditions and usage quotas. Customers can deactivate activations and rotate a key from Polar's customer portal. Polar recommends validating the key through its API for each session of your app.
 

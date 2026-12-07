@@ -10,7 +10,7 @@ checkedOn: "2026-11-23"
 sources:
   - "https://polar.sh/docs/merchant-of-record/fees"
   - "https://polar.sh/docs/merchant-of-record/supported-countries"
-  - "https://polar.sh/docs/merchant-of-record/acceptable-use"
+  - "https://polar.sh/legal/acceptable-use-policy"
   - "https://www.paddle.com/pricing"
   - "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle"
   - "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid"
@@ -49,7 +49,7 @@ Lemon Squeezy is not on this list. It says it is no longer accepting new sign-up
 - **Your country is not on Polar's payout list.** Polar pays out only in the countries on its [supported countries page](https://polar.sh/docs/merchant-of-record/supported-countries). Of the 16 founder countries in our table below, Brazil, Morocco and Nepal were not on it on 2026-11-23.
 - **You sell as an individual.** Polar says individuals can sell if Stripe Connect Express supports the individual business type in their country. Polar points you to Stripe to check that. We did not check it per country, so it is unknown here.
 - **Fees on international sales.** Polar's free Starter plan charges 5% + 50 cents, plus 1.5% for non-US cards ([fees](https://polar.sh/docs/merchant-of-record/fees)).
-- **Payout costs.** Polar passes on Stripe's payout fees: $2 per month with active payouts, 0.25% + 25 cents per payout, and currency conversion from 0.25% (EU) to 1% elsewhere.
+- **Payout costs.** Polar passes on Stripe's payout fees: 0.25% + 25 cents per payout, a cross-border transfer fee of 0% to 1.25% depending on the payout account's country, and $2 on a payout when there was no other payout in the previous 30 days.
 
 ## Fees compared
 
@@ -118,7 +118,7 @@ Country pages with more detail: [UAE](/country/uae/), [Israel](/country/israel/)
 
 ## What you can sell
 
-- **Polar:** Its [acceptable use policy](https://polar.sh/docs/merchant-of-record/acceptable-use) allows software and SaaS, digital products such as templates, eBooks, PDFs, code, fonts and design assets, and premium content such as courses, Discord or GitHub access. It prohibits adult AI-generated content and AI relationship services, among others.
+- **Polar:** Its [acceptable use policy](https://polar.sh/legal/acceptable-use-policy) allows software and SaaS, digital products such as templates, eBooks, PDFs, code, fonts and design assets, and premium content such as courses, Discord or GitHub access. It prohibits adult AI-generated content and AI relationship services, among others.
 - **Paddle:** Says it works with software businesses.
 - **Dodo Payments:** Its [merchant acceptance page](https://docs.dodopayments.com/miscellaneous/merchant-acceptance) says it only supports digital delivery, so no physical goods and no services delivered in person.
 - **Creem:** Physical goods are on its prohibited list. Its [account review page](https://docs.creem.io/merchant-of-record/account-reviews/account-reviews) says every store needs a website on its own custom domain before it can accept live payments. Free hosting subdomains such as vercel.app or github.io are not accepted.

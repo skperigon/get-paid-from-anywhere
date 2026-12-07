@@ -3,33 +3,34 @@ order: 17
 idea: 21
 status: published
 path: "compare/polar-vs-dodo-payments"
-title: "Polar vs Dodo Payments: fees, countries and rules (checked 2026-10-30)"
+title: "Polar vs Dodo Payments: fees, countries and rules (checked 2026-12-06)"
 h1: "Polar vs Dodo Payments"
 description: "Polar and Dodo Payments are both merchants of record for software and digital products. How their fees, payout costs, country rules and product rules compare, with a source and date for every fact."
-checkedOn: "2026-10-30"
+checkedOn: "2026-12-06"
 sources:
   - "https://polar.sh/docs/merchant-of-record/fees"
   - "https://polar.sh/docs/merchant-of-record/supported-countries"
-  - "https://polar.sh/docs/merchant-of-record/acceptable-use"
+  - "https://polar.sh/legal/acceptable-use-policy"
+  - "https://polar.sh/docs/features/finance/payouts"
   - "https://dodopayments.com/pricing"
   - "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories"
   - "https://docs.dodopayments.com/miscellaneous/merchant-acceptance"
 faqs:
   - q: "Is Dodo Payments cheaper than Polar?"
-    a: "On headline card rates, yes. On 2026-10-30, Dodo listed 4% + 40 cents for US domestic cards, against 5% + 50 cents on Polar's free Starter plan. Dodo adds 0.5% for subscriptions, and both add 1.5% for international cards. Polar's paid plans start at 3.8% + 40 cents for $20 a month."
+    a: "On headline card rates, yes. On 2026-12-06, Dodo listed 4% + 40 cents for US domestic cards, against 5% + 50 cents on Polar's free Starter plan. Dodo adds 0.5% for subscriptions, and both add 1.5% for international cards. Polar's paid plans start at 3.8% + 40 cents for $20 a month."
   - q: "Which countries does Polar support that Dodo does not?"
-    a: "Among the countries we checked on 2026-10-30, Pakistan and Kenya were on Polar's payout list but not on Dodo's accepted list. Nigeria, Bangladesh and Egypt were on Polar's list but closed to new Dodo merchants. Morocco was also on Polar's list on 2026-10-30, but not when we rechecked on 2026-11-14."
+    a: "Among the countries we checked on 2026-12-06, Pakistan and Kenya were on Polar's payout list but not on Dodo's accepted list. Nigeria, Bangladesh and Egypt were on Polar's list but closed to new Dodo merchants. Morocco was on neither list for new sellers."
   - q: "Which countries does Dodo support that Polar does not?"
-    a: "Among the countries we checked on 2026-10-30, Brazil, China and Nepal were on Dodo's accepted list but not on Polar's payout list."
+    a: "Among the countries we checked on 2026-12-06, Brazil, China and Nepal were on Dodo's accepted list but not on Polar's payout list."
   - q: "Do I need Stripe to use Polar?"
     a: "No. Polar pays out through Stripe Connect Express, and Polar says Stripe Payments does not need to be available in your country. Your country does need to be on Polar's payout list."
 ---
 
-Polar and Dodo Payments are both merchants of record: they sell to your customer, handle sales tax and VAT, and pay you out. Both target software and digital products. They differ on fees, how they pay you, which countries they accept and which products they review closely. Facts below come from each provider's own pages, checked on 2026-10-30.
+Polar and Dodo Payments are both merchants of record: they sell to your customer, handle sales tax and VAT, and pay you out. Both target software and digital products. They differ on fees, how they pay you, which countries they accept and which products they review closely. Facts below come from each provider's own pages, checked on 2026-12-06.
 
 ## Fees compared
 
-| Fee (checked 2026-10-30) | [Polar](/provider/polar/) | [Dodo Payments](/provider/dodo-payments/) |
+| Fee (checked 2026-12-06) | [Polar](/provider/polar/) | [Dodo Payments](/provider/dodo-payments/) |
 | --- | --- | --- |
 | Base card rate | 5% + 50 cents on the free Starter plan | 4% + 40 cents for US domestic cards and wallets |
 | Paid plans | Pro $20/month: 3.8% + 40 cents. Growth $100/month: 3.6% + 35 cents. Scale $400/month: 3.4% + 30 cents | None listed on the pricing page |
@@ -55,17 +56,17 @@ Polar's own example on its fees page applies the fees to the total transaction v
 
 ## How you get paid
 
-- **Polar:** payouts go through Stripe Connect Express. Polar passes on Stripe's payout fees: $2 per month of active payouts, 0.25% + 25 cents per payout, and currency conversion from 0.25% in the EU to 1% elsewhere. Polar offers manual withdrawals, so you choose when to take a payout.
+- **Polar:** payouts go through Stripe Connect Express. Polar passes on Stripe's payout fees without a markup: 0.25% + 25 cents per payout, a cross-border transfer fee of 0% to 1.25% depending on the payout account's country (0.25% for euro countries and the UK), and $2 on a payout when you had no other payout in the previous 30 days ([Polar payouts](https://polar.sh/docs/features/finance/payouts)). Payouts are manual withdrawals, so you choose when to take one. For organizations created on or after May 12, 2026, new transactions are held for 7 days before they count toward your available balance.
 - **Dodo Payments:** payouts are free, with a $5 fee on payouts under $1,000. USD payouts by SWIFT cost $25.
 
-Polar also says it may refund an order at its discretion for up to 60 days after purchase.
+Polar also says it may refund a purchase itself up to 60 days after it was made, to head off a likely dispute.
 
 ## Who can sign up
 
 - **Polar:** your country must be on Polar's [payout country list](https://polar.sh/docs/merchant-of-record/supported-countries), because payouts depend on Stripe Connect Express. Stripe Payments does not need to be available there. Individuals can sell if Stripe Connect Express supports the individual business type in their country.
 - **Dodo Payments:** eligibility goes by government ID country. For a company, Dodo checks the country of incorporation plus the ID country of every director and beneficial owner, per its [accepted countries page](https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories). Since March 23, 2026, merchants from Bangladesh, Egypt, Equatorial Guinea, Eritrea, Marshall Islands, Micronesia, Morocco, Nauru, Nigeria, Tuvalu and Ukraine are grandfathered: existing merchants stay, new ones are not accepted.
 
-### Country differences (checked 2026-10-30)
+### Country differences (checked 2026-12-06)
 
 | Country | Polar | Dodo Payments |
 | --- | --- | --- |
@@ -74,7 +75,7 @@ Polar also says it may refund an order at its discretion for up to 60 days after
 | [Nigeria](/country/nigeria/) | Listed | Existing merchants only |
 | [Bangladesh](/country/bangladesh/) | Listed | Existing merchants only |
 | [Egypt](/country/egypt/) | Listed | Existing merchants only |
-| Morocco | Not listed (rechecked 2026-11-14) | Existing merchants only |
+| Morocco | Not listed | Existing merchants only |
 | Kenya | Listed | Not listed |
 | [Brazil](/country/brazil/) | Not listed | Listed |
 | China | Not listed | Listed |
@@ -84,7 +85,7 @@ Polar also says it may refund an order at its discretion for up to 60 days after
 
 ## What you can sell
 
-- **Polar:** its [acceptable use policy](https://polar.sh/docs/merchant-of-record/acceptable-use), effective October 1, 2026, accepts software and SaaS, digital products, and premium content and access. It prohibits physical goods, human services and marketplaces, among others. Directories, eBooks, AI content generation, marketing tools and VPNs get closer review.
+- **Polar:** its [acceptable use policy](https://polar.sh/legal/acceptable-use-policy), effective October 1, 2026, accepts software and SaaS, digital products, and premium content and access. It prohibits physical goods, human services and marketplaces, among others. Directories, eBooks, AI content generation, marketing tools and VPNs get closer review.
 - **Dodo Payments:** its [merchant acceptance page](https://docs.dodopayments.com/miscellaneous/merchant-acceptance) welcomes SaaS and AI products, digital goods, and templates, plugins and apps. It lists 32 prohibited categories, including manually delivered digital services, physical goods, gaming and virtual goods, hosting and VPNs, and marketplaces. AI content generation, marketing tools, e-books and productised services get extra review.
 
 If your product is in a closer review category, read the full policy before you apply.

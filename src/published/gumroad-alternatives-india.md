@@ -14,7 +14,7 @@ sources:
   - "https://gumroad.com/help/article/155-things-you-cant-sell-on-gumroad"
   - "https://polar.sh/docs/merchant-of-record/supported-countries"
   - "https://polar.sh/docs/merchant-of-record/fees"
-  - "https://polar.sh/docs/merchant-of-record/acceptable-use"
+  - "https://polar.sh/legal/acceptable-use-policy"
   - "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories"
   - "https://docs.dodopayments.com/features/payment-methods/india"
   - "https://dodopayments.com/pricing"
@@ -78,7 +78,7 @@ As a rough guide, here is our arithmetic on the published base rates for one $20
 ## How you get paid
 
 - **Gumroad:** bank payout in INR, $100 minimum, held at least 7 days on weekly, monthly or quarterly schedules.
-- **Polar:** Polar passes on Stripe's [payout fees](https://polar.sh/docs/merchant-of-record/fees): $2 per month with active payouts, 0.25% + 25 cents per payout, and currency conversion of up to 1% outside the EU. You start withdrawals yourself.
+- **Polar:** Polar passes on Stripe's [payout fees](https://polar.sh/docs/features/finance/payouts): 0.25% + 25 cents per payout, a cross-border transfer fee of 0% to 1.25% depending on the payout account's country, and $2 on a payout when there was no other payout in the previous 30 days. You start withdrawals yourself.
 - **Dodo Payments:** regular payouts are free, with a $5 fee on payouts under $1,000. Dodo lists $25 for USD SWIFT payouts to non-US businesses.
 - **Creem:** pays out on the 1st and 15th of each month, to a bank account or a USDC wallet. Its supported countries page lists a local bank payout fee of 7 EUR/USD or 1% of the payout, whichever is higher.
 - **Paddle:** pays monthly once your balance passes your threshold (minimum $100), by wire transfer or Payoneer, and sends payouts by the 15th. A wire in a currency that differs from your bank's country goes by SWIFT for $15. Payoneer payouts carry Payoneer's own fees.
@@ -87,7 +87,7 @@ Your bank may also charge to receive an international transfer. We did not verif
 
 ## Product rules to check
 
-- **AI tools:** Gumroad does not allow AI services. Polar accepts software and SaaS but lists AI content generation tools among products that need extra review before approval, per its [acceptable use policy](https://polar.sh/docs/merchant-of-record/acceptable-use). See [selling AI apps](/sell/ai-apps/) for more.
+- **AI tools:** Gumroad does not allow AI services. Polar accepts software and SaaS but lists AI content generation tools among products that need extra review before approval, per its [acceptable use policy](https://polar.sh/legal/acceptable-use-policy). See [selling AI apps](/sell/ai-apps/) for more.
 - **eBooks and templates:** Gumroad allows them if you created them, but not resale of products you did not create. Polar lists eBooks as needing extra review.
 - **Services:** Gumroad does not allow services fulfilled outside Gumroad. We have not checked each alternative's service rules for this page, so check before you apply.
 

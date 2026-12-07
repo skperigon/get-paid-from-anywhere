@@ -10,7 +10,7 @@ checkedOn: "2026-11-18"
 sources:
   - "https://polar.sh/docs/merchant-of-record/fees"
   - "https://polar.sh/docs/merchant-of-record/supported-countries"
-  - "https://polar.sh/docs/merchant-of-record/acceptable-use"
+  - "https://polar.sh/legal/acceptable-use-policy"
   - "https://www.creem.io/pricing"
   - "https://docs.creem.io/merchant-of-record/finance/payouts"
   - "https://docs.creem.io/merchant-of-record/finance/payout-accounts"
@@ -93,7 +93,7 @@ Creem says that if your country is not on its list, you cannot use Creem yet. Ne
 
 Creem reviews each store before it can take live payments, typically in 1 to 2 working days. It requires a live product on your own custom domain, a privacy policy and terms of service, visible pricing, a support email shown on your site and no fake reviews or inflated user counts. It does not accept free hosting subdomains, social profiles or marketplace pages as your website. Polar also reviews accounts and may ask for more information on restricted products.
 
-Sources: [Polar acceptable use](https://polar.sh/docs/merchant-of-record/acceptable-use) and [Creem account reviews](https://docs.creem.io/merchant-of-record/account-reviews/account-reviews).
+Sources: [Polar acceptable use](https://polar.sh/legal/acceptable-use-policy) and [Creem account reviews](https://docs.creem.io/merchant-of-record/account-reviews/account-reviews).
 
 ## Which to pick
 

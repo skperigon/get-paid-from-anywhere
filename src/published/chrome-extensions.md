@@ -16,7 +16,7 @@ sources:
   - "https://docs.lemonsqueezy.com/help/getting-started/fees"
   - "https://docs.lemonsqueezy.com/help/licensing/generating-license-keys"
   - "https://docs.lemonsqueezy.com/help/licensing/license-api"
-  - "https://polar.sh/docs/merchant-of-record/acceptable-use"
+  - "https://polar.sh/legal/acceptable-use-policy"
   - "https://polar.sh/docs/merchant-of-record/fees"
   - "https://polar.sh/docs/features/benefits/license-keys"
   - "https://docs.dodopayments.com/miscellaneous/merchant-acceptance"
@@ -74,7 +74,7 @@ An MoR checkout on your own site handles the card data part, since the customer 
 | [Polar](/provider/polar/) | Not named. Accepts software and SaaS | Third-party content downloaders, tools that circumvent other services' rules or paywalls, macros and cheats, API and IP cloaking, spyware. VPN and marketing and outreach tools need closer review | Yes, with activation limits, usage quotas and a validation API | Starter 5% + 50 cents. Paid plans lower the rate for a monthly fee |
 | [Dodo Payments](/provider/dodo-payments/) | Welcomes templates, plugins and apps | Scraping and mass outreach tools, proxy and anti-terms tools, bots and engagement manipulation, VPN | Yes, as a License Key entitlement with activate, validate and deactivate endpoints | 4% + 40 cents for US domestic cards and wallets |
 
-Sources: [Paddle acceptable use](https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle), [Lemon Squeezy prohibited products](https://docs.lemonsqueezy.com/help/getting-started/prohibited-products), [Polar acceptable use](https://polar.sh/docs/merchant-of-record/acceptable-use), [Dodo merchant acceptance](https://docs.dodopayments.com/miscellaneous/merchant-acceptance), plus the license key and fee pages listed below.
+Sources: [Paddle acceptable use](https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle), [Lemon Squeezy prohibited products](https://docs.lemonsqueezy.com/help/getting-started/prohibited-products), [Polar acceptable use](https://polar.sh/legal/acceptable-use-policy), [Dodo merchant acceptance](https://docs.dodopayments.com/miscellaneous/merchant-acceptance), plus the license key and fee pages listed below.
 
 ## What each provider says
 
@@ -107,7 +107,7 @@ Fees, from the [Lemon Squeezy fees page](https://docs.lemonsqueezy.com/help/gett
 
 ### Polar
 
-Polar's [acceptable use policy](https://polar.sh/docs/merchant-of-record/acceptable-use) (effective October 1, 2026 on that page) accepts software and SaaS and does not mention extensions. It lists license keys as one way Polar can fulfil a sale.
+Polar's [acceptable use policy](https://polar.sh/legal/acceptable-use-policy) (effective October 1, 2026 on that page) accepts software and SaaS and does not mention extensions. It lists license keys as one way Polar can fulfil a sale.
 
 Prohibited items that often apply to extensions:
 

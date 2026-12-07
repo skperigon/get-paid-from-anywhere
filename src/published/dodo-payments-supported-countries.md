@@ -3,10 +3,10 @@ order: 1
 idea: 25
 status: published
 path: "guides/dodo-payments-supported-countries"
-title: "Dodo Payments supported countries, explained (checked 2026-10-22)"
+title: "Dodo Payments supported countries, explained (checked 2026-12-06)"
 h1: "Dodo Payments supported countries, explained"
 description: "How Dodo Payments decides seller eligibility by ID country, which countries are grandfathered since March 2026, and what that means for founders in India, Nigeria, Bangladesh, Pakistan and Brazil."
-checkedOn: "2026-10-22"
+checkedOn: "2026-12-06"
 sources:
   - "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories"
   - "https://dodopayments.com/pricing"
@@ -16,7 +16,7 @@ faqs:
   - q: "Can new sellers from Nigeria or Bangladesh join Dodo Payments?"
     a: "No. Since March 23, 2026, Dodo lists Nigeria and Bangladesh as grandfathered. Merchants who joined before then are kept, and new merchants from those countries are not eligible."
   - q: "Is Pakistan supported by Dodo Payments?"
-    a: "Pakistan was not on Dodo's accepted countries list when we checked on 2026-10-22."
+    a: "Pakistan was not on Dodo's accepted countries list when we checked on 2026-12-06."
 ---
 
 Dodo Payments is a merchant of record: it sells to your customers, handles sales tax and VAT, and pays you out. Before you build on it, check one thing first: whether you are eligible. Dodo's rules are stricter than a simple country list, and they changed in March 2026.
@@ -39,7 +39,7 @@ Bangladesh, Egypt, Equatorial Guinea, Eritrea, Marshall Islands, Micronesia, Mor
 
 ## Status for five large founder markets
 
-| Country | Dodo status (2026-10-22) |
+| Country | Dodo status (2026-12-06) |
 | --- | --- |
 | [India](/country/india/) | Listed |
 | [Brazil](/country/brazil/) | Listed |
@@ -47,7 +47,7 @@ Bangladesh, Egypt, Equatorial Guinea, Eritrea, Marshall Islands, Micronesia, Mor
 | [Nigeria](/country/nigeria/) | Existing merchants only |
 | [Bangladesh](/country/bangladesh/) | Existing merchants only |
 
-Source: [Dodo accepted countries](https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories).
+Source: [Dodo accepted countries](https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories). On 2026-12-06 the page listed 177 accepted countries and territories. Dodo says payouts are only available in listed countries and that the list changes over time.
 
 ## What Dodo charges
 
@@ -58,7 +58,8 @@ From Dodo's [pricing page](https://dodopayments.com/pricing):
 - 4% + 15 cents for India domestic INR payments
 - plus 3% for PayPal and for buy now, pay later
 - $30 per dispute, $1 per refund, $25 for USD SWIFT payouts
+- standard payouts free, with a $5 fee on payouts under $1,000
 
 ## If Dodo does not accept you
 
-See the [provider index](/providers/) for other merchants of record. Paddle and Polar each publish their own country rules, and the country pages compare them side by side. Lemon Squeezy has closed to new sellers.
+See the [provider index](/providers/) for other merchants of record. Paddle and Polar each publish their own country rules, and the country pages compare them side by side. Lemon Squeezy has closed to new sellers. The [Stripe alternatives](/stripe-alternatives/) hub links every country guide.

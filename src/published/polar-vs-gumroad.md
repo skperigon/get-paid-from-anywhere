@@ -10,7 +10,7 @@ checkedOn: "2026-11-16"
 sources:
   - "https://polar.sh/docs/merchant-of-record/fees"
   - "https://polar.sh/docs/merchant-of-record/supported-countries"
-  - "https://polar.sh/docs/merchant-of-record/acceptable-use"
+  - "https://polar.sh/legal/acceptable-use-policy"
   - "https://gumroad.com/pricing"
   - "https://gumroad.com/help/article/66-gumroads-fees"
   - "https://gumroad.com/help/article/13-getting-paid"
@@ -60,7 +60,7 @@ Polar's own example applies its fees to the total transaction value, including V
 
 ## How you get paid
 
-- **Polar:** payouts go through Stripe Connect Express. Polar says it adds no markup and passes on Stripe's payout fees: $2 per month of active payouts, 0.25% + 25 cents per payout, and currency conversion from 0.25% in the EU to 1% elsewhere. You withdraw manually and choose when.
+- **Polar:** payouts go through Stripe Connect Express. Polar says it adds no markup and passes on Stripe's payout fees: 0.25% + 25 cents per payout, a cross-border transfer fee of 0% to 1.25% depending on the payout account's country, and $2 on a payout when there was no other payout in the previous 30 days. You withdraw manually and choose when.
 - **Gumroad:** you get paid to a local bank account in your local currency where Gumroad supports it, and by PayPal in USD where it does not. PayPal payouts have a 2% payout fee. Gumroad does not pay out to Payoneer, Wise, check or wire transfer. The minimum payout is $100, higher in some countries. You can choose daily (US only, with conditions), weekly, monthly or quarterly payouts, and on the weekly, monthly and quarterly schedules each sale is held at least 7 days. US creators can take instant payouts for a 3% fee. The page lists no fee for standard bank payouts.
 
 Sources: [Polar fees](https://polar.sh/docs/merchant-of-record/fees) and [Getting paid by Gumroad](https://gumroad.com/help/article/13-getting-paid).
@@ -91,7 +91,7 @@ Apart from Morocco, Gibraltar and naming differences, the two lists matched when
 - **Polar** says it serves software companies, including B2B SaaS, consumer software and games, and is not designed for businesses whose main offering is human services or physical goods. Its acceptable use policy (effective October 1, 2026) lists products that need closer review, including eBooks, AI content generation tools and chatbot generators.
 - **Gumroad** says you can sell digital products, e-books, courses, tutorials and memberships. Its list of things not allowed includes reselling products you did not create, AI services fulfilled outside Gumroad, web hosting, event tickets, physical products and services fulfilled outside Gumroad.
 
-Sources: [Polar acceptable use](https://polar.sh/docs/merchant-of-record/acceptable-use), [Gumroad pricing](https://gumroad.com/pricing) and [things not allowed on Gumroad](https://gumroad.com/help/article/155-things-you-cant-sell-on-gumroad). Gumroad's [sales tax page](https://gumroad.com/help/article/121-sales-tax-on-gumroad) covers how it handles VAT.
+Sources: [Polar acceptable use](https://polar.sh/legal/acceptable-use-policy), [Gumroad pricing](https://gumroad.com/pricing) and [things not allowed on Gumroad](https://gumroad.com/help/article/155-things-you-cant-sell-on-gumroad). Gumroad's [sales tax page](https://gumroad.com/help/article/121-sales-tax-on-gumroad) covers how it handles VAT.
 
 ## Which to pick
 

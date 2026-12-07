@@ -38,7 +38,7 @@ Polar and Lemon Squeezy are both merchants of record for software and digital pr
 | Paid plans | Pro $20/month: 3.8% + 40 cents. Growth $100/month: 3.6% + 35 cents. Scale $400/month: 3.4% + 30 cents. | None listed on the pricing page |
 | International cards | plus 1.5% for non-US cards | Lemon Squeezy notes some payments may carry additional fees |
 | Disputes | $15 | Not shown on the pricing page |
-| Payout costs | Stripe fees passed through: $2 per month with active payouts, 0.25% + 25 cents per payout, FX of 0.25% to 1% | Not shown on the pricing page |
+| Payout costs | Stripe fees passed through: 0.25% + 25 cents per payout, a cross-border fee of 0% to 1.25% by payout country, and $2 on a payout after 30 days with no other payout | Not shown on the pricing page |
 
 Sources: [Polar fees](https://polar.sh/docs/merchant-of-record/fees), [Lemon Squeezy pricing](https://www.lemonsqueezy.com/pricing).
 

@@ -3,10 +3,10 @@ order: 300
 idea: 300
 status: published
 path: "stripe-alternatives"
-title: "Stripe alternatives for founders outside supported countries (checked 2026-12-03)"
+title: "Stripe alternatives for founders outside supported countries (checked 2026-12-06)"
 h1: "Stripe alternatives"
-description: "Stripe is in about 50 countries. If yours is not one, here is how to get paid: merchants of record, a US company and bank account, and country guides. Sourced and dated 2026-12-03."
-checkedOn: "2026-12-03"
+description: "Stripe is in about 50 countries. If yours is not one, here is how to get paid: merchants of record, a US company and bank account, and country guides. Sourced and dated 2026-12-06."
+checkedOn: "2026-12-06"
 sources:
   - "https://stripe.com/global"
   - "https://polar.sh/docs/merchant-of-record/supported-countries"
@@ -14,18 +14,18 @@ faqs:
   - q: "What is the best Stripe alternative?"
     a: "There is no single best one. For software and digital products, a merchant of record such as Polar, Dodo Payments, Creem or Paddle can pay you out where Stripe does not. For services, a US company with a US bank account and Stripe is the usual route."
   - q: "Why is Stripe not available in my country?"
-    a: "Stripe opens accounts only in the countries on its global availability page. On 2026-12-03 it listed 51 countries and territories, some of them in Preview or Extended network."
+    a: "Stripe opens accounts only in the countries on its global availability page. On 2026-12-06 it listed 51 countries and territories, some of them in Preview or Extended network."
   - q: "Can I use Stripe without a US company?"
     a: "Only if your country is on Stripe's list. If it is not, you can use Stripe through a US company, for example one formed with Stripe Atlas."
   - q: "Do merchants of record handle sales tax?"
     a: "Yes. A merchant of record sells to the customer in its own name and takes on sales tax and VAT. Polar says it takes on the liability for sales tax in every country you sell to."
 ---
 
-Short version: Stripe works in about 50 countries. If yours is not one of them, you have two routes: a merchant of record that pays out to your country, or a US company with a US bank account and Stripe. Stripe's own global availability page, checked 2026-12-03, is the source for the list.
+Short version: Stripe works in about 50 countries. If yours is not one of them, you have two routes: a merchant of record that pays out to your country, or a US company with a US bank account and Stripe. Stripe's own global availability page, checked 2026-12-06, is the source for the list.
 
 ## Why you cannot find Stripe in your country
 
-Stripe only opens accounts in countries on its [global availability page](https://stripe.com/global). On 2026-12-03 that page listed 51 countries. India and Indonesia were marked Preview. Cote d'Ivoire, Ghana, Kenya, Nigeria and South Africa were marked Extended network. Countries such as Vietnam, Turkey, Pakistan, Bangladesh, the Philippines, Egypt, Sri Lanka, Colombia, Argentina and Ukraine were not on it.
+Stripe only opens accounts in countries on its [global availability page](https://stripe.com/global). On 2026-12-06 that page listed 51 countries. India and Indonesia were marked Preview. Cote d'Ivoire, Ghana, Kenya, Nigeria and South Africa were marked Extended network. Countries such as Vietnam, Turkey, Pakistan, Bangladesh, the Philippines, Egypt, Sri Lanka, Colombia, Argentina and Ukraine were not on it.
 
 ## The two routes
 
@@ -41,17 +41,41 @@ Stripe only opens accounts in countries on its [global availability page](https:
 
 - [Stripe account from Bangladesh](/guides/stripe-account-from-bangladesh/)
 - [Stripe alternatives for African founders](/guides/stripe-alternatives-africa/)
+- [Stripe alternatives for Albania](/guides/stripe-alternatives-albania/)
 - [Stripe alternatives for Argentina](/guides/stripe-alternatives-argentina/)
+- [Stripe alternatives for Armenia](/guides/stripe-alternatives-armenia/)
+- [Stripe alternatives for Bahrain](/guides/stripe-alternatives-bahrain/)
+- [Stripe alternatives for Bolivia](/guides/stripe-alternatives-bolivia/)
+- [Stripe alternatives for Chile](/guides/stripe-alternatives-chile/)
 - [Stripe alternatives for Colombia](/guides/stripe-alternatives-colombia/)
+- [Stripe alternatives for Costa Rica](/guides/stripe-alternatives-costa-rica/)
+- [Stripe alternatives for the Dominican Republic](/guides/stripe-alternatives-dominican-republic/)
+- [Stripe alternatives for Ecuador](/guides/stripe-alternatives-ecuador/)
+- [Stripe alternatives for El Salvador](/guides/stripe-alternatives-el-salvador/)
+- [Stripe alternatives for Georgia](/guides/stripe-alternatives-georgia/)
 - [Stripe alternatives for Ghana](/guides/stripe-alternatives-ghana/)
+- [Stripe alternatives for Guatemala](/guides/stripe-alternatives-guatemala/)
+- [Stripe alternatives for Jordan](/guides/stripe-alternatives-jordan/)
+- [Stripe alternatives for Kazakhstan](/guides/stripe-alternatives-kazakhstan/)
+- [Stripe alternatives for Moldova](/guides/stripe-alternatives-moldova/)
+- [Stripe alternatives for Oman](/guides/stripe-alternatives-oman/)
+- [Stripe alternatives for Panama](/guides/stripe-alternatives-panama/)
+- [Stripe alternatives for Paraguay](/guides/stripe-alternatives-paraguay/)
+- [Stripe alternatives for Peru](/guides/stripe-alternatives-peru/)
+- [Stripe alternatives for Qatar](/guides/stripe-alternatives-qatar/)
+- [Stripe alternatives for Saudi Arabia](/guides/stripe-alternatives-saudi-arabia/)
 - [Stripe alternatives for Sri Lanka](/guides/stripe-alternatives-sri-lanka/)
+- [Stripe alternatives for Tunisia](/guides/stripe-alternatives-tunisia/)
 - [Stripe alternatives for Turkey](/guides/stripe-alternatives-turkey/)
 - [Stripe alternatives for Ukraine](/guides/stripe-alternatives-ukraine/)
+- [Stripe alternatives for Uruguay](/guides/stripe-alternatives-uruguay/)
+- [Stripe alternatives for Uzbekistan](/guides/stripe-alternatives-uzbekistan/)
 - [Stripe alternatives for Vietnam](/guides/stripe-alternatives-vietnam/)
 - [All country pages](/countries/)
 
 ## Provider comparisons
 
+- [Creem vs Dodo Payments](/compare/creem-vs-dodo-payments/)
 - [Dodo Payments vs Paddle](/compare/dodo-payments-vs-paddle/)
 - [Dodo Payments vs Stripe](/compare/dodo-payments-vs-stripe/)
 - [Polar vs Creem](/compare/polar-vs-creem/)
@@ -60,6 +84,7 @@ Stripe only opens accounts in countries on its [global availability page](https:
 - [Polar vs Lemon Squeezy](/compare/polar-vs-lemon-squeezy/)
 - [Polar vs Paddle](/compare/polar-vs-paddle/)
 - [Polar vs Stripe](/compare/polar-vs-stripe/)
+- [doola vs Northwest Registered Agent](/compare/doola-vs-northwest-registered-agent/)
 
 ## Sell what you make
 

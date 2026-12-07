@@ -15,7 +15,7 @@ sources:
   - "https://docs.lemonsqueezy.com/help/getting-started/prohibited-products"
   - "https://docs.lemonsqueezy.com/help/payments/merchant-of-record"
   - "https://polar.sh/docs/merchant-of-record/fees"
-  - "https://polar.sh/docs/merchant-of-record/acceptable-use"
+  - "https://polar.sh/legal/acceptable-use-policy"
   - "https://dodopayments.com/pricing"
   - "https://docs.dodopayments.com/miscellaneous/merchant-acceptance"
   - "https://stripe.com/pricing"
@@ -59,7 +59,7 @@ Trade-offs that show up on the providers' own pages:
 | [Dodo Payments](/provider/dodo-payments/) | Yes | Welcomes SaaS and AI products | 4% + 40 cents for US domestic cards and wallets |
 | [Stripe](/provider/stripe/) Managed Payments | Yes (separate product) | SaaS tax codes are supported for eligible digital products | MoR fee is added on top of Payments fees; public percentage not clearly shown on the pricing page content we read |
 
-Sources: [Paddle pricing](https://www.paddle.com/pricing), [Paddle acceptable use](https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle), [Lemon Squeezy pricing](https://www.lemonsqueezy.com/pricing), [Lemon Squeezy prohibited products](https://docs.lemonsqueezy.com/help/getting-started/prohibited-products), [Polar fees](https://polar.sh/docs/merchant-of-record/fees), [Polar acceptable use](https://polar.sh/docs/merchant-of-record/acceptable-use), [Dodo pricing](https://dodopayments.com/pricing), [Dodo merchant acceptance](https://docs.dodopayments.com/miscellaneous/merchant-acceptance), [Stripe pricing](https://stripe.com/pricing), [Stripe Managed Payments eligibility](https://docs.stripe.com/payments/managed-payments/eligibility).
+Sources: [Paddle pricing](https://www.paddle.com/pricing), [Paddle acceptable use](https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle), [Lemon Squeezy pricing](https://www.lemonsqueezy.com/pricing), [Lemon Squeezy prohibited products](https://docs.lemonsqueezy.com/help/getting-started/prohibited-products), [Polar fees](https://polar.sh/docs/merchant-of-record/fees), [Polar acceptable use](https://polar.sh/legal/acceptable-use-policy), [Dodo pricing](https://dodopayments.com/pricing), [Dodo merchant acceptance](https://docs.dodopayments.com/miscellaneous/merchant-acceptance), [Stripe pricing](https://stripe.com/pricing), [Stripe Managed Payments eligibility](https://docs.stripe.com/payments/managed-payments/eligibility).
 
 ## Fees that matter for subscriptions
 
@@ -112,7 +112,7 @@ Lemon Squeezy's [prohibited products page](https://docs.lemonsqueezy.com/help/ge
 
 ### Polar
 
-Polar's [acceptable use policy](https://polar.sh/docs/merchant-of-record/acceptable-use) (effective date on that page: October 1, 2026) lists Software and SaaS under acceptable products, plus digital products and premium content or access. It says Polar serves software companies and is not designed for primary human services or physical goods. Prohibited and restricted lists cover marketplaces, adult content, gambling, many financial services, medical advice, and several AI generation categories that need closer review.
+Polar's [acceptable use policy](https://polar.sh/legal/acceptable-use-policy) (effective date on that page: October 1, 2026) lists Software and SaaS under acceptable products, plus digital products and premium content or access. It says Polar serves software companies and is not designed for primary human services or physical goods. Prohibited and restricted lists cover marketplaces, adult content, gambling, many financial services, medical advice, and several AI generation categories that need closer review.
 
 ### Dodo Payments
 
