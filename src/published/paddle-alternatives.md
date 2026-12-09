@@ -3,9 +3,9 @@ order: 20
 idea: 24
 status: published
 path: "guides/paddle-alternatives"
-title: "Paddle alternatives: fees, payouts and countries (checked 2026-12-06)"
-h1: "Paddle alternatives"
-description: "Polar and Dodo Payments are the main merchant of record alternatives to Paddle now that Lemon Squeezy has closed to new sellers. How their fees, payout schedules, seller countries and product rules compare, with a source and date for every fact. Lemon Squeezy has closed to new sellers."
+title: "Paddle Alternatives 2026: Polar, Dodo Fees and Countries"
+h1: "Paddle alternatives in 2026: Polar and Dodo Payments compared"
+description: "Polar and Dodo Payments are the 2 main Paddle alternatives open to new sellers in 2026. Fees, payout speed and seller countries compared."
 checkedOn: "2026-12-06"
 sources:
   - "https://www.paddle.com/pricing"
@@ -26,6 +26,8 @@ sources:
   - "https://www.paddle.com/solutions/sell-digital-products"
   - "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy"
 faqs:
+  - q: "Which countries does Paddle support?"
+    a: "Paddle says it works with software businesses anywhere in the world except a list of 28 unsupported countries and regions. The list includes Afghanistan, Belarus, Cuba, Iran, Iraq, North Korea, Russia, Syria, Venezuela, Yemen, Zimbabwe and five regions of Ukraine. Paddle also blocks purchases from buyers in some of these places. Checked on Paddle's supported countries page on 2026-12-09."
   - q: "What is the main reason to look for a Paddle alternative?"
     a: "Usually product rules or payout timing. Paddle says it is built for software companies and is not a fit if your main offering is human services or physical goods. Its digital products page names e-books, courses and audio files, but not templates or design assets. Paddle also pays out once a month, by the 15th, once your balance is over a threshold of at least $100. All checked on 2026-12-06."
   - q: "Which Paddle alternative pays out fastest?"
@@ -38,15 +40,15 @@ faqs:
     a: "Polar and Dodo Payments both allow them but say eBooks get closer review before approval."
 ---
 
-> **Update 2026-11-20:** Lemon Squeezy closed new store sign-ups on Nov 16, 2026 and will stop processing payments on Mar 31, 2027 ([source](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy), rechecked 2026-12-06). It is no longer an option for new sellers. We keep its rows and numbers below, marked closed, only so existing Lemon Squeezy sellers can compare. For a new store, use Paddle, Polar or Dodo Payments, and check each one's country and product rules.
+> **Update 2026-11-20:** Lemon Squeezy closed new store sign-ups on Nov 16, 2026 and will stop processing payments on Mar 31, 2027 ([source](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy), rechecked 2026-12-09). It is no longer an option for new sellers. We keep its rows and numbers below, marked closed, only so existing Lemon Squeezy sellers can compare. For a new store, use Paddle, Polar or Dodo Payments, and check each one's country and product rules.
 
-Paddle is a merchant of record: it sells to your customer, handles sales tax and VAT, and pays you out. The main alternatives that work the same way are [Polar](/provider/polar/) and [Dodo Payments](/provider/dodo-payments/). [Lemon Squeezy](/provider/lemon-squeezy/) did too, but it closed to new sellers on Nov 16, 2026. This page compares them on fees, payouts, seller countries and product rules. Facts come from each provider's own pages, checked on 2026-12-06.
+The short list: [Polar](/provider/polar/) if you want to withdraw when you choose or sell eBooks and templates, and [Dodo Payments](/provider/dodo-payments/) if most sales are US card payments. Both are merchants of record like Paddle: they sell to your customer, handle sales tax and VAT, and pay you out. Paddle charges 5% + 50 cents per checkout transaction and pays out once a month (Paddle pricing and payout pages, checked 2026-12-09). [Lemon Squeezy](/provider/lemon-squeezy/) was another, but it closed to new sellers on Nov 16, 2026. This page compares all four on fees, payouts, seller countries and product rules. Facts come from each provider's own pages, checked on 2026-12-06. We rechecked the Paddle, Lemon Squeezy, Polar fee and Dodo pricing pages on 2026-12-09.
 
 ## Why people look for an alternative
 
 - Software only. Paddle says it works with software companies, including B2B SaaS, consumer software and games. If your main offering is human services or physical goods, Paddle says it is not a good fit. Source: [Paddle acceptable use](https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle).
 - Monthly payouts. Paddle pays out once a month. On the 1st, a balance over your payout threshold (minimum $100) converts to a payout, and Paddle sends it by the 15th. Source: [Paddle payouts](https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid).
-- Unsupported countries. Paddle cannot support sellers operating from a list of countries and regions, including Afghanistan, Belarus, Cuba, Iran, Iraq, Libya, Russia, Somalia, Sudan, Syria, Venezuela, Yemen and Zimbabwe. Source: [Paddle supported countries](https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle).
+- Unsupported countries. Paddle cannot support sellers operating from a list of 28 countries and regions (checked 2026-12-09), including Afghanistan, Belarus, Cuba, Iran, Iraq, Libya, Russia, Somalia, Sudan, Syria, Venezuela, Yemen and Zimbabwe. Source: [Paddle supported countries](https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle).
 
 ## Fees compared
 

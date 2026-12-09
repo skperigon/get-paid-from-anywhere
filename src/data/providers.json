@@ -444,9 +444,9 @@
       "facts": [
         {
           "label": "Seller countries",
-          "value": "Sellers from anywhere except a published list of unsupported countries and regions, including Afghanistan, Belarus, Burma (Myanmar), Cuba, Iran, Iraq, Mali, North Korea, Russia, Syria, Venezuela, Yemen, Zimbabwe and five regions of Ukraine.",
+          "value": "Sellers from anywhere except a published list of 28 unsupported countries and regions, including Afghanistan, Belarus, Burma (Myanmar), Cuba, Iran, Iraq, Mali, North Korea, Russia, Syria, Venezuela, Yemen, Zimbabwe and five regions of Ukraine.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-11-19"
+          "checkedOn": "2026-12-09"
         },
         {
           "label": "Fee",
@@ -464,7 +464,7 @@
           "label": "Payouts",
           "value": "Monthly. Balances over your threshold (minimum $100) convert on the 1st and are sent by the 15th, by wire transfer or Payoneer. No on-demand withdrawals.",
           "source": "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid",
-          "checkedOn": "2026-11-19"
+          "checkedOn": "2026-12-09"
         },
         {
           "label": "Payout fees",
@@ -612,6 +612,26 @@
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
           "checkedOn": "2026-11-23"
         }
+      },
+      "seo": {
+        "title": "Paddle Fees, Payouts and Supported Countries (2026)",
+        "description": "Paddle charges 5% + 50 cents per sale, pays out monthly by the 15th, and rejects sellers in 28 listed countries and regions. Checked Dec 9, 2026.",
+        "h1": "Paddle: fees, payouts and supported countries",
+        "lede": "Paddle is a merchant of record for software, SaaS and apps, including recurring subscriptions. It charges 5% + 50 cents per checkout transaction with no monthly fee, pays out once a month by the 15th, and accepts software sellers anywhere except 28 listed countries and regions. Checked on Paddle's pricing, payout and supported countries pages on 2026-12-09.",
+        "faqs": [
+          {
+            "q": "Does Paddle support recurring subscriptions?",
+            "a": "Yes. Paddle's pricing page says its 5% + 50 cents fee has no extra cost for managing payments or migrating your subscriptions, and that Paddle handles customer questions about payments, subscriptions and cancellations. No subscription surcharge is listed. Checked on 2026-12-09."
+          },
+          {
+            "q": "Which countries does Paddle support?",
+            "a": "Paddle says it works with software businesses anywhere in the world except 28 unsupported countries and regions, including Afghanistan, Belarus, Cuba, Iran, Russia, Syria, Venezuela and five regions of Ukraine. Checked on 2026-12-09."
+          },
+          {
+            "q": "When does Paddle pay out?",
+            "a": "Once a month. On the 1st, a balance over your payout threshold (minimum $100) becomes a payout, and Paddle sends it by the 15th by wire transfer or Payoneer. You cannot withdraw on demand. Checked on 2026-12-09."
+          }
+        ]
       }
     },
     {

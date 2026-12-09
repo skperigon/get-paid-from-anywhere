@@ -18,14 +18,15 @@ const related = data.providers.filter((o) => o.slug !== p.slug && groupOf(o)?.ke
 const guides = pagesLinkingTo(`/provider/${p.slug}/`);
 const aff = isAffiliate(p);
 const pc = prosCons(p);
-const title = `${p.name}: countries, fees and merchant of record status`;
-const description = `${p.name} facts for founders outside the US and EU: ${p.category.toLowerCase()}, fees and country eligibility, each with a source link. Checked ${checked}.`;
+const seo = p.seo || {};
+const title = seo.title || `${p.name}: countries, fees and merchant of record status`;
+const description = seo.description || `${p.name} facts for founders outside the US and EU: ${p.category.toLowerCase()}, fees and country eligibility, each with a source link. Checked ${checked}.`;
 ---
-<Base title={title} description={description} crumb={p.name} dateModified={checked}>
-  <h1>{p.name}</h1>
+<Base title={title} description={description} faqs={seo.faqs || []} crumb={p.name} dateModified={checked}>
+  <h1>{seo.h1 || p.name}</h1>
   <p class="ptype">{p.category}. {plainType(p)}.</p>
   <Byline date={checked} />
-  <p class="lede">{p.summary}</p>
+  <p class="lede">{seo.lede || p.summary}</p>
   {(pc.pros.length > 0 || pc.cons.length > 0) && <div class="ppc">
     {pc.pros.length > 0 && <div><h2 class="ppc-h">Good to know</h2><ul>{pc.pros.map((x) => <li>{x}</li>)}</ul></div>}
     {pc.cons.length > 0 && <div><h2 class="ppc-h">Watch for</h2><ul>{pc.cons.map((x) => <li>{x}</li>)}</ul></div>}
@@ -56,6 +57,7 @@ const description = `${p.name} facts for founders outside the US and EU: ${p.cat
       <p><small>What each answer means is on <a href={u('/methodology/')}>How we pick</a>.</small></p>
     </>
   )}
+  {seo.faqs && seo.faqs.length > 0 && (<><h2>Common questions</h2>{seo.faqs.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}</>)}
   <div class="note"><strong>Verify with the provider.</strong> Fees and eligibility change. Check {p.name}'s own site before you sign up.</div>
 
   {guides.length > 0 && (<>
