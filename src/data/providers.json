@@ -315,6 +315,42 @@
           "note": "Mongolia is not on Stripe's global availability list.",
           "source": "https://stripe.com/global",
           "checkedOn": "2026-12-07"
+        },
+        "bosnia-and-herzegovina": {
+          "status": "not-listed",
+          "note": "Bosnia and Herzegovina is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-08"
+        },
+        "north-macedonia": {
+          "status": "not-listed",
+          "note": "North Macedonia is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-08"
+        },
+        "tanzania": {
+          "status": "not-listed",
+          "note": "Tanzania is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-08"
+        },
+        "rwanda": {
+          "status": "not-listed",
+          "note": "Rwanda is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-08"
+        },
+        "ethiopia": {
+          "status": "not-listed",
+          "note": "Ethiopia is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-08"
+        },
+        "cambodia": {
+          "status": "not-listed",
+          "note": "Cambodia is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-08"
         }
       }
     },
@@ -1067,6 +1103,42 @@
           "note": "Mongolia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
           "checkedOn": "2026-12-07"
+        },
+        "bosnia-and-herzegovina": {
+          "status": "listed",
+          "note": "Bosnia and Herzegovina is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-08"
+        },
+        "north-macedonia": {
+          "status": "listed",
+          "note": "North Macedonia is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-08"
+        },
+        "tanzania": {
+          "status": "listed",
+          "note": "Tanzania is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-08"
+        },
+        "rwanda": {
+          "status": "listed",
+          "note": "Rwanda is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-08"
+        },
+        "ethiopia": {
+          "status": "listed",
+          "note": "Ethiopia is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-08"
+        },
+        "cambodia": {
+          "status": "listed",
+          "note": "Cambodia is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-08"
         }
       }
     },
@@ -1379,6 +1451,42 @@
           "note": "Mongolia is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
           "checkedOn": "2026-12-07"
+        },
+        "bosnia-and-herzegovina": {
+          "status": "listed",
+          "note": "Bosnia and Herzegovina is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-08"
+        },
+        "north-macedonia": {
+          "status": "listed",
+          "note": "North Macedonia is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-08"
+        },
+        "tanzania": {
+          "status": "listed",
+          "note": "Tanzania is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-08"
+        },
+        "rwanda": {
+          "status": "listed",
+          "note": "Rwanda is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-08"
+        },
+        "ethiopia": {
+          "status": "listed",
+          "note": "Ethiopia is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-08"
+        },
+        "cambodia": {
+          "status": "listed",
+          "note": "Cambodia is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-08"
         }
       }
     },
