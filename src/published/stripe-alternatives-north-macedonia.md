@@ -1,11 +1,11 @@
 ---
-order: 74
-idea: 74
-status: ready
-path: "guides/stripe-alternatives-tanzania"
-title: "Stripe alternatives for Tanzania: how to get paid (checked 2026-12-08)"
-h1: "Stripe alternatives for Tanzania"
-description: "Stripe does not list Tanzania on its global availability page (checked 2026-12-08), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem all list Tanzania for payouts. Creem flags Tanzania for possible bank transfer partner restrictions. Fees, payout rules and the US company route, each with a source and a checked date."
+order: 73
+idea: 73
+status: published
+path: "guides/stripe-alternatives-north-macedonia"
+title: "Stripe alternatives for North Macedonia: how to get paid (checked 2026-12-08)"
+h1: "Stripe alternatives for North Macedonia"
+description: "Stripe does not list North Macedonia on its global availability page (checked 2026-12-08), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem all list North Macedonia for payouts. Fees, payout rules and the US company route, each with a source and a checked date."
 checkedOn: "2026-12-08"
 sources:
   - "https://stripe.com/global"
@@ -20,28 +20,28 @@ sources:
   - "https://www.creem.io/pricing"
   - "https://docs.creem.io/merchant-of-record/finance/payouts"
 faqs:
-  - q: "Can I use Stripe in Tanzania?"
-    a: "Not directly. Stripe's global availability page did not list Tanzania on 2026-12-08. You can use Stripe through a US company, for example one formed with Stripe Atlas, which says founders can apply from almost anywhere in the world. Check Atlas's own terms first."
-  - q: "What is the best Stripe alternative in Tanzania?"
-    a: "It depends on what you sell. On 2026-12-08, Polar, Dodo Payments and Creem listed Tanzania for payouts. Compare their fees, payout costs and product rules before you pick."
-  - q: "Do I need a US company to get paid from Tanzania?"
-    a: "Not always. A merchant of record that lists Tanzania can pay you out without one. A US company opens more providers but adds cost, tax filings and the need for a US bank account."
+  - q: "Can I use Stripe in North Macedonia?"
+    a: "Not directly. Stripe's global availability page did not list North Macedonia on 2026-12-08. You can use Stripe through a US company, for example one formed with Stripe Atlas, which says founders can apply from almost anywhere in the world. Check Atlas's own terms first."
+  - q: "What is the best Stripe alternative in North Macedonia?"
+    a: "It depends on what you sell. On 2026-12-08, Polar, Dodo Payments and Creem listed North Macedonia for payouts. Compare their fees, payout costs and product rules before you pick."
+  - q: "Do I need a US company to get paid from North Macedonia?"
+    a: "Not always. A merchant of record that lists North Macedonia can pay you out without one. A US company opens more providers but adds cost, tax filings and the need for a US bank account."
   - q: "Are these fees the final cost?"
     a: "No. They are the base rates on each price page. Payout fees, currency conversion, dispute fees and extra card fees can apply. Check each provider's pricing page."
 ---
 
-Short version: Stripe does not list Tanzania on its global availability page (checked 2026-12-08), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem all list Tanzania for payouts. Creem flags Tanzania for possible bank transfer partner restrictions.
+Short version: Stripe does not list North Macedonia on its global availability page (checked 2026-12-08), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem all list North Macedonia for payouts.
 
-If you live in Tanzania and want to take card payments from customers abroad, you have two real routes. The first is a merchant of record that pays out to Tanzania. The second is a US company with a US bank account and Stripe. Facts below come from each provider's own pages, checked on 2026-12-08.
+If you live in North Macedonia and want to take card payments from customers abroad, you have two real routes. The first is a merchant of record that pays out to North Macedonia. The second is a US company with a US bank account and Stripe. Facts below come from each provider's own pages, checked on 2026-12-08.
 
-## Who pays out to Tanzania, checked 2026-12-08
+## Who pays out to North Macedonia, checked 2026-12-08
 
-| Provider | Tanzania on its list? | Base fee on its price page | Source |
+| Provider | North Macedonia on its list? | Base fee on its price page | Source |
 | --- | --- | --- | --- |
 | [Stripe](/provider/stripe/) | Not listed | 2.9% + 30 cents on US domestic cards (US pricing page) | [Stripe global availability](https://stripe.com/global), [Stripe pricing](https://stripe.com/pricing) |
 | [Polar](/provider/polar/) | Listed | 5% + 50 cents on the free Starter plan, as low as 3.4% + 30 cents on the $400 a month Scale plan, +1.5% for cards issued outside the US | [Polar supported countries](https://polar.sh/docs/merchant-of-record/supported-countries), [Polar fees](https://polar.sh/docs/merchant-of-record/fees) |
 | [Dodo Payments](/provider/dodo-payments/) | Listed | 4% + 40 cents, +1.5% for cards outside the US, +0.5% on subscriptions | [Dodo accepted countries](https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories), [Dodo pricing](https://dodopayments.com/pricing) |
-| [Creem](https://www.creem.io/pricing) | Listed (marked with a double asterisk for bank transfer partner restrictions) | 3.9% + 40 cents | [Creem supported countries](https://docs.creem.io/merchant-of-record/supported-countries), [Creem pricing](https://www.creem.io/pricing) |
+| [Creem](https://www.creem.io/pricing) | Listed | 3.9% + 40 cents | [Creem supported countries](https://docs.creem.io/merchant-of-record/supported-countries), [Creem pricing](https://www.creem.io/pricing) |
 
 "Listed" means the name appears on the provider's own list. It is not a promise that your account will be approved. Each provider reviews accounts and has its own product rules.
 
@@ -53,9 +53,9 @@ Payout costs come on top of the sale fee:
 
 - Polar passes on Stripe's payout fees ([Polar payouts](https://polar.sh/docs/features/finance/payouts)): 0.25% + $0.25 per payout, plus a cross-border transfer fee of 0% to 1.25% that depends on the payout account's country, and a $2 fee on a payout when you had no other payout in the previous 30 days.
 - Dodo Payments decides eligibility by the country that issued the government ID you verify with, not by where the company is registered. Standard payouts are free, with a $5 fee on payouts under $1,000, and USD SWIFT payouts cost $25, per its pricing page.
-- Creem's payout fee is 7 EUR/USD or 1% of the payout, whichever is higher ([Creem payouts](https://docs.creem.io/merchant-of-record/finance/payouts)). Payouts run on the 1st and 15th of the month, with a 50 USD or 50 EUR minimum balance. Creem marks Tanzania with a double asterisk on its country list, which it says means local bank payouts may have extra limits from its bank transfer partner, for example only personal bank accounts. Check that before you rely on it.
+- Creem's payout fee is 7 EUR/USD or 1% of the payout, whichever is higher ([Creem payouts](https://docs.creem.io/merchant-of-record/finance/payouts)). Payouts run on the 1st and 15th of the month, with a 50 USD or 50 EUR minimum balance.
 
-Compare the options in more detail: [Polar vs Creem](/compare/polar-vs-creem/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/) and [Creem vs Dodo Payments](/compare/creem-vs-dodo-payments/). The [Stripe alternatives](/stripe-alternatives/) hub lists every country guide. Nearby guides: [getting paid from Kenya](/country/kenya/) and [Stripe alternatives in Africa](/guides/stripe-alternatives-africa/).
+Compare the options in more detail: [Polar vs Creem](/compare/polar-vs-creem/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/) and [Creem vs Dodo Payments](/compare/creem-vs-dodo-payments/). The [Stripe alternatives](/stripe-alternatives/) hub lists every country guide. Nearby guides: [Stripe alternatives for Albania](/guides/stripe-alternatives-albania/) and [getting paid from Serbia](/country/serbia/).
 
 ## Route 2: a US company and a US bank account
 
@@ -64,8 +64,8 @@ Stripe Atlas says founders can apply online from almost anywhere in the world to
 ## What to do this week
 
 1. Decide what you sell. Software and digital downloads fit a merchant of record. Services usually do not.
-2. Check the provider's list for Tanzania again on the day you apply, because these lists change.
-3. If a merchant of record lists Tanzania, open an account there first. It is the fastest route.
+2. Check the provider's list for North Macedonia again on the day you apply, because these lists change.
+3. If a merchant of record lists North Macedonia, open an account there first. It is the fastest route.
 4. If none does, or you sell services, plan the US company route and price it.
 
 Verify every fee and rule with the provider before you sign up. This page is information, not legal, tax or financial advice.

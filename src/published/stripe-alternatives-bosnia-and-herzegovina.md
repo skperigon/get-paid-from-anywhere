@@ -1,7 +1,7 @@
 ---
 order: 72
 idea: 72
-status: ready
+status: published
 path: "guides/stripe-alternatives-bosnia-and-herzegovina"
 title: "Stripe alternatives for Bosnia and Herzegovina: how to get paid (checked 2026-12-08)"
 h1: "Stripe alternatives for Bosnia and Herzegovina"
