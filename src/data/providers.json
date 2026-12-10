@@ -351,6 +351,42 @@
           "note": "Cambodia is not on Stripe's global availability list.",
           "source": "https://stripe.com/global",
           "checkedOn": "2026-12-08"
+        },
+        "mauritius": {
+          "status": "not-listed",
+          "note": "Mauritius is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-09"
+        },
+        "botswana": {
+          "status": "not-listed",
+          "note": "Botswana is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-09"
+        },
+        "guyana": {
+          "status": "not-listed",
+          "note": "Guyana is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-09"
+        },
+        "bahamas": {
+          "status": "not-listed",
+          "note": "The Bahamas is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-09"
+        },
+        "bhutan": {
+          "status": "not-listed",
+          "note": "Bhutan is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-09"
+        },
+        "brunei": {
+          "status": "not-listed",
+          "note": "Brunei is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-09"
         }
       }
     },
@@ -1159,6 +1195,42 @@
           "note": "Cambodia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
           "checkedOn": "2026-12-08"
+        },
+        "mauritius": {
+          "status": "listed",
+          "note": "Mauritius is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-09"
+        },
+        "botswana": {
+          "status": "listed",
+          "note": "Botswana is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-09"
+        },
+        "guyana": {
+          "status": "listed",
+          "note": "Guyana is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-09"
+        },
+        "bahamas": {
+          "status": "listed",
+          "note": "The Bahamas is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-09"
+        },
+        "bhutan": {
+          "status": "listed",
+          "note": "Bhutan is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-09"
+        },
+        "brunei": {
+          "status": "listed",
+          "note": "Brunei is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-09"
         }
       }
     },
@@ -1507,6 +1579,42 @@
           "note": "Cambodia is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
           "checkedOn": "2026-12-08"
+        },
+        "mauritius": {
+          "status": "listed",
+          "note": "Mauritius is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-09"
+        },
+        "botswana": {
+          "status": "listed",
+          "note": "Botswana is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-09"
+        },
+        "guyana": {
+          "status": "listed",
+          "note": "Guyana is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-09"
+        },
+        "bahamas": {
+          "status": "listed",
+          "note": "The Bahamas is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-09"
+        },
+        "bhutan": {
+          "status": "listed",
+          "note": "Bhutan is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-09"
+        },
+        "brunei": {
+          "status": "listed",
+          "note": "Brunei is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-09"
         }
       }
     },
