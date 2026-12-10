@@ -1,11 +1,11 @@
 ---
-order: 75
-idea: 75
-status: ready
-path: "guides/stripe-alternatives-rwanda"
-title: "Stripe alternatives for Rwanda: how to get paid (checked 2026-12-08)"
-h1: "Stripe alternatives for Rwanda"
-description: "Stripe does not list Rwanda on its global availability page (checked 2026-12-08), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem all list Rwanda for payouts. Fees, payout rules and the US company route, each with a source and a checked date."
+order: 77
+idea: 77
+status: published
+path: "guides/stripe-alternatives-cambodia"
+title: "Stripe alternatives for Cambodia: how to get paid (checked 2026-12-08)"
+h1: "Stripe alternatives for Cambodia"
+description: "Stripe does not list Cambodia on its global availability page (checked 2026-12-08), so you cannot open a Stripe account there. Among merchants of record, Polar and Dodo Payments list Cambodia for payouts. Creem does not. Fees, payout rules and the US company route, each with a source and a checked date."
 checkedOn: "2026-12-08"
 sources:
   - "https://stripe.com/global"
@@ -20,28 +20,28 @@ sources:
   - "https://www.creem.io/pricing"
   - "https://docs.creem.io/merchant-of-record/finance/payouts"
 faqs:
-  - q: "Can I use Stripe in Rwanda?"
-    a: "Not directly. Stripe's global availability page did not list Rwanda on 2026-12-08. You can use Stripe through a US company, for example one formed with Stripe Atlas, which says founders can apply from almost anywhere in the world. Check Atlas's own terms first."
-  - q: "What is the best Stripe alternative in Rwanda?"
-    a: "It depends on what you sell. On 2026-12-08, Polar, Dodo Payments and Creem listed Rwanda for payouts. Compare their fees, payout costs and product rules before you pick."
-  - q: "Do I need a US company to get paid from Rwanda?"
-    a: "Not always. A merchant of record that lists Rwanda can pay you out without one. A US company opens more providers but adds cost, tax filings and the need for a US bank account."
+  - q: "Can I use Stripe in Cambodia?"
+    a: "Not directly. Stripe's global availability page did not list Cambodia on 2026-12-08. You can use Stripe through a US company, for example one formed with Stripe Atlas, which says founders can apply from almost anywhere in the world. Check Atlas's own terms first."
+  - q: "What is the best Stripe alternative in Cambodia?"
+    a: "It depends on what you sell. On 2026-12-08, Polar and Dodo Payments listed Cambodia for payouts. Compare their fees, payout costs and product rules before you pick."
+  - q: "Do I need a US company to get paid from Cambodia?"
+    a: "Not always. A merchant of record that lists Cambodia can pay you out without one. A US company opens more providers but adds cost, tax filings and the need for a US bank account."
   - q: "Are these fees the final cost?"
     a: "No. They are the base rates on each price page. Payout fees, currency conversion, dispute fees and extra card fees can apply. Check each provider's pricing page."
 ---
 
-Short version: Stripe does not list Rwanda on its global availability page (checked 2026-12-08), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem all list Rwanda for payouts.
+Short version: Stripe does not list Cambodia on its global availability page (checked 2026-12-08), so you cannot open a Stripe account there. Among merchants of record, Polar and Dodo Payments list Cambodia for payouts. Creem does not.
 
-If you live in Rwanda and want to take card payments from customers abroad, you have two real routes. The first is a merchant of record that pays out to Rwanda. The second is a US company with a US bank account and Stripe. Facts below come from each provider's own pages, checked on 2026-12-08.
+If you live in Cambodia and want to take card payments from customers abroad, you have two real routes. The first is a merchant of record that pays out to Cambodia. The second is a US company with a US bank account and Stripe. Facts below come from each provider's own pages, checked on 2026-12-08.
 
-## Who pays out to Rwanda, checked 2026-12-08
+## Who pays out to Cambodia, checked 2026-12-08
 
-| Provider | Rwanda on its list? | Base fee on its price page | Source |
+| Provider | Cambodia on its list? | Base fee on its price page | Source |
 | --- | --- | --- | --- |
 | [Stripe](/provider/stripe/) | Not listed | 2.9% + 30 cents on US domestic cards (US pricing page) | [Stripe global availability](https://stripe.com/global), [Stripe pricing](https://stripe.com/pricing) |
 | [Polar](/provider/polar/) | Listed | 5% + 50 cents on the free Starter plan, as low as 3.4% + 30 cents on the $400 a month Scale plan, +1.5% for cards issued outside the US | [Polar supported countries](https://polar.sh/docs/merchant-of-record/supported-countries), [Polar fees](https://polar.sh/docs/merchant-of-record/fees) |
 | [Dodo Payments](/provider/dodo-payments/) | Listed | 4% + 40 cents, +1.5% for cards outside the US, +0.5% on subscriptions | [Dodo accepted countries](https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories), [Dodo pricing](https://dodopayments.com/pricing) |
-| [Creem](https://www.creem.io/pricing) | Listed | 3.9% + 40 cents | [Creem supported countries](https://docs.creem.io/merchant-of-record/supported-countries), [Creem pricing](https://www.creem.io/pricing) |
+| [Creem](https://www.creem.io/pricing) | Not listed | 3.9% + 40 cents | [Creem supported countries](https://docs.creem.io/merchant-of-record/supported-countries), [Creem pricing](https://www.creem.io/pricing) |
 
 "Listed" means the name appears on the provider's own list. It is not a promise that your account will be approved. Each provider reviews accounts and has its own product rules.
 
@@ -53,9 +53,9 @@ Payout costs come on top of the sale fee:
 
 - Polar passes on Stripe's payout fees ([Polar payouts](https://polar.sh/docs/features/finance/payouts)): 0.25% + $0.25 per payout, plus a cross-border transfer fee of 0% to 1.25% that depends on the payout account's country, and a $2 fee on a payout when you had no other payout in the previous 30 days.
 - Dodo Payments decides eligibility by the country that issued the government ID you verify with, not by where the company is registered. Standard payouts are free, with a $5 fee on payouts under $1,000, and USD SWIFT payouts cost $25, per its pricing page.
-- Creem's payout fee is 7 EUR/USD or 1% of the payout, whichever is higher ([Creem payouts](https://docs.creem.io/merchant-of-record/finance/payouts)). Payouts run on the 1st and 15th of the month, with a 50 USD or 50 EUR minimum balance.
+- Creem did not list Cambodia on its supported countries page on 2026-12-08 ([Creem supported countries](https://docs.creem.io/merchant-of-record/supported-countries)).
 
-Compare the options in more detail: [Polar vs Creem](/compare/polar-vs-creem/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/) and [Creem vs Dodo Payments](/compare/creem-vs-dodo-payments/). The [Stripe alternatives](/stripe-alternatives/) hub lists every country guide. Nearby guides: [getting paid from Kenya](/country/kenya/) and [Stripe alternatives in Africa](/guides/stripe-alternatives-africa/).
+Compare the options in more detail: [Polar vs Creem](/compare/polar-vs-creem/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/) and [Creem vs Dodo Payments](/compare/creem-vs-dodo-payments/). The [Stripe alternatives](/stripe-alternatives/) hub lists every country guide. Nearby guides: [Stripe alternatives for Vietnam](/guides/stripe-alternatives-vietnam/) and [getting paid from Indonesia](/country/indonesia/).
 
 ## Route 2: a US company and a US bank account
 
@@ -64,8 +64,8 @@ Stripe Atlas says founders can apply online from almost anywhere in the world to
 ## What to do this week
 
 1. Decide what you sell. Software and digital downloads fit a merchant of record. Services usually do not.
-2. Check the provider's list for Rwanda again on the day you apply, because these lists change.
-3. If a merchant of record lists Rwanda, open an account there first. It is the fastest route.
+2. Check the provider's list for Cambodia again on the day you apply, because these lists change.
+3. If a merchant of record lists Cambodia, open an account there first. It is the fastest route.
 4. If none does, or you sell services, plan the US company route and price it.
 
 Verify every fee and rule with the provider before you sign up. This page is information, not legal, tax or financial advice.

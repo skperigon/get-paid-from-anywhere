@@ -1,7 +1,7 @@
 ---
 order: 76
 idea: 76
-status: ready
+status: published
 path: "guides/stripe-alternatives-ethiopia"
 title: "Stripe alternatives for Ethiopia: how to get paid (checked 2026-12-08)"
 h1: "Stripe alternatives for Ethiopia"
