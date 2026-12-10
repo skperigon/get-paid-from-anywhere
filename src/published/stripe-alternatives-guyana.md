@@ -1,7 +1,7 @@
 ---
 order: 80
 idea: 80
-status: ready
+status: published
 path: "guides/stripe-alternatives-guyana"
 title: "Stripe alternatives for Guyana: how to get paid (checked 2026-12-09)"
 h1: "Stripe alternatives for Guyana"
