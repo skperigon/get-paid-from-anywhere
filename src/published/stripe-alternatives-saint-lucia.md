@@ -1,7 +1,7 @@
 ---
 order: 85
 idea: 85
-status: ready
+status: published
 path: "guides/stripe-alternatives-saint-lucia"
 title: "Stripe alternatives for Saint Lucia: how to get paid (checked 2026-12-10)"
 h1: "Stripe alternatives for Saint Lucia"

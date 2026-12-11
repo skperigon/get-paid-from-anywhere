@@ -1,7 +1,7 @@
 ---
 order: 86
 idea: 86
-status: ready
+status: published
 path: "guides/stripe-alternatives-trinidad-and-tobago"
 title: "Stripe alternatives for Trinidad and Tobago: how to get paid (checked 2026-12-10)"
 h1: "Stripe alternatives for Trinidad and Tobago"

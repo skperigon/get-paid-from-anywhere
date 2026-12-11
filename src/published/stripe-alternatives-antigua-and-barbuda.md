@@ -1,7 +1,7 @@
 ---
 order: 84
 idea: 84
-status: ready
+status: published
 path: "guides/stripe-alternatives-antigua-and-barbuda"
 title: "Stripe alternatives for Antigua and Barbuda: how to get paid (checked 2026-12-10)"
 h1: "Stripe alternatives for Antigua and Barbuda"
