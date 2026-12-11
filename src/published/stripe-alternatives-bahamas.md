@@ -1,11 +1,11 @@
 ---
-order: 82
-idea: 82
-status: ready
-path: "guides/stripe-alternatives-bhutan"
-title: "Stripe alternatives for Bhutan: how to get paid (checked 2026-12-09)"
-h1: "Stripe alternatives for Bhutan"
-description: "Stripe does not list Bhutan on its global availability page (checked 2026-12-09), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem all list Bhutan for payouts. Fees, payout rules and the US company route, each with a source and a checked date."
+order: 81
+idea: 81
+status: published
+path: "guides/stripe-alternatives-bahamas"
+title: "Stripe alternatives for the Bahamas: how to get paid (checked 2026-12-09)"
+h1: "Stripe alternatives for the Bahamas"
+description: "Stripe does not list the Bahamas on its global availability page (checked 2026-12-09), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem all list the Bahamas for payouts. Fees, payout rules and the US company route, each with a source and a checked date."
 checkedOn: "2026-12-09"
 sources:
   - "https://stripe.com/global"
@@ -20,23 +20,23 @@ sources:
   - "https://www.creem.io/pricing"
   - "https://docs.creem.io/merchant-of-record/finance/payouts"
 faqs:
-  - q: "Can I use Stripe in Bhutan?"
-    a: "Not directly. Stripe's global availability page did not list Bhutan on 2026-12-09. You can use Stripe through a US company, for example one formed with Stripe Atlas, which says founders can apply from almost anywhere in the world. Check Atlas's own terms first."
-  - q: "What is the best Stripe alternative in Bhutan?"
-    a: "It depends on what you sell. On 2026-12-09, Polar, Dodo Payments and Creem listed Bhutan for payouts. Compare their fees, payout costs and product rules before you pick."
-  - q: "Do I need a US company to get paid from Bhutan?"
-    a: "Not always. A merchant of record that lists Bhutan can pay you out without one. A US company opens more providers but adds cost, tax filings and the need for a US bank account."
+  - q: "Can I use Stripe in the Bahamas?"
+    a: "Not directly. Stripe's global availability page did not list the Bahamas on 2026-12-09. You can use Stripe through a US company, for example one formed with Stripe Atlas, which says founders can apply from almost anywhere in the world. Check Atlas's own terms first."
+  - q: "What is the best Stripe alternative in the Bahamas?"
+    a: "It depends on what you sell. On 2026-12-09, Polar, Dodo Payments and Creem listed the Bahamas for payouts. Compare their fees, payout costs and product rules before you pick."
+  - q: "Do I need a US company to get paid from the Bahamas?"
+    a: "Not always. A merchant of record that lists the Bahamas can pay you out without one. A US company opens more providers but adds cost, tax filings and the need for a US bank account."
   - q: "Are these fees the final cost?"
     a: "No. They are the base rates on each price page. Payout fees, currency conversion, dispute fees and extra card fees can apply. Check each provider's pricing page."
 ---
 
-Short version: Stripe does not list Bhutan on its global availability page (checked 2026-12-09), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem all list Bhutan for payouts.
+Short version: Stripe does not list the Bahamas on its global availability page (checked 2026-12-09), so you cannot open a Stripe account there. Among merchants of record, Polar, Dodo Payments and Creem all list the Bahamas for payouts.
 
-If you live in Bhutan and want to take card payments from customers abroad, you have two real routes. The first is a merchant of record that pays out to Bhutan. The second is a US company with a US bank account and Stripe. Facts below come from each provider's own pages, checked on 2026-12-09.
+If you live in the Bahamas and want to take card payments from customers abroad, you have two real routes. The first is a merchant of record that pays out to the Bahamas. The second is a US company with a US bank account and Stripe. Facts below come from each provider's own pages, checked on 2026-12-09.
 
-## Who pays out to Bhutan, checked 2026-12-09
+## Who pays out to the Bahamas, checked 2026-12-09
 
-| Provider | Bhutan on its list? | Base fee on its price page | Source |
+| Provider | The Bahamas on its list? | Base fee on its price page | Source |
 | --- | --- | --- | --- |
 | [Stripe](/provider/stripe/) | Not listed | 2.9% + 30 cents on US domestic cards (US pricing page) | [Stripe global availability](https://stripe.com/global), [Stripe pricing](https://stripe.com/pricing) |
 | [Polar](/provider/polar/) | Listed | 5% + 50 cents on the free Starter plan, as low as 3.4% + 30 cents on the $400 a month Scale plan, +1.5% for cards issued outside the US | [Polar supported countries](https://polar.sh/docs/merchant-of-record/supported-countries), [Polar fees](https://polar.sh/docs/merchant-of-record/fees) |
@@ -51,11 +51,11 @@ A merchant of record sells to your customer in its own name, collects and pays s
 
 Payout costs come on top of the sale fee:
 
-- Polar passes on Stripe's payout fees ([Polar payouts](https://polar.sh/docs/features/finance/payouts)): 0.25% + $0.25 per payout, plus a cross-border transfer fee of 0% to 1.25% that depends on the payout account's country, and a $2 fee on a payout when you had no other payout in the previous 30 days. Polar needs a balance of at least $40 before it pays out in Bhutanese ngultrum (BTN), per its payouts page.
+- Polar passes on Stripe's payout fees ([Polar payouts](https://polar.sh/docs/features/finance/payouts)): 0.25% + $0.25 per payout, plus a cross-border transfer fee of 0% to 1.25% that depends on the payout account's country, and a $2 fee on a payout when you had no other payout in the previous 30 days. Polar lists a higher minimum balance of $30 before it pays out to the Bahamas, per its payouts page.
 - Dodo Payments decides eligibility by the country that issued the government ID you verify with, not by where the company is registered ([Dodo accepted countries](https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories)). Standard payouts are free, with a $5 fee on payouts under $1,000, and USD SWIFT payouts cost $25 ([Dodo pricing](https://dodopayments.com/pricing)).
 - Creem's payout fee is 7 EUR/USD or 1% of the payout, whichever is higher ([Creem payouts](https://docs.creem.io/merchant-of-record/finance/payouts)). Payouts run on the 1st and 15th of the month, with a 50 USD or 50 EUR minimum balance.
 
-Compare the options in more detail: [Polar vs Creem](/compare/polar-vs-creem/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/) and [Creem vs Dodo Payments](/compare/creem-vs-dodo-payments/). The [Stripe alternatives](/stripe-alternatives/) hub lists every country guide. Nearby guides: [getting paid from Nepal](/country/nepal/) and [Stripe alternatives for Sri Lanka](/guides/stripe-alternatives-sri-lanka/).
+Compare the options in more detail: [Polar vs Creem](/compare/polar-vs-creem/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/) and [Creem vs Dodo Payments](/compare/creem-vs-dodo-payments/). The [Stripe alternatives](/stripe-alternatives/) hub lists every country guide. Nearby guides: [getting paid from Jamaica](/country/jamaica/) and [Stripe alternatives for the Dominican Republic](/guides/stripe-alternatives-dominican-republic/).
 
 ## Route 2: a US company and a US bank account
 
@@ -64,8 +64,8 @@ Stripe Atlas says founders can apply online from almost anywhere in the world to
 ## What to do this week
 
 1. Decide what you sell. Software and digital downloads fit a merchant of record. Services usually do not.
-2. Check the provider's list for Bhutan again on the day you apply, because these lists change.
-3. If a merchant of record lists Bhutan, open an account there first. It is the fastest route.
+2. Check the provider's list for the Bahamas again on the day you apply, because these lists change.
+3. If a merchant of record lists the Bahamas, open an account there first. It is the fastest route.
 4. If none does, or you sell services, plan the US company route and price it.
 
 Verify every fee and rule with the provider before you sign up. This page is information, not legal, tax or financial advice.

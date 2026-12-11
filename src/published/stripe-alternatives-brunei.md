@@ -1,7 +1,7 @@
 ---
 order: 83
 idea: 83
-status: ready
+status: published
 path: "guides/stripe-alternatives-brunei"
 title: "Stripe alternatives for Brunei: how to get paid (checked 2026-12-09)"
 h1: "Stripe alternatives for Brunei"
