@@ -387,6 +387,24 @@
           "note": "Brunei is not on Stripe's global availability list.",
           "source": "https://stripe.com/global",
           "checkedOn": "2026-12-09"
+        },
+        "antigua-and-barbuda": {
+          "status": "not-listed",
+          "note": "Antigua and Barbuda is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-10"
+        },
+        "saint-lucia": {
+          "status": "not-listed",
+          "note": "Saint Lucia is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-10"
+        },
+        "trinidad-and-tobago": {
+          "status": "not-listed",
+          "note": "Trinidad and Tobago is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-10"
         }
       }
     },
@@ -1231,6 +1249,24 @@
           "note": "Brunei is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
           "checkedOn": "2026-12-09"
+        },
+        "antigua-and-barbuda": {
+          "status": "listed",
+          "note": "Antigua and Barbuda is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-10"
+        },
+        "saint-lucia": {
+          "status": "listed",
+          "note": "Saint Lucia is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-10"
+        },
+        "trinidad-and-tobago": {
+          "status": "listed",
+          "note": "Trinidad and Tobago is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-10"
         }
       }
     },
@@ -1615,6 +1651,24 @@
           "note": "Brunei is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
           "checkedOn": "2026-12-09"
+        },
+        "antigua-and-barbuda": {
+          "status": "listed",
+          "note": "Antigua and Barbuda is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-10"
+        },
+        "saint-lucia": {
+          "status": "listed",
+          "note": "Saint Lucia is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-10"
+        },
+        "trinidad-and-tobago": {
+          "status": "listed",
+          "note": "Trinidad and Tobago is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-10"
         }
       }
     },
