@@ -1,7 +1,7 @@
 ---
 order: 92
 idea: 92
-status: ready
+status: published
 path: "guides/stripe-alternatives-algeria"
 title: "Stripe alternatives for Algeria: how to get paid (checked 2026-12-11)"
 h1: "Stripe alternatives for Algeria"

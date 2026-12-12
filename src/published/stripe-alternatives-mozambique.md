@@ -1,7 +1,7 @@
 ---
 order: 91
 idea: 91
-status: ready
+status: published
 path: "guides/stripe-alternatives-mozambique"
 title: "Stripe alternatives for Mozambique: how to get paid (checked 2026-12-11)"
 h1: "Stripe alternatives for Mozambique"

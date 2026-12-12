@@ -1,7 +1,7 @@
 ---
 order: 90
 idea: 90
-status: ready
+status: published
 path: "guides/stripe-alternatives-senegal"
 title: "Stripe alternatives for Senegal: how to get paid (checked 2026-12-11)"
 h1: "Stripe alternatives for Senegal"
