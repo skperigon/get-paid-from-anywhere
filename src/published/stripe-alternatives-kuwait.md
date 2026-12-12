@@ -1,7 +1,7 @@
 ---
 order: 88
 idea: 88
-status: ready
+status: published
 path: "guides/stripe-alternatives-kuwait"
 title: "Stripe alternatives for Kuwait: how to get paid (checked 2026-12-11)"
 h1: "Stripe alternatives for Kuwait"
