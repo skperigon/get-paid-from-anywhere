@@ -405,6 +405,42 @@
           "note": "Trinidad and Tobago is not on Stripe's global availability list.",
           "source": "https://stripe.com/global",
           "checkedOn": "2026-12-10"
+        },
+        "taiwan": {
+          "status": "not-listed",
+          "note": "Taiwan is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-11"
+        },
+        "kuwait": {
+          "status": "not-listed",
+          "note": "Kuwait is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-11"
+        },
+        "namibia": {
+          "status": "not-listed",
+          "note": "Namibia is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-11"
+        },
+        "senegal": {
+          "status": "not-listed",
+          "note": "Senegal is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-11"
+        },
+        "mozambique": {
+          "status": "not-listed",
+          "note": "Mozambique is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-11"
+        },
+        "algeria": {
+          "status": "not-listed",
+          "note": "Algeria is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-11"
         }
       }
     },
@@ -1267,6 +1303,42 @@
           "note": "Trinidad and Tobago is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
           "checkedOn": "2026-12-10"
+        },
+        "taiwan": {
+          "status": "listed",
+          "note": "Taiwan is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-11"
+        },
+        "kuwait": {
+          "status": "listed",
+          "note": "Kuwait is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-11"
+        },
+        "namibia": {
+          "status": "listed",
+          "note": "Namibia is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-11"
+        },
+        "senegal": {
+          "status": "listed",
+          "note": "Senegal is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-11"
+        },
+        "mozambique": {
+          "status": "listed",
+          "note": "Mozambique is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-11"
+        },
+        "algeria": {
+          "status": "listed",
+          "note": "Algeria is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-11"
         }
       }
     },
@@ -1669,6 +1741,42 @@
           "note": "Trinidad and Tobago is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
           "checkedOn": "2026-12-10"
+        },
+        "taiwan": {
+          "status": "listed",
+          "note": "Taiwan is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-11"
+        },
+        "kuwait": {
+          "status": "not-listed",
+          "note": "Kuwait is not on Dodo's accepted countries list. Dodo says payouts are only available in listed countries.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-11"
+        },
+        "namibia": {
+          "status": "listed",
+          "note": "Namibia is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-11"
+        },
+        "senegal": {
+          "status": "listed",
+          "note": "Senegal is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-11"
+        },
+        "mozambique": {
+          "status": "listed",
+          "note": "Mozambique is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-11"
+        },
+        "algeria": {
+          "status": "not-listed",
+          "note": "Algeria is not on Dodo's accepted countries list. Dodo says payouts are only available in listed countries.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-11"
         }
       }
     },
@@ -2283,6 +2391,12 @@
           "note": "Serbia is not on Mercury's prohibited countries list (by residence). Mercury needs a US company and reviews each application.",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
           "checkedOn": "2026-11-25"
+        },
+        "mozambique": {
+          "status": "prohibited",
+          "note": "Mozambique is on Mercury's prohibited list (by residence).",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-11"
         }
       }
     },
