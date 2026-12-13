@@ -1,7 +1,7 @@
 ---
 order: 94
 idea: 94
-status: ready
+status: published
 path: "guides/stripe-alternatives-iceland"
 title: "Stripe alternatives for Iceland: how to get paid (checked 2026-12-12)"
 h1: "Stripe alternatives for Iceland"

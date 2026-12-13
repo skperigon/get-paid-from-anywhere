@@ -1,7 +1,7 @@
 ---
 order: 93
 idea: 93
-status: ready
+status: published
 path: "guides/stripe-alternatives-south-korea"
 title: "Stripe alternatives for South Korea: how to get paid (checked 2026-12-12)"
 h1: "Stripe alternatives for South Korea"

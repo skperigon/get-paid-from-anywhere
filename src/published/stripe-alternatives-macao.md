@@ -1,7 +1,7 @@
 ---
 order: 95
 idea: 95
-status: ready
+status: published
 path: "guides/stripe-alternatives-macao"
 title: "Stripe alternatives for Macao: how to get paid (checked 2026-12-12)"
 h1: "Stripe alternatives for Macao"
