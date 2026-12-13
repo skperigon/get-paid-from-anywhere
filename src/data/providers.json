@@ -441,6 +441,42 @@
           "note": "Algeria is not on Stripe's global availability list.",
           "source": "https://stripe.com/global",
           "checkedOn": "2026-12-11"
+        },
+        "south-korea": {
+          "status": "not-listed",
+          "note": "South Korea is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-12"
+        },
+        "iceland": {
+          "status": "not-listed",
+          "note": "Iceland is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-12"
+        },
+        "macao": {
+          "status": "not-listed",
+          "note": "Macao is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-12"
+        },
+        "laos": {
+          "status": "not-listed",
+          "note": "Laos is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-12"
+        },
+        "benin": {
+          "status": "not-listed",
+          "note": "Benin is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-12"
+        },
+        "madagascar": {
+          "status": "not-listed",
+          "note": "Madagascar is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-12"
         }
       }
     },
@@ -1339,6 +1375,42 @@
           "note": "Algeria is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
           "checkedOn": "2026-12-11"
+        },
+        "south-korea": {
+          "status": "listed",
+          "note": "South Korea is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-12"
+        },
+        "iceland": {
+          "status": "listed",
+          "note": "Iceland is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-12"
+        },
+        "macao": {
+          "status": "listed",
+          "note": "Macao is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-12"
+        },
+        "laos": {
+          "status": "listed",
+          "note": "Laos is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-12"
+        },
+        "benin": {
+          "status": "listed",
+          "note": "Benin is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-12"
+        },
+        "madagascar": {
+          "status": "listed",
+          "note": "Madagascar is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-12"
         }
       }
     },
@@ -1777,6 +1849,42 @@
           "note": "Algeria is not on Dodo's accepted countries list. Dodo says payouts are only available in listed countries.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
           "checkedOn": "2026-12-11"
+        },
+        "south-korea": {
+          "status": "listed",
+          "note": "South Korea is on Dodo's accepted countries list. Dodo lists it as Republic of Korea.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-12"
+        },
+        "iceland": {
+          "status": "listed",
+          "note": "Iceland is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-12"
+        },
+        "macao": {
+          "status": "not-listed",
+          "note": "Macao is not on Dodo's accepted countries list. Dodo says payouts are only available in listed countries.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-12"
+        },
+        "laos": {
+          "status": "not-listed",
+          "note": "Laos is not on Dodo's accepted countries list. Dodo says payouts are only available in listed countries.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-12"
+        },
+        "benin": {
+          "status": "listed",
+          "note": "Benin is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-12"
+        },
+        "madagascar": {
+          "status": "listed",
+          "note": "Madagascar is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-12"
         }
       }
     },
@@ -2397,6 +2505,42 @@
           "note": "Mozambique is on Mercury's prohibited list (by residence).",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
           "checkedOn": "2026-12-11"
+        },
+        "south-korea": {
+          "status": "not-excluded",
+          "note": "South Korea is not on Mercury's prohibited countries list (by residence). Mercury needs a US company and reviews each application.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-12"
+        },
+        "iceland": {
+          "status": "not-excluded",
+          "note": "Iceland is not on Mercury's prohibited countries list (by residence). Mercury needs a US company and reviews each application.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-12"
+        },
+        "macao": {
+          "status": "not-excluded",
+          "note": "Macao is not on Mercury's prohibited countries list (by residence). Mercury needs a US company and reviews each application.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-12"
+        },
+        "laos": {
+          "status": "not-excluded",
+          "note": "Laos is not on Mercury's prohibited countries list (by residence). Mercury needs a US company and reviews each application.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-12"
+        },
+        "benin": {
+          "status": "not-excluded",
+          "note": "Benin is not on Mercury's prohibited countries list (by residence). Mercury needs a US company and reviews each application.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-12"
+        },
+        "madagascar": {
+          "status": "not-excluded",
+          "note": "Madagascar is not on Mercury's prohibited countries list (by residence). Mercury needs a US company and reviews each application.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-12"
         }
       }
     },
