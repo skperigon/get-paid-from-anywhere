@@ -1,7 +1,7 @@
 ---
 order: 97
 idea: 97
-status: ready
+status: published
 path: "guides/stripe-alternatives-benin"
 title: "Stripe alternatives for Benin: how to get paid (checked 2026-12-12)"
 h1: "Stripe alternatives for Benin"

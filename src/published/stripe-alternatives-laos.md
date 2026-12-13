@@ -1,7 +1,7 @@
 ---
 order: 96
 idea: 96
-status: ready
+status: published
 path: "guides/stripe-alternatives-laos"
 title: "Stripe alternatives for Laos: how to get paid (checked 2026-12-12)"
 h1: "Stripe alternatives for Laos"

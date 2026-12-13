@@ -1,7 +1,7 @@
 ---
 order: 98
 idea: 98
-status: ready
+status: published
 path: "guides/stripe-alternatives-madagascar"
 title: "Stripe alternatives for Madagascar: how to get paid (checked 2026-12-12)"
 h1: "Stripe alternatives for Madagascar"
