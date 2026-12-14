@@ -1,7 +1,7 @@
 ---
 order: 100
 idea: 100
-status: ready
+status: published
 path: "guides/stripe-alternatives-gabon"
 title: "Stripe alternatives for Gabon: how to get paid (checked 2026-12-13)"
 h1: "Stripe alternatives for Gabon"

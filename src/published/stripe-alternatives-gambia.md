@@ -1,7 +1,7 @@
 ---
 order: 101
 idea: 101
-status: ready
+status: published
 path: "guides/stripe-alternatives-gambia"
 title: "Stripe alternatives for Gambia: how to get paid (checked 2026-12-13)"
 h1: "Stripe alternatives for Gambia"

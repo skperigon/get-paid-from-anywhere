@@ -1,7 +1,7 @@
 ---
 order: 99
 idea: 99
-status: ready
+status: published
 path: "guides/stripe-alternatives-angola"
 title: "Stripe alternatives for Angola: how to get paid (checked 2026-12-13)"
 h1: "Stripe alternatives for Angola"
