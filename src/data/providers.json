@@ -176,19 +176,19 @@
           "status": "label-only",
           "note": "Listed as Extended network on Stripe's global availability page. The page does not explain the label.",
           "source": "https://stripe.com/global",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-13"
         },
         "south-africa": {
           "status": "label-only",
           "note": "Listed as Extended network on Stripe's global availability page. The page does not explain the label.",
           "source": "https://stripe.com/global",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-13"
         },
         "egypt": {
           "status": "not-listed",
           "note": "Egypt is not on Stripe's global availability list.",
           "source": "https://stripe.com/global",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-13"
         },
         "uruguay": {
           "status": "not-listed",
@@ -477,6 +477,60 @@
           "note": "Madagascar is not on Stripe's global availability list.",
           "source": "https://stripe.com/global",
           "checkedOn": "2026-12-12"
+        },
+        "angola": {
+          "status": "not-listed",
+          "note": "Angola is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-13"
+        },
+        "gabon": {
+          "status": "not-listed",
+          "note": "Gabon is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-13"
+        },
+        "gambia": {
+          "status": "not-listed",
+          "note": "Gambia is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-13"
+        },
+        "niger": {
+          "status": "not-listed",
+          "note": "Niger is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-13"
+        },
+        "zambia": {
+          "status": "not-listed",
+          "note": "Zambia is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-13"
+        },
+        "montenegro": {
+          "status": "not-listed",
+          "note": "Montenegro is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-13"
+        },
+        "indonesia": {
+          "status": "label-only",
+          "note": "Listed as Preview on Stripe's global availability page. The page does not explain the label.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-13"
+        },
+        "philippines": {
+          "status": "not-listed",
+          "note": "The Philippines is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-13"
+        },
+        "nepal": {
+          "status": "not-listed",
+          "note": "Nepal is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-13"
         }
       }
     },
@@ -694,37 +748,37 @@
           "status": "not-excluded",
           "note": "Kenya is not on Paddle's unsupported countries list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-13"
         },
         "egypt": {
           "status": "not-excluded",
           "note": "Egypt is not on Paddle's unsupported countries list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-13"
         },
         "nepal": {
           "status": "not-excluded",
           "note": "Nepal is not on Paddle's unsupported countries list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-13"
         },
         "indonesia": {
           "status": "not-excluded",
           "note": "Indonesia is not on Paddle's unsupported countries list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-13"
         },
         "philippines": {
           "status": "not-excluded",
           "note": "The Philippines is not on Paddle's unsupported countries list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-13"
         },
         "south-africa": {
           "status": "not-excluded",
           "note": "South Africa is not on Paddle's unsupported countries list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-13"
         },
         "jamaica": {
           "status": "not-excluded",
@@ -900,37 +954,37 @@
           "status": "grandfathered-only",
           "note": "Lemon Squeezy closed new store sign-ups on November 16, 2026, so new sellers from this country cannot join. Existing stores can keep taking payments until March 31, 2027.",
           "source": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy",
-          "checkedOn": "2026-11-20"
+          "checkedOn": "2026-12-13"
         },
         "egypt": {
           "status": "grandfathered-only",
           "note": "Lemon Squeezy closed new store sign-ups on November 16, 2026, so new sellers from this country cannot join. Existing stores can keep taking payments until March 31, 2027.",
           "source": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy",
-          "checkedOn": "2026-11-20"
+          "checkedOn": "2026-12-13"
         },
         "indonesia": {
           "status": "grandfathered-only",
           "note": "Lemon Squeezy closed new store sign-ups on November 16, 2026, so new sellers from this country cannot join. Existing stores can keep taking payments until March 31, 2027.",
           "source": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy",
-          "checkedOn": "2026-11-20"
+          "checkedOn": "2026-12-13"
         },
         "philippines": {
           "status": "grandfathered-only",
           "note": "Lemon Squeezy closed new store sign-ups on November 16, 2026, so new sellers from this country cannot join. Existing stores can keep taking payments until March 31, 2027.",
           "source": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy",
-          "checkedOn": "2026-11-20"
+          "checkedOn": "2026-12-13"
         },
         "south-africa": {
           "status": "grandfathered-only",
           "note": "Lemon Squeezy closed new store sign-ups on November 16, 2026, so new sellers from this country cannot join. Existing stores can keep taking payments until March 31, 2027.",
           "source": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy",
-          "checkedOn": "2026-11-20"
+          "checkedOn": "2026-12-13"
         },
         "nepal": {
           "status": "grandfathered-only",
           "note": "Lemon Squeezy closed new store sign-ups on November 16, 2026, so new sellers from this country cannot join. Existing stores can keep taking payments until March 31, 2027.",
           "source": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy",
-          "checkedOn": "2026-11-20"
+          "checkedOn": "2026-12-13"
         },
         "jamaica": {
           "status": "grandfathered-only",
@@ -1080,37 +1134,37 @@
           "status": "listed",
           "note": "Kenya is on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-13"
         },
         "egypt": {
           "status": "listed",
           "note": "Egypt is on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-13"
         },
         "indonesia": {
           "status": "listed",
           "note": "Indonesia is on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-13"
         },
         "philippines": {
           "status": "listed",
           "note": "The Philippines is on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-13"
         },
         "south-africa": {
           "status": "listed",
           "note": "South Africa is on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-13"
         },
         "nepal": {
           "status": "not-listed",
           "note": "Nepal is not on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-13"
         },
         "jamaica": {
           "status": "listed",
@@ -1411,6 +1465,42 @@
           "note": "Madagascar is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
           "checkedOn": "2026-12-12"
+        },
+        "angola": {
+          "status": "listed",
+          "note": "Angola is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-13"
+        },
+        "gabon": {
+          "status": "listed",
+          "note": "Gabon is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-13"
+        },
+        "gambia": {
+          "status": "listed",
+          "note": "Gambia is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-13"
+        },
+        "niger": {
+          "status": "listed",
+          "note": "Niger is on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-13"
+        },
+        "zambia": {
+          "status": "not-listed",
+          "note": "Zambia is not on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-13"
+        },
+        "montenegro": {
+          "status": "not-listed",
+          "note": "Montenegro is not on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-13"
         }
       }
     },
@@ -1554,37 +1644,37 @@
           "status": "not-listed",
           "note": "Kenya is not on Dodo Payments' accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-13"
         },
         "egypt": {
           "status": "grandfathered-only",
           "note": "Egypt is grandfathered: existing merchants stay, new merchants are not eligible.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-13"
         },
         "nepal": {
           "status": "listed",
           "note": "Nepal is on Dodo Payments' accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-13"
         },
         "indonesia": {
           "status": "listed",
           "note": "Indonesia is on Dodo Payments' accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-13"
         },
         "philippines": {
           "status": "listed",
           "note": "The Philippines is on Dodo Payments' accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-13"
         },
         "south-africa": {
           "status": "listed",
           "note": "South Africa is on Dodo Payments' accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-13"
         },
         "jamaica": {
           "status": "listed",
@@ -1885,6 +1975,42 @@
           "note": "Madagascar is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
           "checkedOn": "2026-12-12"
+        },
+        "angola": {
+          "status": "not-listed",
+          "note": "Angola is not on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-13"
+        },
+        "gabon": {
+          "status": "listed",
+          "note": "Gabon is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-13"
+        },
+        "gambia": {
+          "status": "listed",
+          "note": "Gambia is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-13"
+        },
+        "niger": {
+          "status": "listed",
+          "note": "Niger is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-13"
+        },
+        "zambia": {
+          "status": "listed",
+          "note": "Zambia is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-13"
+        },
+        "montenegro": {
+          "status": "listed",
+          "note": "Montenegro is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-13"
         }
       }
     },
@@ -2100,19 +2226,37 @@
           "status": "not-excluded",
           "note": "Kenya is not on Wise's list of places it does not serve. Wise confirms business support during sign-up.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-13"
         },
         "south-africa": {
           "status": "not-excluded",
           "note": "South Africa is not on Wise's list of places it does not serve. Wise confirms business support during sign-up.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-13"
         },
         "egypt": {
           "status": "not-excluded",
           "note": "Egypt is not on Wise's list of places it does not serve. Wise confirms business support during sign-up.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-13"
+        },
+        "indonesia": {
+          "status": "not-excluded",
+          "note": "Indonesia is not on Wise's list of places it does not serve. Wise confirms business eligibility at sign-up.",
+          "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
+          "checkedOn": "2026-12-13"
+        },
+        "philippines": {
+          "status": "not-excluded",
+          "note": "The Philippines is not on Wise's list of places it does not serve. Wise confirms business eligibility at sign-up.",
+          "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
+          "checkedOn": "2026-12-13"
+        },
+        "nepal": {
+          "status": "not-excluded",
+          "note": "Nepal is not on Wise's list of places it does not serve. Wise confirms business eligibility at sign-up.",
+          "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
+          "checkedOn": "2026-12-13"
         }
       }
     },
@@ -2306,19 +2450,37 @@
           "status": "not-listed",
           "note": "Kenya is not on Airwallex's eligible business registration list. A US-registered company is eligible.",
           "source": "https://help.airwallex.com/hc/en-gb/articles/4408591334937-Eligible-Countries-and-Territories",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-13"
         },
         "south-africa": {
           "status": "not-listed",
           "note": "South Africa is not on Airwallex's eligible business registration list. A US-registered company is eligible.",
           "source": "https://help.airwallex.com/hc/en-gb/articles/4408591334937-Eligible-Countries-and-Territories",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-13"
         },
         "egypt": {
           "status": "not-listed",
           "note": "Egypt is not on Airwallex's eligible business registration list. A US-registered company is eligible.",
           "source": "https://help.airwallex.com/hc/en-gb/articles/4408591334937-Eligible-Countries-and-Territories",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-13"
+        },
+        "indonesia": {
+          "status": "listed",
+          "note": "Indonesia-registered businesses are onboarded to Airwallex's Hong Kong entity.",
+          "source": "https://help.airwallex.com/hc/en-gb/articles/4408591334937-Eligible-Countries-and-Territories",
+          "checkedOn": "2026-12-13"
+        },
+        "philippines": {
+          "status": "listed",
+          "note": "Philippines-registered businesses are onboarded to Airwallex's Singapore entity.",
+          "source": "https://help.airwallex.com/hc/en-gb/articles/4408591334937-Eligible-Countries-and-Territories",
+          "checkedOn": "2026-12-13"
+        },
+        "nepal": {
+          "status": "not-listed",
+          "note": "Nepal is not on Airwallex's eligible registration list.",
+          "source": "https://help.airwallex.com/hc/en-gb/articles/4408591334937-Eligible-Countries-and-Territories",
+          "checkedOn": "2026-12-13"
         }
       }
     },
@@ -2456,37 +2618,37 @@
           "status": "prohibited",
           "note": "Nepal is on Mercury's prohibited list (by residence).",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
-          "checkedOn": "2026-11-25"
+          "checkedOn": "2026-12-13"
         },
         "kenya": {
           "status": "not-excluded",
           "note": "Kenya is not on Mercury's prohibited list. You still need a US-formed company.",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
-          "checkedOn": "2026-11-25"
+          "checkedOn": "2026-12-13"
         },
         "egypt": {
           "status": "not-excluded",
           "note": "Egypt is not on Mercury's prohibited list. You still need a US-formed company.",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
-          "checkedOn": "2026-11-25"
+          "checkedOn": "2026-12-13"
         },
         "indonesia": {
           "status": "prohibited",
           "note": "Indonesia is on Mercury's prohibited list (by residence).",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
-          "checkedOn": "2026-11-25"
+          "checkedOn": "2026-12-13"
         },
         "philippines": {
           "status": "prohibited",
           "note": "The Philippines is on Mercury's prohibited list (by residence).",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
-          "checkedOn": "2026-11-25"
+          "checkedOn": "2026-12-13"
         },
         "south-africa": {
           "status": "not-excluded",
           "note": "South Africa is not on Mercury's prohibited list. You still need a US-formed company.",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
-          "checkedOn": "2026-11-25"
+          "checkedOn": "2026-12-13"
         },
         "jamaica": {
           "status": "not-excluded",
@@ -2541,6 +2703,42 @@
           "note": "Madagascar is not on Mercury's prohibited countries list (by residence). Mercury needs a US company and reviews each application.",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
           "checkedOn": "2026-12-12"
+        },
+        "angola": {
+          "status": "prohibited",
+          "note": "Angola is on Mercury's prohibited list (by residence).",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-13"
+        },
+        "gabon": {
+          "status": "not-excluded",
+          "note": "Gabon is not on Mercury's prohibited countries list (by residence). Mercury needs a US company and reviews each application.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-13"
+        },
+        "gambia": {
+          "status": "prohibited",
+          "note": "Gambia is on Mercury's prohibited list (by residence).",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-13"
+        },
+        "niger": {
+          "status": "not-excluded",
+          "note": "Niger is not on Mercury's prohibited countries list (by residence). Mercury needs a US company and reviews each application.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-13"
+        },
+        "zambia": {
+          "status": "not-excluded",
+          "note": "Zambia is not on Mercury's prohibited countries list (by residence). Mercury needs a US company and reviews each application.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-13"
+        },
+        "montenegro": {
+          "status": "not-excluded",
+          "note": "Montenegro is not on Mercury's prohibited countries list (by residence). Mercury needs a US company and reviews each application.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-13"
         }
       }
     },

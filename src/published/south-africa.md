@@ -3,10 +3,10 @@ order: 4
 idea: 6
 status: published
 path: "country/south-africa"
-title: "Stripe alternatives in South Africa (checked 2026-10-22)"
+title: "Stripe alternatives in South Africa (checked 2026-12-13)"
 h1: "Stripe alternatives in South Africa"
 description: "Stripe lists South Africa as Extended network. How Paystack, Paddle, Polar, Dodo Payments, Mercury and Wise treat South African founders, with a source and date for every fact."
-checkedOn: "2026-10-22"
+checkedOn: "2026-12-13"
 sources:
   - "https://stripe.com/global"
   - "https://paystack.com/za"
@@ -21,18 +21,20 @@ sources:
   - "https://www.lemonsqueezy.com/pricing"
   - "https://polar.sh/docs/merchant-of-record/fees"
   - "https://dodopayments.com/pricing"
+  - "https://docs.creem.io/merchant-of-record/supported-countries"
+  - "https://www.creem.io/pricing"
 faqs:
   - q: "Is Stripe available in South Africa?"
-    a: "Stripe's global availability page lists South Africa with an Extended network label (checked 2026-10-22). Stripe's page does not explain the label, so confirm with Stripe what an account for a South African business includes before you build on it."
+    a: "Stripe's global availability page lists South Africa with an Extended network label (checked 2026-12-13). Stripe's page does not explain the label, so confirm with Stripe what an account for a South African business includes before you build on it."
   - q: "What is the Stripe option for local South African payments?"
     a: "Paystack, which describes itself as a Stripe company, runs a South Africa site that lists card, Scan to Pay, Ozow EFT, Capitec Pay, SnapScan and Apple Pay."
   - q: "Can South African residents use Mercury for a US LLC?"
-    a: "South Africa was not on Mercury's prohibited countries list on 2026-10-22. Mercury requires a US company and makes its own approval decision."
+    a: "South Africa was not on Mercury's prohibited countries list on 2026-12-13. Mercury requires a US company and makes its own approval decision."
 ---
 
 > **Update 2026-11-20:** Lemon Squeezy closed new store sign-ups on Nov 16, 2026 and will stop processing payments on Mar 31, 2027 ([source](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy), checked 2026-11-20). It is no longer an option for new sellers, so this page lists it as closed.
 
-South Africa is in a better spot than most countries on this site. Stripe lists it, Paystack serves it locally, and every merchant of record we track will pay out there. The main question is which one fits what you sell and who your buyers are. Everything below comes from each provider's own pages, checked on 2026-10-22.
+South Africa is in a better spot than most countries on this site. Stripe lists it, Paystack serves it locally, and Paddle, Polar, Dodo Payments and Creem all list South Africa or do not exclude it. Lemon Squeezy is closed to new sellers. The main question is which one fits what you sell and who your buyers are. Everything below comes from each provider's own pages, checked on 2026-12-13.
 
 ## Is Stripe available in South Africa?
 
@@ -46,12 +48,13 @@ Paystack's [South Africa site](https://paystack.com/za) lists these payment meth
 
 A merchant of record sells to your customer, handles sales tax and VAT around the world, and pays you. For SaaS and digital products sold abroad, this saves you from registering for tax in other countries.
 
-| Provider | South Africa status (2026-10-22) | What the provider says |
+| Provider | South Africa status (2026-12-13) | What the provider says |
 | --- | --- | --- |
 | [Paddle](/provider/paddle/) | Not excluded | South Africa is not on Paddle's [unsupported countries list](https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle). Paddle says it works with software businesses. |
 | [Lemon Squeezy](/provider/lemon-squeezy/) | Closed to new sign-ups | Lemon Squeezy closed new store sign-ups on Nov 16, 2026 and stops processing payments on Mar 31, 2027. [Source](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy). |
 | [Polar](/provider/polar/) | Listed | South Africa is on Polar's [payout country list](https://polar.sh/docs/merchant-of-record/supported-countries). |
 | [Dodo Payments](/provider/dodo-payments/) | Listed | South Africa is on Dodo's [accepted countries list](https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories). |
+| Creem | Listed | South Africa is on Creem's [supported countries list](https://docs.creem.io/merchant-of-record/supported-countries). Creem charges 3.9% + 40 cents per sale, per its [pricing page](https://www.creem.io/pricing). |
 
 Headline fees, from each provider's pricing page: [Paddle](https://www.paddle.com/pricing) 5% + 50 cents per transaction; [Polar](https://polar.sh/docs/merchant-of-record/fees) 5% + 50 cents on its free plan, plus 1.5% for non-US cards; [Dodo](https://dodopayments.com/pricing) 4% + 40 cents for US cards, plus 1.5% for international cards.
 
@@ -70,7 +73,7 @@ Formation services we track: [doola](/provider/doola/), [Firstbase](/provider/fi
 ## Which option fits
 
 - Selling to South African customers: Paystack, for EFT, Capitec Pay and QR methods.
-- Selling SaaS or digital products worldwide without handling foreign tax: a merchant of record. All four we track list South Africa or do not exclude it.
+- Selling SaaS or digital products worldwide without handling foreign tax: a merchant of record. Paddle, Polar, Dodo Payments and Creem list South Africa or do not exclude it.
 - Wanting direct Stripe in the US plus a US bank: the US company route, where Mercury is not ruled out by residence.
 
 Compare with [Nigeria](/country/nigeria/) and the [Philippines](/country/philippines/), or browse [all providers](/providers/).
