@@ -531,6 +531,42 @@
           "note": "Nepal is not on Stripe's global availability list.",
           "source": "https://stripe.com/global",
           "checkedOn": "2026-12-13"
+        },
+        "uganda": {
+          "status": "not-listed",
+          "note": "Uganda is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-14"
+        },
+        "kyrgyzstan": {
+          "status": "not-listed",
+          "note": "Kyrgyzstan is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-14"
+        },
+        "maldives": {
+          "status": "not-listed",
+          "note": "The Maldives is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-14"
+        },
+        "barbados": {
+          "status": "not-listed",
+          "note": "Barbados is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-14"
+        },
+        "fiji": {
+          "status": "not-listed",
+          "note": "Fiji is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-14"
+        },
+        "seychelles": {
+          "status": "not-listed",
+          "note": "Seychelles is not on Stripe's global availability list.",
+          "source": "https://stripe.com/global",
+          "checkedOn": "2026-12-14"
         }
       }
     },
@@ -1501,6 +1537,42 @@
           "note": "Montenegro is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
           "checkedOn": "2026-12-13"
+        },
+        "uganda": {
+          "status": "not-listed",
+          "note": "Uganda is not on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-14"
+        },
+        "kyrgyzstan": {
+          "status": "not-listed",
+          "note": "Kyrgyzstan is not on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-14"
+        },
+        "maldives": {
+          "status": "not-listed",
+          "note": "The Maldives is not on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-14"
+        },
+        "barbados": {
+          "status": "not-listed",
+          "note": "Barbados is not on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-14"
+        },
+        "fiji": {
+          "status": "not-listed",
+          "note": "Fiji is not on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-14"
+        },
+        "seychelles": {
+          "status": "not-listed",
+          "note": "Seychelles is not on Polar's supported payout list.",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "checkedOn": "2026-12-14"
         }
       }
     },
@@ -2011,6 +2083,42 @@
           "note": "Montenegro is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
           "checkedOn": "2026-12-13"
+        },
+        "uganda": {
+          "status": "listed",
+          "note": "Uganda is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-14"
+        },
+        "kyrgyzstan": {
+          "status": "listed",
+          "note": "Kyrgyzstan is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-14"
+        },
+        "maldives": {
+          "status": "listed",
+          "note": "The Maldives is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-14"
+        },
+        "barbados": {
+          "status": "listed",
+          "note": "Barbados is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-14"
+        },
+        "fiji": {
+          "status": "listed",
+          "note": "Fiji is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-14"
+        },
+        "seychelles": {
+          "status": "listed",
+          "note": "Seychelles is on Dodo's accepted countries list.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2026-12-14"
         }
       }
     },
@@ -2739,6 +2847,42 @@
           "note": "Montenegro is not on Mercury's prohibited countries list (by residence). Mercury needs a US company and reviews each application.",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
           "checkedOn": "2026-12-13"
+        },
+        "uganda": {
+          "status": "not-excluded",
+          "note": "Uganda is not on Mercury's prohibited countries list (by residence). Mercury needs a US company and reviews each application.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-14"
+        },
+        "kyrgyzstan": {
+          "status": "prohibited",
+          "note": "Kyrgyzstan is on Mercury's prohibited countries list (by residence).",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-14"
+        },
+        "maldives": {
+          "status": "prohibited",
+          "note": "The Maldives is on Mercury's prohibited countries list (by residence).",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-14"
+        },
+        "barbados": {
+          "status": "not-excluded",
+          "note": "Barbados is not on Mercury's prohibited countries list (by residence). Mercury needs a US company and reviews each application.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-14"
+        },
+        "fiji": {
+          "status": "not-excluded",
+          "note": "Fiji is not on Mercury's prohibited countries list (by residence). Mercury needs a US company and reviews each application.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-14"
+        },
+        "seychelles": {
+          "status": "not-excluded",
+          "note": "Seychelles is not on Mercury's prohibited countries list (by residence). Mercury needs a US company and reviews each application.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-14"
         }
       }
     },
