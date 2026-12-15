@@ -1,7 +1,7 @@
 ---
 order: 106
 idea: 106
-status: ready
+status: published
 path: "guides/stripe-alternatives-kyrgyzstan"
 title: "Stripe alternatives for Kyrgyzstan: how to get paid (checked 2026-12-14)"
 h1: "Stripe alternatives for Kyrgyzstan"

@@ -1,7 +1,7 @@
 ---
 order: 107
 idea: 107
-status: ready
+status: published
 path: "guides/stripe-alternatives-maldives"
 title: "Stripe alternatives for the Maldives: how to get paid (checked 2026-12-14)"
 h1: "Stripe alternatives for the Maldives"

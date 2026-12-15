@@ -1,7 +1,7 @@
 ---
 order: 105
 idea: 105
-status: ready
+status: published
 path: "guides/stripe-alternatives-uganda"
 title: "Stripe alternatives for Uganda: how to get paid (checked 2026-12-14)"
 h1: "Stripe alternatives for Uganda"
