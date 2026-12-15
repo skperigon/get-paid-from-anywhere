@@ -1,7 +1,7 @@
 ---
 order: 102
 idea: 102
-status: ready
+status: published
 path: "guides/stripe-alternatives-niger"
 title: "Stripe alternatives for Niger: how to get paid (checked 2026-12-13)"
 h1: "Stripe alternatives for Niger"

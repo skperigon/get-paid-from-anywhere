@@ -1,7 +1,7 @@
 ---
 order: 103
 idea: 103
-status: ready
+status: published
 path: "guides/stripe-alternatives-zambia"
 title: "Stripe alternatives for Zambia: how to get paid (checked 2026-12-13)"
 h1: "Stripe alternatives for Zambia"

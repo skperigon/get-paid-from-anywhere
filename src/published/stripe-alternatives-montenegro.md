@@ -1,7 +1,7 @@
 ---
 order: 104
 idea: 104
-status: ready
+status: published
 path: "guides/stripe-alternatives-montenegro"
 title: "Stripe alternatives for Montenegro: how to get paid (checked 2026-12-13)"
 h1: "Stripe alternatives for Montenegro"
