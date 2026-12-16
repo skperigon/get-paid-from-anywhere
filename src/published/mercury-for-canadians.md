@@ -33,7 +33,7 @@ faqs:
 
 Mercury comes up often when Canadian founders ask where to bank. Its help center sets the rules. This page applies them to someone who lives in Canada, using Mercury's own pages checked on 2026-11-28. Mercury reviews every application and can change its rules, so verify with Mercury before you rely on anything here.
 
-This page is not tax, legal or banking advice. Links to providers on this site are not affiliate links today. See the [affiliate disclosure](/affiliate-disclosure/) for how that would be marked.
+This page is not tax, legal or banking advice. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.
 
 ## The short answer
 

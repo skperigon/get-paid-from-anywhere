@@ -32,7 +32,7 @@ faqs:
 
 Several US business accounts have a $0 plan, and founders abroad can open some of them with a US company. "Free" usually means no monthly fee and no minimum balance. Wires and currency conversion still cost money, and the rules on where owners live decide whether you can open the account at all. Facts below come from each provider's own pages, checked on 2026-12-01. Prices and rules change and every application is reviewed, so verify with the provider before you rely on anything here.
 
-This page is not legal, tax or banking advice. Links to providers on this site are not affiliate links today. See the [affiliate disclosure](/affiliate-disclosure/) for how that would be marked.
+This page is not legal, tax or banking advice. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.
 
 ## The short answer
 

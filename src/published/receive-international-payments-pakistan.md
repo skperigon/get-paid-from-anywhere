@@ -44,7 +44,7 @@ faqs:
 
 Stripe does not support Pakistan, so most Pakistani founders and freelancers get paid through a merchant of record, a payments account such as Payoneer, or a mix. This page lists what each provider's own pages say about Pakistan, checked on 2026-11-08. Policies change, and applying does not guarantee approval, so verify with the provider before you rely on any option.
 
-This page is not tax, legal or banking advice. It does not cover State Bank of Pakistan or FBR rules for receiving foreign income, so check those with a qualified local accountant. Links to providers on this site are not affiliate links today. See the [affiliate disclosure](/affiliate-disclosure/) for how that would be marked.
+This page is not tax, legal or banking advice. It does not cover State Bank of Pakistan or FBR rules for receiving foreign income, so check those with a qualified local accountant. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.
 
 ## Which route fits what you sell
 

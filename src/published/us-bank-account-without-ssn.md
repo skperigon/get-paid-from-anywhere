@@ -40,7 +40,7 @@ faqs:
 
 A US Social Security number (SSN) is not the same thing as a US business account requirement. For a US company, most of these providers ask for the company's EIN and the owners' passports. The SSN question matters mostly for sole proprietors and for one provider whose pages disagree. Facts below come from each provider's own pages and the IRS, checked on 2026-11-26. Rules change and every application is reviewed, so verify with the provider before you rely on anything here.
 
-This page is not tax, legal or banking advice. Links to providers on this site are not affiliate links today. See the [affiliate disclosure](/affiliate-disclosure/) for how that would be marked.
+This page is not tax, legal or banking advice. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.
 
 ## The short answer
 

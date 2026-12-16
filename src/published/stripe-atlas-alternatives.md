@@ -5,7 +5,7 @@ status: published
 path: "guides/stripe-atlas-alternatives"
 title: "Stripe Atlas alternatives for non-US founders (checked 2026-11-09)"
 h1: "Stripe Atlas alternatives"
-description: "Stripe Atlas, doola, Firstbase, Northwest and Clemta compared on formation price, registered agent cost, EIN and states, from each provider's own pages."
+description: "Stripe Atlas, doola, Firstbase, Northwest, Clemta and StartGlobal compared on formation price, registered agent cost, EIN and states, from each provider's own pages."
 checkedOn: "2026-11-09"
 sources:
   - "https://stripe.com/atlas"
@@ -20,6 +20,9 @@ sources:
   - "https://www.northwestregisteredagent.com/llc/non-citizen"
   - "https://www.northwestregisteredagent.com/start-a-business/ein-tax-id"
   - "https://www.clemta.com/pricing"
+  - "https://startglobal.co/pricing/"
+  - "https://startglobal.co/llc-formation/"
+  - "https://startglobal.co/terms/"
 faqs:
   - q: "How much does Stripe Atlas cost?"
     a: "Stripe's Atlas page lists a $500 one-time setup fee that includes Delaware government fees and the first year of registered agent service, then $100 a year for the registered agent after the first year. Checked on 2026-11-09."
@@ -33,7 +36,7 @@ faqs:
 
 Stripe Atlas forms a Delaware company for a $500 one-time fee. Founders look at alternatives for a lower price, a different state such as Wyoming, or extras like a US address and tax filing. This page compares what each provider's own pages say, checked on 2026-11-09. Prices change and offers end, so verify with the provider before you pay.
 
-This page is not legal or tax advice. State fees and state taxes are extra with most providers and are not listed here. Links to providers on this site are not affiliate links today. See the [affiliate disclosure](/affiliate-disclosure/) for how that would be marked.
+This page is not legal or tax advice. State fees and state taxes are extra with most providers and are not listed here. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.
 
 ## Price comparison
 
@@ -44,8 +47,9 @@ This page is not legal or tax advice. State fees and state taxes are extra with 
 | [Firstbase](/provider/firstbase/) | Start $99 offer price (list $399) plus state fee | Required. $299 per state per year | Included | Delaware or Wyoming | Required. Mailroom from $35 a month or $315 a year if you have no US address |
 | [Northwest](/provider/northwest-registered-agent/) | $39 plus state fees | First year included, then $125 a year | Not included. $50 with an SSN, $200 without | All states | Northwest says you can use its address |
 | Clemta | Essentials $349 a year plus state fee | Included | Included | Unknown, not stated on the pricing page | Included, with 3 mail scans a year |
+| [StartGlobal](/provider/startglobal/) (checked 2026-12-16) | $399 one-time, state fees included | First year included, then $99 a year | Unknown, not stated on the pricing page | All 50 states | Not included. US Mailing Address from $9.99 a month or $99 a year |
 
-Sources: [Stripe Atlas](https://stripe.com/atlas), [doola pricing](https://www.doola.com/pricing/), [doola Starter](https://help.doola.com/what-is-doola-starter-plan-), [Firstbase pricing](https://www.firstbase.io/pricing), [Firstbase Agent](https://www.firstbase.io/registered-agent-service), [Northwest LLC](https://www.northwestregisteredagent.com/llc), [Northwest registered agent](https://www.northwestregisteredagent.com/registered-agent), [Northwest EIN](https://www.northwestregisteredagent.com/start-a-business/ein-tax-id) and [Clemta pricing](https://www.clemta.com/pricing).
+Sources: [Stripe Atlas](https://stripe.com/atlas), [doola pricing](https://www.doola.com/pricing/), [doola Starter](https://help.doola.com/what-is-doola-starter-plan-), [Firstbase pricing](https://www.firstbase.io/pricing), [Firstbase Agent](https://www.firstbase.io/registered-agent-service), [Northwest LLC](https://www.northwestregisteredagent.com/llc), [Northwest registered agent](https://www.northwestregisteredagent.com/registered-agent), [Northwest EIN](https://www.northwestregisteredagent.com/start-a-business/ein-tax-id) [Clemta pricing](https://www.clemta.com/pricing) and [StartGlobal pricing](https://startglobal.co/pricing/).
 
 ## Stripe Atlas
 
@@ -68,6 +72,10 @@ Northwest forms an LLC for $39 plus state fees, with the first year of registere
 ## Clemta
 
 Clemta's Essentials plan is $349 a year plus the state fee. Its pricing page lists company formation with EIN, bank account application support, a registered agent and a business address with mail forwarding (3 scans a year). The Pro plan at $1,068 a year adds annual state reports and federal tax filings. Clemta says it serves 170+ countries. Which states it forms in is not stated on the pricing page.
+
+## StartGlobal
+
+StartGlobal forms an LLC for $399 one-time, with state and government fees included, in any of the 50 states. The price includes a name check, the first year of registered agent service and help opening a US business bank account. After year one the registered agent is $99 a year. A state annual report is $299 a year, or Managed LLC covers registered agent, annual reports, bookkeeping and federal tax filing for $149 a month. A Delaware C Corp is $599 one-time. StartGlobal says it serves founders from 150+ countries, and its [terms](https://startglobal.co/terms/) bar people in countries under comprehensive OFAC sanctions. Whether the EIN is included is not stated on the pricing page. Checked on 2026-12-16.
 
 ## Before you choose
 

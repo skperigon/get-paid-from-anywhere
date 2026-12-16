@@ -41,7 +41,7 @@ faqs:
 
 Gumroad works in Pakistan: it pays out to Pakistani bank accounts in rupees. Pakistani sellers still look elsewhere for two reasons. The fees are higher than most alternatives, and Gumroad does not allow AI services. Fewer alternatives accept Pakistani sellers than Indian ones: Stripe and Dodo Payments do not. Below is what Gumroad and the other providers say on their own pages, checked on 2026-11-22. Policies change and approval is never guaranteed, so verify with the provider before you rely on any option.
 
-This page is not tax, legal or banking advice. Links to providers on this site are not affiliate links today. See the [affiliate disclosure](/affiliate-disclosure/) for how that would be marked.
+This page is not tax, legal or banking advice. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.
 
 ## What Gumroad offers Pakistani sellers
 

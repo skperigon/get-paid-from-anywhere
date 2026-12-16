@@ -170,7 +170,7 @@ If your country of residence is blocked at one provider, another provider's list
 - Expect manual review. Meeting the published rules does not guarantee approval.
 - Country lists, fees and partner banks change. Re-check the linked pages on the day you apply.
 
-Formation services tracked elsewhere on this site include [doola](/provider/doola/), [Firstbase](/provider/firstbase/) and [Northwest Registered Agent](/provider/northwest-registered-agent/). This page does not treat their marketing claims about bank partners as eligibility proof.
+Formation services tracked elsewhere on this site include [doola](/provider/doola/), [Firstbase](/provider/firstbase/), [Northwest Registered Agent](/provider/northwest-registered-agent/) and [StartGlobal](/provider/startglobal/). This page does not treat their marketing claims about bank partners as eligibility proof.
 
 ## See also
 

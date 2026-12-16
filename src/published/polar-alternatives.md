@@ -40,7 +40,7 @@ faqs:
 
 Polar is a merchant of record: it charges your customer, handles sales tax and VAT, and pays you out through Stripe Connect Express. The main alternatives that work the same way are [Paddle](/provider/paddle/), [Dodo Payments](/provider/dodo-payments/), Creem and Gumroad. This page compares them on fees, payouts, seller countries and product rules. Every fact comes from the provider's own pages, checked on 2026-11-23. Policies change and approval is never guaranteed, so verify with the provider before you rely on any option.
 
-This page is not tax, legal or banking advice. Links to providers on this site are not affiliate links today. See the [affiliate disclosure](/affiliate-disclosure/) for how that would be marked.
+This page is not tax, legal or banking advice. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.
 
 Lemon Squeezy is not on this list. It says it is no longer accepting new sign-ups and will shut down on March 31, 2027 ([source](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy)).
 

@@ -43,7 +43,7 @@ faqs:
 
 Stripe's own country list covers only a few African countries, and labels each of them in a way it does not explain. Founders selling software, SaaS and digital products often look elsewhere. This page covers the five African countries we track: [Nigeria](/country/nigeria/), [Kenya](/country/kenya/), [South Africa](/country/south-africa/), [Egypt](/country/egypt/) and [Morocco](/country/morocco/). Every fact comes from the provider's own pages, checked on 2026-11-24. Policies change and approval is never guaranteed, so verify with the provider before you rely on any option.
 
-This page is not tax, legal or banking advice. Links to providers on this site are not affiliate links today. See the [affiliate disclosure](/affiliate-disclosure/) for how that would be marked.
+This page is not tax, legal or banking advice. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.
 
 Lemon Squeezy is not on this list. It says it is no longer accepting new sign-ups and will shut down on March 31, 2027 ([source](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy)).
 

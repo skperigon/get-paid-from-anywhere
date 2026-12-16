@@ -32,7 +32,7 @@ faqs:
 
 A US company has more than one address, and providers treat each one differently. Most founders abroad can get a US legal address from a registered agent. The address that usually decides the application is the operating address: where the business is actually run. Facts below come from each provider's own pages, checked on 2026-11-27. Rules change and every application is reviewed, so verify with the provider before you rely on anything here.
 
-This page is not legal or banking advice. Links to providers on this site are not affiliate links today. See the [affiliate disclosure](/affiliate-disclosure/) for how that would be marked.
+This page is not legal or banking advice. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.
 
 ## The short answer
 

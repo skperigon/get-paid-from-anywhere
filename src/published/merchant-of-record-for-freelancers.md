@@ -40,7 +40,7 @@ faqs:
 
 People search for a merchant of record (MoR) for freelance work because an MoR handles sales tax and VAT and takes payments from almost anywhere. This page checks what each MoR's own policy page says about services, all on 2026-11-30. Providers change their rules and review every application, so verify with the provider before you rely on anything here.
 
-This page is not tax, legal or financial advice. Links to providers on this site are not affiliate links today. See the [affiliate disclosure](/affiliate-disclosure/) for how that would be marked.
+This page is not tax, legal or financial advice. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.
 
 ## The short answer
 

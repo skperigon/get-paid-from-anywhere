@@ -3236,6 +3236,83 @@
       "sellerCountries": {}
     },
     {
+      "slug": "startglobal",
+      "name": "StartGlobal",
+      "category": "US company formation",
+      "website": "https://startglobal.co/",
+      "affiliateUrl": "https://startglobal.co/?via=founderpayouts",
+      "summary": "US LLC formation in any state, or a Delaware C Corp, for one price with state fees included. Accepts non-US founders.",
+      "merchantOfRecord": {
+        "value": "No",
+        "note": "Formation service.",
+        "source": "https://startglobal.co/pricing/",
+        "checkedOn": "2026-12-16"
+      },
+      "facts": [
+        {
+          "label": "LLC formation",
+          "value": "$399 one-time, with all state and government fees included. Includes a name check, state filing, the first year of registered agent service and help opening a US business bank account.",
+          "source": "https://startglobal.co/pricing/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "label": "Registered agent after year one",
+          "value": "$99 per year.",
+          "source": "https://startglobal.co/pricing/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "label": "Ongoing compliance",
+          "value": "Pay as you go: state annual report $299 per year, bookkeeping priced by transaction volume, federal tax filing priced by revenue. Or Managed LLC at $149 per month, which covers registered agent, annual reports, bookkeeping and federal tax filing. Formation is billed separately.",
+          "source": "https://startglobal.co/pricing/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "label": "Delaware C Corp",
+          "value": "$599 one-time, with Delaware filing and government fees included. Includes the first year of registered agent service, bylaws, the initial board consent, founder stock agreements and the 83(b) election.",
+          "source": "https://startglobal.co/corp/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "label": "States",
+          "value": "Any of the 50 states for an LLC. StartGlobal's LLC page says the process takes 1-3 business days.",
+          "source": "https://startglobal.co/llc-formation/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "label": "EIN",
+          "value": "Not stated. The pricing and LLC formation pages do not list an EIN as part of the $399 formation (unknown).",
+          "source": "https://startglobal.co/pricing/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "label": "US business address",
+          "value": "Sold separately. US Mailing Address is $9.99 per month or $99 per year with 10 scanned mails a year, extra mail $2.99 each, or $299 per year for unlimited mail.",
+          "source": "https://startglobal.co/pricing/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "label": "Bank account help",
+          "value": "Included with formation. StartGlobal says it guides you to remote providers such as Mercury, Wise, Bluevine or Lili, depending on where you live.",
+          "source": "https://startglobal.co/llc-formation/business-bank-account/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "label": "Non-US founders",
+          "value": "StartGlobal says you do not need US citizenship, residency, an SSN or a visa, and that it serves founders from 150+ countries.",
+          "source": "https://startglobal.co/llc-formation/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "label": "Excluded countries",
+          "value": "Its terms bar anyone located in, organized under the laws of, or resident in a country under comprehensive OFAC sanctions, and anyone on an OFAC sanctions list. The terms do not name the countries.",
+          "source": "https://startglobal.co/terms/",
+          "checkedOn": "2026-12-16"
+        }
+      ],
+      "sellerCountries": {}
+    },
+    {
       "slug": "relay",
       "name": "Relay",
       "category": "US business banking (fintech)",
