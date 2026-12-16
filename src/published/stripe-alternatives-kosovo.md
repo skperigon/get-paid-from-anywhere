@@ -1,7 +1,7 @@
 ---
 order: 111
 idea: 111
-status: ready
+status: published
 path: "guides/stripe-alternatives-kosovo"
 title: "Stripe alternatives for Kosovo: how to get paid (checked 2026-12-15)"
 h1: "Stripe alternatives for Kosovo"

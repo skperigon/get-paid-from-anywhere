@@ -1,7 +1,7 @@
 ---
 order: 112
 idea: 112
-status: ready
+status: published
 path: "guides/stripe-alternatives-suriname"
 title: "Stripe alternatives for Suriname: how to get paid (checked 2026-12-15)"
 h1: "Stripe alternatives for Suriname"

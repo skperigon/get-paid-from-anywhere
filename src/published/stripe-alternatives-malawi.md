@@ -1,7 +1,7 @@
 ---
 order: 113
 idea: 113
-status: ready
+status: published
 path: "guides/stripe-alternatives-malawi"
 title: "Stripe alternatives for Malawi: how to get paid (checked 2026-12-15)"
 h1: "Stripe alternatives for Malawi"
