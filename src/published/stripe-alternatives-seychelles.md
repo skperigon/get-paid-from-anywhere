@@ -1,7 +1,7 @@
 ---
 order: 110
 idea: 110
-status: ready
+status: published
 path: "guides/stripe-alternatives-seychelles"
 title: "Stripe alternatives for Seychelles: how to get paid (checked 2026-12-14)"
 h1: "Stripe alternatives for Seychelles"

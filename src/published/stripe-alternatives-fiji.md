@@ -1,7 +1,7 @@
 ---
 order: 109
 idea: 109
-status: ready
+status: published
 path: "guides/stripe-alternatives-fiji"
 title: "Stripe alternatives for Fiji: how to get paid (checked 2026-12-14)"
 h1: "Stripe alternatives for Fiji"

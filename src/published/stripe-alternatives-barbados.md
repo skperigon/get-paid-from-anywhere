@@ -1,7 +1,7 @@
 ---
 order: 108
 idea: 108
-status: ready
+status: published
 path: "guides/stripe-alternatives-barbados"
 title: "Stripe alternatives for Barbados: how to get paid (checked 2026-12-14)"
 h1: "Stripe alternatives for Barbados"
