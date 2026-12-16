@@ -1,7 +1,7 @@
 ---
 order: 115
 idea: 115
-status: ready
+status: published
 path: "guides/stripe-alternatives-burkina-faso"
 title: "Stripe alternatives for Burkina Faso: how to get paid (checked 2026-12-15)"
 h1: "Stripe alternatives for Burkina Faso"

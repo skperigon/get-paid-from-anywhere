@@ -1,7 +1,7 @@
 ---
 order: 114
 idea: 114
-status: ready
+status: published
 path: "guides/stripe-alternatives-togo"
 title: "Stripe alternatives for Togo: how to get paid (checked 2026-12-15)"
 h1: "Stripe alternatives for Togo"

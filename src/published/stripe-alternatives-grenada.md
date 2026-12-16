@@ -1,7 +1,7 @@
 ---
 order: 116
 idea: 116
-status: ready
+status: published
 path: "guides/stripe-alternatives-grenada"
 title: "Stripe alternatives for Grenada: how to get paid (checked 2026-12-15)"
 h1: "Stripe alternatives for Grenada"
