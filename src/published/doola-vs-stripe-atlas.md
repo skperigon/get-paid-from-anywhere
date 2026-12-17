@@ -1,7 +1,7 @@
 ---
 order: 207
 idea: 207
-status: ready
+status: published
 path: "compare/doola-vs-stripe-atlas"
 title: "doola vs Stripe Atlas for Non-US Founders (2026): Price, EIN, State"
 h1: "doola vs Stripe Atlas for non-US founders"
