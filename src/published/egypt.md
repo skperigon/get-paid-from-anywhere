@@ -73,4 +73,4 @@ Formation services we track: [doola](/provider/doola/), [Firstbase](/provider/fi
 - Already on Dodo from before March 23, 2026: Dodo says you keep your account, under enhanced monitoring.
 - Planning a US company: Mercury does not rule out Egyptian residents on its list.
 
-Compare with [Nigeria](/country/nigeria/) and [Kenya](/country/kenya/), or browse [all providers](/providers/).
+Compare with [Nigeria](/country/nigeria/), [Kenya](/country/kenya/) and [Israel](/country/israel/), or browse [all providers](/providers/).

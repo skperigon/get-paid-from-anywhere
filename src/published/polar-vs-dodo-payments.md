@@ -83,6 +83,8 @@ Polar also says it may refund a purchase itself up to 60 days after it was made,
 | [UAE](/country/uae/) | Listed | Listed |
 | Indonesia, Philippines, South Africa | Listed | Listed |
 
+Israel is on both lists (checked 2026-12-16), see [Stripe alternatives in Israel](/country/israel/). For Dodo's full list of 177 countries and how its ID rule works, see [Dodo Payments supported countries](/guides/dodo-payments-supported-countries/).
+
 ## What you can sell
 
 - **Polar:** its [acceptable use policy](https://polar.sh/legal/acceptable-use-policy), effective October 1, 2026, accepts software and SaaS, digital products, and premium content and access. It prohibits physical goods, human services and marketplaces, among others. Directories, eBooks, AI content generation, marketing tools and VPNs get closer review.

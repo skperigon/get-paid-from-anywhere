@@ -76,6 +76,7 @@ Stripe only opens accounts in countries on its [global availability page](https:
 - [Stripe alternatives for Guyana](/guides/stripe-alternatives-guyana/)
 - [Stripe alternatives for Honduras](/guides/stripe-alternatives-honduras/)
 - [Stripe alternatives for Iceland](/guides/stripe-alternatives-iceland/)
+- [Stripe alternatives in Israel](/country/israel/)
 - [Stripe alternatives for Jordan](/guides/stripe-alternatives-jordan/)
 - [Stripe alternatives for Kazakhstan](/guides/stripe-alternatives-kazakhstan/)
 - [Stripe alternatives for Kosovo](/guides/stripe-alternatives-kosovo/)

@@ -84,7 +84,7 @@ Stripe's [global availability page](https://stripe.com/global) did not list the 
 | Pakistan | Listed, marked with a double asterisk | Not listed |
 | Ethiopia | Not listed | Listed |
 
-Check the list again on the day you apply. Compare more providers on the [Stripe alternatives](/stripe-alternatives/) hub.
+Check the list again on the day you apply. Dodo's full list of 177 countries (checked 2026-12-16) is in [Dodo Payments supported countries](/guides/dodo-payments-supported-countries/). Compare more providers on the [Stripe alternatives](/stripe-alternatives/) hub.
 
 ## Product rules
 

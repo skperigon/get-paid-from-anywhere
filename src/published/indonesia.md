@@ -77,4 +77,4 @@ Formation services we track: [doola](/provider/doola/), [Firstbase](/provider/fi
 - Selling mostly to Indonesian customers: a local gateway with virtual accounts and e-wallets.
 - Wanting a multi-currency business account for an Indonesian company: Airwallex lists Indonesia.
 
-Compare with the [Philippines](/country/philippines/) and [India](/country/india/), or browse [all providers](/providers/).
+Compare with the [Philippines](/country/philippines/) and [India](/country/india/), see [Dodo Payments supported countries](/guides/dodo-payments-supported-countries/) for Dodo's full list, or browse [all providers](/providers/).
