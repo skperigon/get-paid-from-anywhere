@@ -179,5 +179,6 @@ Formation services tracked elsewhere on this site include [doola](/provider/dool
 - [Wise Business](/provider/wise-business/)
 - [Airwallex](/provider/airwallex/)
 - [Relay](/provider/relay/)
+- [Receive international payments in Pakistan](/guides/receive-international-payments-pakistan/)
 - [Dodo Payments supported countries](/guides/dodo-payments-supported-countries/)
 - [Moving off Lemon Squeezy: alternatives](/guides/lemon-squeezy-alternatives/)

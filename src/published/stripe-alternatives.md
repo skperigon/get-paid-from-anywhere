@@ -35,7 +35,7 @@ Stripe only opens accounts in countries on its [global availability page](https:
 | Best for | Software and digital products | Services, SaaS at scale, anything Stripe supports |
 | Handles sales tax and VAT | Yes, the provider does | No, you do |
 | Needs a US company | No | Yes |
-| Where to start | [Polar alternatives](/guides/polar-alternatives/), [Dodo Payments countries](/guides/dodo-payments-supported-countries/) | [Stripe Atlas alternatives](/guides/stripe-atlas-alternatives/), [US bank accounts](/guides/us-bank-account-for-non-resident-llc/) |
+| Where to start | [Polar](/provider/polar/), [Polar alternatives](/guides/polar-alternatives/), [Dodo Payments countries](/guides/dodo-payments-supported-countries/) | [Stripe Atlas alternatives](/guides/stripe-atlas-alternatives/), [US bank accounts](/guides/us-bank-account-for-non-resident-llc/) |
 
 ## Stripe alternatives by country
 
@@ -96,6 +96,7 @@ Stripe only opens accounts in countries on its [global availability page](https:
 - [Stripe alternatives for Niger](/guides/stripe-alternatives-niger/)
 - [Stripe alternatives for North Macedonia](/guides/stripe-alternatives-north-macedonia/)
 - [Stripe alternatives for Oman](/guides/stripe-alternatives-oman/)
+- [Receive international payments in Pakistan](/guides/receive-international-payments-pakistan/)
 - [Stripe alternatives for Panama](/guides/stripe-alternatives-panama/)
 - [Stripe alternatives for Paraguay](/guides/stripe-alternatives-paraguay/)
 - [Stripe alternatives for Peru](/guides/stripe-alternatives-peru/)

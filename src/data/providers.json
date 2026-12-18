@@ -122,7 +122,7 @@
           "status": "not-listed",
           "note": "Pakistan is not on Stripe's global availability list. Pakistan is not a supported business location for Stripe Managed Payments.",
           "source": "https://stripe.com/global",
-          "checkedOn": "2026-11-22"
+          "checkedOn": "2026-12-17"
         },
         "nigeria": {
           "status": "label-only",
@@ -691,14 +691,14 @@
         "value": "Yes",
         "note": "",
         "source": "https://www.paddle.com/pricing",
-        "checkedOn": "2026-11-07"
+        "checkedOn": "2026-12-17"
       },
       "facts": [
         {
           "label": "Seller countries",
           "value": "Sellers from anywhere except a published list of 28 unsupported countries and regions, including Afghanistan, Belarus, Burma (Myanmar), Cuba, Iran, Iraq, Mali, North Korea, Russia, Syria, Venezuela, Yemen, Zimbabwe and five regions of Ukraine.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-12-09"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Fee",
@@ -716,25 +716,25 @@
           "label": "Payouts",
           "value": "Monthly. Balances over your threshold (minimum $100) convert on the 1st and are sent by the 15th, by wire transfer or Payoneer. No on-demand withdrawals.",
           "source": "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid",
-          "checkedOn": "2026-12-09"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Payout fees",
           "value": "No Paddle fee beyond the sales fee. A wire in a currency different from your bank country goes by SWIFT for $15 (or 15 euros or pounds). Up to 1.5% conversion margin if paid out in a currency other than your balance currency.",
           "source": "https://www.paddle.com/help/manage/get-paid/is-there-a-fee-taken-for-payouts",
-          "checkedOn": "2026-11-19"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Product rules",
           "value": "Built for software companies, including B2B SaaS, consumer software and games. Prohibits physical products, human services unrelated to software, and a long list of forbidden categories on the AUP page (last updated 13 April 2026 on that page).",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle",
-          "checkedOn": "2026-11-30"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Services",
           "value": "Human services not related to a software offering are prohibited, for example pure consulting or advisory services, legal advice, coaching, IT services and access to a community of experts. Technical support services are a restricted category.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle",
-          "checkedOn": "2026-11-30"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Digital products",
@@ -758,7 +758,7 @@
           "label": "AI products",
           "value": "No general ban on AI software. Content generation prohibitions: face swaps, deepfake images or videos, voice impersonations, content using a person's likeness without explicit consent, automated decision-making or categorization of people. Human-like faces is a restricted category.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle",
-          "checkedOn": "2026-11-11"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "License keys",
@@ -778,7 +778,7 @@
           "status": "not-excluded",
           "note": "Pakistan is not on Paddle's unsupported list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-17"
         },
         "nigeria": {
           "status": "not-excluded",
@@ -1083,74 +1083,92 @@
         "value": "Yes",
         "note": "",
         "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-        "checkedOn": "2026-11-18"
+        "checkedOn": "2026-12-17"
       },
       "facts": [
         {
           "label": "Seller countries",
-          "value": "Countries where Polar can pay out through Stripe Connect Express, per Polar's list. Polar's FAQ says this works in places where Stripe itself is invite-only, such as India.",
+          "value": "118 countries and territories where Polar can pay out through Stripe Connect Express, per Polar's supported countries list. Polar's FAQ says this works in places where Stripe Payments is unavailable or invite-only, such as India and Pakistan.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Fees",
-          "value": "Starter (free): 5% + 50 cents. Pro ($20/month): 3.8% + 40 cents. Growth ($100/month): 3.6% + 35 cents. Scale ($400/month): 3.4% + 30 cents. International cards +1.5%.",
+          "value": "Starter (free): 5% + 50 cents. Pro ($20/month): 3.8% + 40 cents. Growth ($100/month): 3.6% + 35 cents. Scale ($400/month): 3.4% + 30 cents. International cards (issued outside the US, including cards saved in Link) +1.5%. Calculated on total paid, tax included.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Dispute fee",
-          "value": "$15",
+          "value": "$15 per dispute, deducted whatever the outcome.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Payout fees",
           "value": "Stripe payout fees passed through with no markup: 0.25% + 25 cents per payout, a cross-border transfer fee of 0% to 1.25% depending on the payout account country (0.25% for euro countries and the UK), and a $2 active payout account fee when there was no other payout in the previous 30 days.",
           "source": "https://polar.sh/docs/features/finance/payouts",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Early Member rate",
-          "value": "Organizations created before May 27, 2026: 4% + 40 cents, plus 0.5% on subscriptions.",
+          "value": "Organizations created before May 27, 2026: 4% + 40 cents, plus 0.5% on subscriptions while they stay on Early Member.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Subscription fee",
           "value": "No separate subscription fee on Starter, Pro, Growth or Scale. Early Member orgs created before May 27, 2026 pay +0.5% on subscriptions while they stay on Early Member.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Product rules",
-          "value": "Accepts Software and SaaS; digital products including templates, eBooks, PDFs, code, icons, fonts, design assets, photos, videos, audio and similar assets; and premium content and access including Discord or GitHub access, courses and subscription content. eBooks also appear on the restricted list that needs closer review. Not designed for primary human services or physical goods. Long prohibited and restricted lists on the acceptable use policy (effective October 1, 2026 on that page).",
+          "value": "Accepts Software and SaaS; digital products including templates, eBooks, PDFs, code, icons, fonts, design assets, photos, videos, audio and similar assets; and premium content and access including Discord or GitHub access, courses and subscription content. eBooks also appear on the restricted list that needs closer review. Not designed for primary human services or physical goods. Long prohibited and restricted lists on the acceptable use policy (effective October 1, 2026).",
           "source": "https://polar.sh/legal/acceptable-use-policy",
-          "checkedOn": "2026-11-30"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Services",
           "value": "Human services are a prohibited category in the acceptable use policy effective October 1, 2026. Polar says it is not designed for a company whose primary offering is human services.",
           "source": "https://polar.sh/legal/acceptable-use-policy",
-          "checkedOn": "2026-11-30"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Withdrawals",
-          "value": "Payouts are manual withdrawals you start. Polar says it will trigger a payout itself if a balance is left unwithdrawn for several months.",
+          "value": "Manual withdrawals you trigger, up to once every 24 hours. Minimum payout is $10 USD ($13 EUR, $15 GBP/CHF, up to $50 in some currencies and countries). New organizations created on or after May 12, 2026 have a 7-day settlement delay. Transfers from Stripe to your bank typically take 4 to 7 business days.",
           "source": "https://polar.sh/docs/features/finance/payouts",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "AI products",
           "value": "Software and SaaS accepted. AI content generation tools (text, image, video, voice) and audio, music and chatbot generators need closer review. Adult AI-generated content, AI relationship services, face swaps, deep fakes and infringing content generation are prohibited.",
           "source": "https://polar.sh/legal/acceptable-use-policy",
-          "checkedOn": "2026-11-18"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "License keys",
           "value": "License key benefit with brandable prefixes, expiry for one-time purchases, automatic revocation when a subscription ends, activation limits, custom validation conditions and usage quotas. Validated through Polar's API.",
           "source": "https://polar.sh/docs/features/benefits/license-keys",
           "checkedOn": "2026-11-12"
+        },
+        {
+          "label": "Company entity",
+          "value": "Polar Software, Inc. (US), named as the contracting entity on Polar's acceptable use policy and merchant of record documentation.",
+          "source": "https://polar.sh/legal/acceptable-use-policy",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "label": "Payment methods",
+          "value": "Credit and debit cards, Apple Pay, Google Pay, Link, Amazon Pay, Cash App Pay, Alipay, WeChat Pay, and local methods (Bancontact, EPS, iDEAL/Wero, UPI, Korean cards, Kakao Pay, Naver Pay, Samsung Pay). No PayPal and no cryptocurrency payments.",
+          "source": "https://polar.sh/docs/features/checkout/payment-methods",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "label": "Crypto and NFTs",
+          "value": "Not supported. Customers cannot pay in cryptocurrency, and Polar's acceptable use policy prohibits selling NFTs, crypto assets, trading bots, and financial or trading services.",
+          "source": "https://polar.sh/legal/acceptable-use-policy",
+          "checkedOn": "2026-12-17"
         }
       ],
       "sellerCountries": {
@@ -1164,7 +1182,7 @@
           "status": "listed",
           "note": "Pakistan is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-17"
         },
         "nigeria": {
           "status": "listed",
@@ -1646,6 +1664,34 @@
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
           "checkedOn": "2026-12-15"
         }
+      },
+      "seo": {
+        "title": "Polar (polar.sh): Fees, Supported Countries & Payouts (2026)",
+        "description": "Polar (Polar Software, Inc.) is a merchant of record charging 5% + 50 cents on Starter (from 3.4% + 30c on paid plans), paying out to 118 countries via Stripe Connect Express. No crypto or PayPal. Checked Dec 17, 2026.",
+        "h1": "Polar (polar.sh): fees, payouts and supported countries",
+        "lede": "Polar (operated by Polar Software, Inc.) is a merchant of record for software, SaaS and digital products. It charges 5% + 50 cents per sale on its free Starter plan (+1.5% for non-US cards), pays out manually to 118 countries through Stripe Connect Express, and does not support crypto payments or crypto products. Checked on Polar's docs and legal pages on 2026-12-17.",
+        "faqs": [
+          {
+            "q": "What are Polar's fees?",
+            "a": "On the free Starter plan, Polar charges 5% + 50 cents per transaction. Paid plans lower the rate: Pro is $20/month (3.8% + 40 cents), Growth is $100/month (3.6% + 35 cents) and Scale is $400/month (3.4% + 30 cents). Cards issued outside the US add 1.5%. There is no separate subscription fee on current plans, disputes cost $15, and Stripe payout fees are passed through with no markup. Checked on 2026-12-17."
+          },
+          {
+            "q": "Is Polar.sh legit, and what is Polar Software, Inc.?",
+            "a": "Polar (polar.sh) is operated by Polar Software, Inc., a US company that acts as Merchant of Record for software and digital product sales, handles global sales tax and VAT, and pays sellers through Stripe Connect Express. Because Polar takes on payment and tax liability, it reviews accounts and products against its Acceptable Use Policy and can hold payouts while an organization is under review. Checked on 2026-12-17."
+          },
+          {
+            "q": "Which countries does Polar support for payouts?",
+            "a": "Polar lists 118 countries and territories across Europe, the Americas, Asia-Pacific, the Middle East and Africa for payouts via Stripe Connect Express, including India, Pakistan, Nigeria, Egypt and Kenya where regular Stripe Payments is unavailable or invite-only. Customers can buy from anywhere except Cuba, Iran, North Korea, Russia and Syria. Checked on 2026-12-17."
+          },
+          {
+            "q": "How and when does Polar pay out?",
+            "a": "Payouts are manual withdrawals you trigger from the dashboard, up to once every 24 hours, to a connected Stripe Connect Express bank account. Organizations created on or after May 12, 2026 have a 7-day settlement delay before funds become available. The minimum payout is $10 USD (higher in some currencies and countries), Stripe payout fees are passed through (0.25% + 25 cents, 0% to 1.25% cross-border fee, and $2 if you had no payout in the prior 30 days), and bank arrival typically takes 4 to 7 business days. Checked on 2026-12-17."
+          },
+          {
+            "q": "Does Polar support crypto payments or crypto products?",
+            "a": "No. Polar's supported checkout methods are cards, Apple Pay, Google Pay, Link, Amazon Pay, Cash App Pay, Alipay, WeChat Pay and listed local methods; cryptocurrency is not supported. Polar's Acceptable Use Policy also prohibits selling NFTs, crypto assets, trading bots and financial or trading services. Checked on 2026-12-17."
+          }
+        ]
       }
     },
     {
@@ -1758,7 +1804,7 @@
           "status": "not-listed",
           "note": "Pakistan is not on Dodo's accepted countries list. Dodo says payouts are only available in listed countries.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-17"
         },
         "nigeria": {
           "status": "grandfathered-only",
@@ -2350,19 +2396,19 @@
           "label": "Unsupported countries",
           "value": "Wise lists places it does not serve, including Afghanistan, Belarus, Cuba, Iran, Iraq, North Korea, Russia, Syria, Venezuela, Yemen and several others, plus named Ukraine regions.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-11-19"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Business country support",
           "value": "Wise works for sole traders, freelancers, limited and public companies and some partnerships. It says it will tell you whether it supports businesses in your country when you add your details.",
           "source": "https://wise.com/help/articles/2977974/can-my-business-use-wise",
-          "checkedOn": "2026-11-19"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "USD account details",
           "value": "Available when your address is in an eligible country. Unavailable for addresses in a published list that includes Bangladesh, Nigeria, Pakistan, Serbia, Sri Lanka, Türkiye, the UAE, Ukraine and Nevada, among others. Wise Business cannot get USD details if the US business has an address in Bangladesh, Cameroon, China, Nigeria or Pakistan, or the personal profile has an address in those countries or Ukraine.",
           "source": "https://wise.com/help/articles/2810318/can-i-get-usd-account-details",
-          "checkedOn": "2026-11-29"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Setup fee",
@@ -2374,7 +2420,7 @@
           "label": "Pakistan USD details",
           "value": "Pakistan is listed among countries where USD account details are unavailable for an address there. A US business with an address in Pakistan also cannot get USD details.",
           "source": "https://wise.com/help/articles/2810318/can-i-get-usd-account-details",
-          "checkedOn": "2026-11-08"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "US company owner documents",
@@ -2418,7 +2464,7 @@
           "status": "not-excluded",
           "note": "Pakistan is not on Wise's unsupported list. Wise confirms business support during sign-up.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-11-22"
+          "checkedOn": "2026-12-17"
         },
         "nigeria": {
           "status": "not-excluded",
@@ -2524,25 +2570,25 @@
           "label": "Coverage claim",
           "value": "Payoneer says it covers 190+ countries and territories and 70+ currencies.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-11-08"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Receiving fees",
           "value": "Free from another Payoneer balance or a local-currency receiving account. 1% (minimum $1) via a receiving account in a non-local currency. Up to 3.99% + 49 cents when a payer uses a card.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-11-08"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Withdrawal fees",
           "value": "1.2% to 4% to a bank account in another currency or country, minimums of up to $20 may apply.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-11-08"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Annual account fee",
           "value": "$29.95 if the account receives less than $6,000 in 12 consecutive months",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-11-08"
+          "checkedOn": "2026-12-17"
         },
         {
           "label": "Pakistan registration",
@@ -2554,7 +2600,7 @@
           "label": "Pakistan withdrawals",
           "value": "Payoneer says Individual accounts can withdraw to a local Pakistani bank account. Pakistan is not on the pricing page's list of countries with a flat local-currency withdrawal fee, so the Pakistan-specific fee is unknown. The pricing page gives a range of 1.2% to 4% for other bank withdrawals.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-11-08"
+          "checkedOn": "2026-12-17"
         }
       ],
       "sellerCountries": {
@@ -2565,9 +2611,9 @@
         },
         "pakistan": {
           "status": "listed",
-          "note": "Payoneer publishes registration guides for Pakistan (Individual, Sole Proprietor, Company), last modified 31 Aug and 1 Sep 2026. Approval is up to Payoneer.",
+          "note": "Payoneer publishes registration guides for Pakistan (Individual, Sole Proprietor, Company), last modified 28 Nov and 1 Sep 2026. Approval is up to Payoneer.",
           "source": "https://www.payoneer.com/resources/country-guides/payoneer-individual-account-in-pakistan/",
-          "checkedOn": "2026-11-22"
+          "checkedOn": "2026-12-17"
         },
         "nigeria": {
           "status": "unknown",
@@ -2822,7 +2868,7 @@
           "status": "prohibited",
           "note": "Pakistan is on Mercury's prohibited list (by residence).",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
-          "checkedOn": "2026-11-25"
+          "checkedOn": "2026-12-17"
         },
         "nigeria": {
           "status": "prohibited",
