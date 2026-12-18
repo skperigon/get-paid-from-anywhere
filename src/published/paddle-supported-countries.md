@@ -1,7 +1,7 @@
 ---
 order: 208
 idea: 208
-status: ready
+status: published
 path: "guides/paddle-supported-countries"
 title: "Paddle Supported Countries: 28 Excluded Regions (Dec 2026)"
 h1: "Paddle supported countries"
