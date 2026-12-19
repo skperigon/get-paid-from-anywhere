@@ -1,7 +1,7 @@
 ---
 order: 301
 idea: 301
-status: ready
+status: published
 path: "compare/stripe-vs-payoneer"
 title: "Stripe vs Payoneer for Non-US Founders (2026): Fees & Countries"
 h1: "Stripe vs Payoneer for non-US founders"
