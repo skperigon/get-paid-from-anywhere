@@ -98,7 +98,7 @@ From Dodo's [pricing page](https://dodopayments.com/pricing), checked 2026-12-16
 ## If Dodo does not accept you
 
 - Pakistan, Kenya or Nigeria: [Polar](/provider/polar/) and Creem both listed these countries for payouts on 2026-12-16. See [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/), [Creem vs Dodo Payments](/compare/creem-vs-dodo-payments/) and [receiving international payments in Pakistan](/guides/receive-international-payments-pakistan/).
-- Selling software from anywhere outside Paddle's unsupported list: see [Dodo Payments vs Paddle](/compare/dodo-payments-vs-paddle/).
+- Selling software from anywhere outside Paddle's unsupported list: see [Paddle fees, payouts and countries](/provider/paddle/) and [Dodo Payments vs Paddle](/compare/dodo-payments-vs-paddle/).
 - Every country guide is on the [Stripe alternatives](/stripe-alternatives/) hub. Lemon Squeezy has closed to new sellers.
 
 This page is not legal, tax or financial advice. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.

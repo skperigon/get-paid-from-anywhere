@@ -168,7 +168,7 @@ Stripe only opens accounts in countries on its [global availability page](https:
 ## How to choose
 
 1. Check whether your country is on Stripe's list. If it is, start there.
-2. If you sell software or digital products, check whether a merchant of record lists your country.
+2. If you sell software or digital products, check whether a merchant of record such as [Paddle](/provider/paddle/), [Polar](/provider/polar/) or [Dodo Payments](/provider/dodo-payments/) lists your country.
 3. If you sell services, plan a US company and a US bank account.
 4. Price the whole path, including payout fees. Base rates are only part of the cost.
 

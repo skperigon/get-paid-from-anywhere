@@ -165,4 +165,5 @@ Approval is up to each provider. Confirm your country and product with them befo
 
 - [Polar vs Lemon Squeezy (closed to new sellers)](/compare/polar-vs-lemon-squeezy/)
 - [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/)
+- [Paddle alternatives compared](/guides/paddle-alternatives/)
 - [All providers compared](/providers/)

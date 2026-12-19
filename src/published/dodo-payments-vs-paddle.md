@@ -103,4 +103,4 @@ If your product is near any of these lines, read the full policy before you appl
 - Selling games: Paddle names games as a fit, while Dodo prohibits gaming and virtual-goods environments.
 - Payout timing: Paddle pays out once a month. Dodo's pricing page does not state a payout schedule (checked 2026-12-06), so ask Dodo how often it pays out if timing matters.
 
-See also [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/), [Polar vs Lemon Squeezy (closed to new sellers)](/compare/polar-vs-lemon-squeezy/) and [all providers](/providers/).
+See also [Paddle alternatives compared](/guides/paddle-alternatives/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/), [Polar vs Lemon Squeezy (closed to new sellers)](/compare/polar-vs-lemon-squeezy/) and [all providers](/providers/).

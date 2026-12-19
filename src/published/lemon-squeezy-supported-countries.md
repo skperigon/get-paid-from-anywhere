@@ -107,4 +107,5 @@ You can keep taking payments until March 31, 2027. Verify details with Lemon Squ
 - [Polar fees, payouts and supported countries](/provider/polar/)
 - [Polar vs Lemon Squeezy (closed to new sellers)](/compare/polar-vs-lemon-squeezy/)
 - [Dodo Payments supported countries](/guides/dodo-payments-supported-countries/)
+- [Paddle fees, payouts and supported countries](/provider/paddle/)
 - [All providers compared](/providers/)

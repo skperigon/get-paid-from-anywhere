@@ -30,7 +30,7 @@
           "label": "Countries",
           "value": "51 countries listed on Stripe's global availability page. Some carry labels: India and Indonesia are marked Preview. Cote d'Ivoire, Ghana, Kenya, Nigeria and South Africa are marked Extended network.",
           "source": "https://stripe.com/global",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2026-12-18"
         },
         {
           "label": "India",
@@ -42,7 +42,7 @@
           "label": "Standard card fee (US pricing page)",
           "value": "2.9% + 30 cents per successful domestic card transaction",
           "source": "https://stripe.com/pricing",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2026-12-18"
         },
         {
           "label": "Dispute fee (US pricing page)",
@@ -72,19 +72,19 @@
           "label": "Managed Payments fee (US pricing page)",
           "value": "3.5% per successful Managed Payments transaction, in addition to Payments fees",
           "source": "https://stripe.com/pricing",
-          "checkedOn": "2026-11-30"
+          "checkedOn": "2026-12-18"
         },
         {
           "label": "Billing fee (US pricing page)",
           "value": "Pay as you go: 0.7% of Billing volume. Pay monthly plans start at $620 per month on a 1-year contract",
           "source": "https://stripe.com/pricing",
-          "checkedOn": "2026-11-17"
+          "checkedOn": "2026-12-18"
         },
         {
           "label": "Invoicing fee (US pricing page)",
           "value": "Invoicing Starter: 0.4% per paid invoice.",
           "source": "https://stripe.com/pricing",
-          "checkedOn": "2026-11-30"
+          "checkedOn": "2026-12-18"
         },
         {
           "label": "Stripe Tax (US pricing page)",
@@ -108,7 +108,7 @@
           "label": "Businesses outside supported countries",
           "value": "Stripe's global page offers Stripe Treasury with stablecoins, accessible from the USA and 100+ other countries, and says payments are not supported yet. It also points to Stripe Atlas to form a US company.",
           "source": "https://stripe.com/global",
-          "checkedOn": "2026-11-29"
+          "checkedOn": "2026-12-18"
         }
       ],
       "sellerCountries": {
@@ -698,43 +698,43 @@
           "label": "Seller countries",
           "value": "Sellers from anywhere except a published list of 28 unsupported countries and regions, including Afghanistan, Belarus, Burma (Myanmar), Cuba, Iran, Iraq, Mali, North Korea, Russia, Syria, Venezuela, Yemen, Zimbabwe and five regions of Ukraine.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-18"
         },
         {
           "label": "Fee",
           "value": "5% + 50 cents per checkout transaction, no monthly fees, migration fees or hidden extras. Custom pricing for high-volume or low-value transactions and for products under $10.",
           "source": "https://www.paddle.com/pricing",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-18"
         },
         {
           "label": "Product type",
           "value": "Paddle says it works with software businesses.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-18"
         },
         {
           "label": "Payouts",
           "value": "Monthly. Balances over your threshold (minimum $100) convert on the 1st and are sent by the 15th, by wire transfer or Payoneer. No on-demand withdrawals.",
           "source": "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-18"
         },
         {
           "label": "Payout fees",
           "value": "No Paddle fee beyond the sales fee. A wire in a currency different from your bank country goes by SWIFT for $15 (or 15 euros or pounds). Up to 1.5% conversion margin if paid out in a currency other than your balance currency.",
           "source": "https://www.paddle.com/help/manage/get-paid/is-there-a-fee-taken-for-payouts",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-18"
         },
         {
           "label": "Product rules",
           "value": "Built for software companies, including B2B SaaS, consumer software and games. Prohibits physical products, human services unrelated to software, and a long list of forbidden categories on the AUP page (last updated 13 April 2026 on that page).",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-18"
         },
         {
           "label": "Services",
           "value": "Human services not related to a software offering are prohibited, for example pure consulting or advisory services, legal advice, coaching, IT services and access to a community of experts. Technical support services are a restricted category.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-18"
         },
         {
           "label": "Digital products",
@@ -746,13 +746,13 @@
           "label": "Subscription surcharge",
           "value": "None listed on the pricing page. Subscriptions are included in the all-inclusive checkout fee description.",
           "source": "https://www.paddle.com/pricing",
-          "checkedOn": "2026-11-07"
+          "checkedOn": "2026-12-18"
         },
         {
           "label": "Payout fee by country",
           "value": "Paddle says a $15 SWIFT fee may apply for certain countries, and its payout fee page says a wire in a currency that differs from your bank country's currency goes by SWIFT for $15. Its pages do not say whether it pays out in PKR, so whether the fee applies to a Pakistani bank is unknown.",
           "source": "https://www.paddle.com/help/manage/get-paid/is-there-a-fee-taken-for-payouts",
-          "checkedOn": "2026-11-22"
+          "checkedOn": "2026-12-18"
         },
         {
           "label": "AI products",
@@ -866,22 +866,30 @@
         }
       },
       "seo": {
-        "title": "Paddle Fees, Payouts and Supported Countries (2026)",
-        "description": "Paddle charges 5% + 50 cents per sale, pays out monthly by the 15th, and rejects sellers in 28 listed countries and regions. Checked Dec 9, 2026.",
-        "h1": "Paddle: fees, payouts and supported countries",
-        "lede": "Paddle is a merchant of record for software, SaaS and apps, including recurring subscriptions. It charges 5% + 50 cents per checkout transaction with no monthly fee, pays out once a month by the 15th, and accepts software sellers anywhere except 28 listed countries and regions. Checked on Paddle's pricing, payout and supported countries pages on 2026-12-09.",
+        "title": "Paddle Fees, Payouts & Supported Countries (Dec 2026)",
+        "description": "Paddle charges 5% + 50 cents per sale with no subscription or international card surcharge, pays out monthly by the 15th ($100 min), and supports software sellers outside 28 restricted countries. Checked Dec 18, 2026.",
+        "h1": "Paddle: fees, payouts, subscriptions and supported countries",
+        "lede": "Paddle is a merchant of record for software, SaaS and apps, including recurring subscriptions. It charges a flat 5% + 50 cents per checkout transaction with no monthly fee or international card surcharge, pays out once a month by the 15th ($100 minimum, wire or Payoneer), and accepts software sellers anywhere except 28 unsupported countries and regions. Checked on Paddle's pricing, payout and help pages on 2026-12-18.",
         "faqs": [
           {
             "q": "Does Paddle support recurring subscriptions?",
-            "a": "Yes. Paddle's pricing page says its 5% + 50 cents fee has no extra cost for managing payments or migrating your subscriptions, and that Paddle handles customer questions about payments, subscriptions and cancellations. No subscription surcharge is listed. Checked on 2026-12-09."
+            "a": "Yes. Paddle's pricing page includes recurring subscriptions in its 5% + 50 cents per checkout transaction fee, with no monthly fee, migration fee or separate subscription surcharge listed. Checked on 2026-12-18."
+          },
+          {
+            "q": "What are Paddle's fees and payout fees?",
+            "a": "Paddle charges 5% + 50 cents per checkout transaction with no monthly fee and no international card surcharge listed. Payouts in your bank's local currency (such as USD to a US bank via ACH, EUR to a Eurozone bank via SEPA, GBP to a UK bank, CAD to Canada or AUD to Australia) have no Paddle payout fee. International wires in another currency go via SWIFT with a $/€/£15 fee, and Payoneer payouts are subject to Payoneer's fees. Checked on 2026-12-18."
           },
           {
             "q": "Which countries does Paddle support?",
-            "a": "Paddle says it works with software businesses anywhere in the world except 28 unsupported countries and regions, including Afghanistan, Belarus, Cuba, Iran, Russia, Syria, Venezuela and five regions of Ukraine. Checked on 2026-12-09."
+            "a": "Paddle says it works with software businesses anywhere in the world except 28 unsupported countries and regions, including Afghanistan, Belarus, Burma (Myanmar), Central African Republic, Cuba, DR Congo, Haiti, Iran, Iraq, Libya, Mali, Nicaragua, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, Venezuela, Yemen, Zimbabwe and five regions of Ukraine. Checked on 2026-12-18."
           },
           {
-            "q": "When does Paddle pay out?",
-            "a": "Once a month. On the 1st, a balance over your payout threshold (minimum $100) becomes a payout, and Paddle sends it by the 15th by wire transfer or Payoneer. You cannot withdraw on demand. Checked on 2026-12-09."
+            "q": "When and how does Paddle pay out?",
+            "a": "Once a month. On the 1st of the month, any balance above your payout threshold (minimum $100) converts to a payout, and Paddle sends it by the 15th via wire transfer or Payoneer. Sellers cannot withdraw on demand. Checked on 2026-12-18."
+          },
+          {
+            "q": "What can you sell on Paddle?",
+            "a": "Paddle says it is built for software companies, including B2B SaaS, consumer software and games. It says it is not a fit if your primary offering is human services (such as consulting, support or design) or physical goods. Checked on 2026-12-18."
           }
         ]
       }
@@ -2570,25 +2578,25 @@
           "label": "Coverage claim",
           "value": "Payoneer says it covers 190+ countries and territories and 70+ currencies.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-18"
         },
         {
           "label": "Receiving fees",
           "value": "Free from another Payoneer balance or a local-currency receiving account. 1% (minimum $1) via a receiving account in a non-local currency. Up to 3.99% + 49 cents when a payer uses a card.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-18"
         },
         {
           "label": "Withdrawal fees",
           "value": "1.2% to 4% to a bank account in another currency or country, minimums of up to $20 may apply.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-18"
         },
         {
           "label": "Annual account fee",
           "value": "$29.95 if the account receives less than $6,000 in 12 consecutive months",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-18"
         },
         {
           "label": "Pakistan registration",
@@ -2601,6 +2609,12 @@
           "value": "Payoneer says Individual accounts can withdraw to a local Pakistani bank account. Pakistan is not on the pricing page's list of countries with a flat local-currency withdrawal fee, so the Pakistan-specific fee is unknown. The pricing page gives a range of 1.2% to 4% for other bank withdrawals.",
           "source": "https://www.payoneer.com/pricing/",
           "checkedOn": "2026-12-17"
+        },
+        {
+          "label": "Same-country local withdrawal",
+          "value": "$1.50 USD to a bank account in the same country in local currency (in listed supported countries including the US, EU, UK, Canada, Australia, Japan, Kenya, Philippines, Singapore and Vietnam).",
+          "source": "https://www.payoneer.com/about/pricing/",
+          "checkedOn": "2026-12-18"
         }
       ],
       "sellerCountries": {
