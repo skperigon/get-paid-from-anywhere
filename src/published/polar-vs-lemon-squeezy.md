@@ -61,4 +61,4 @@ Sources: [Polar fees](https://polar.sh/docs/merchant-of-record/fees), [Lemon Squ
 
 For a new store, Lemon Squeezy is off the table. Polar is the closest match on the free plan: the same 5% + 50 cents base rate. If you sell enough each month that a paid plan's lower rate covers its monthly fee, Polar's plans can lower your cost per sale. Work it out with your own numbers. Polar did not list Brazil on 2026-10-22, so Brazilian sellers can also look at [Dodo Payments](/provider/dodo-payments/) or [Paddle](/provider/paddle/). If you are moving an existing Lemon Squeezy store, see [moving off Lemon Squeezy](/guides/lemon-squeezy-alternatives/). Either way, confirm your country with the provider before launch.
 
-More detail: [Polar](/provider/polar/), [Lemon Squeezy](/provider/lemon-squeezy/).
+More detail: [Polar](/provider/polar/), [Lemon Squeezy](/provider/lemon-squeezy/), [Lemon Squeezy supported countries](/guides/lemon-squeezy-supported-countries/).

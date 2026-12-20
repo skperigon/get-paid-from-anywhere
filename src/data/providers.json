@@ -30,7 +30,7 @@
           "label": "Countries",
           "value": "51 countries listed on Stripe's global availability page. Some carry labels: India and Indonesia are marked Preview. Cote d'Ivoire, Ghana, Kenya, Nigeria and South Africa are marked Extended network.",
           "source": "https://stripe.com/global",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-19"
         },
         {
           "label": "India",
@@ -52,9 +52,9 @@
         },
         {
           "label": "Managed Payments eligibility",
-          "value": "Stripe merchant of record product for digital goods: software, video games, digital media, online courses and training, and electronically supplied services. Products must be fully automated; live 1-1 coaching does not qualify. Physical goods, professional services and live events are not supported. Business must be based in US, Canada, listed European countries, Australia, Hong Kong, Japan or Singapore. Direct integrations only; Connect platforms and Express accounts are not supported. Customers in China, Cuba, Iran, Kosovo, North Korea, Russia, Syria, Ascension Island and Tristan da Cunha are restricted.",
+          "value": "Stripe merchant of record product for digital goods: software, video games, digital media, online courses and training, and electronically supplied services. Physical goods, professional services and live in-person events are not supported. Business must be based in one of 37 supported locations: US, Canada, 31 European countries, Australia, Hong Kong, Japan or Singapore. Direct integrations only; Connect platforms and Express accounts are not supported.",
           "source": "https://docs.stripe.com/payments/managed-payments/eligibility",
-          "checkedOn": "2026-11-30"
+          "checkedOn": "2026-12-19"
         },
         {
           "label": "Managed Payments and services",
@@ -624,7 +624,7 @@
           "label": "Setup fee",
           "value": "$500 one-time. Stripe says this includes Delaware filing fees, next-day incorporation and the first year of registered agent service.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-11-29"
+          "checkedOn": "2026-12-19"
         },
         {
           "label": "Registered agent after year one",
@@ -912,13 +912,13 @@
           "label": "Shutting down",
           "value": "In a November 16, 2026 post, Lemon Squeezy said it has closed new store sign-ups and will stop processing payments on March 31, 2027. Existing sellers can keep taking payments until then. It points sellers to Stripe Managed Payments where that is available, and to export and migration help where it is not.",
           "source": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy",
-          "checkedOn": "2026-11-20"
+          "checkedOn": "2026-12-19"
         },
         {
           "label": "Seller countries",
-          "value": "Merchants who can receive bank payouts (published country list) or PayPal payouts (Lemon Squeezy says PayPal payouts work in 200+ countries).",
+          "value": "119 countries listed for bank payouts (with India requiring a pre-approved Stripe account since May 2024) plus PayPal payouts in 200+ countries and regions; buyers accepted everywhere except 18 restricted countries. Closed to new sellers Nov 16, 2026.",
           "source": "https://docs.lemonsqueezy.com/help/getting-started/supported-countries",
-          "checkedOn": "2026-11-19"
+          "checkedOn": "2026-12-19"
         },
         {
           "label": "Fee",
@@ -936,13 +936,13 @@
           "label": "Extra fees",
           "value": "Added to the 5% + 50 cents platform fee: 1.5% for international (non-US) transactions, 1.5% for PayPal transactions and 0.5% for subscription payments. Marketing add-ons: 5% on abandoned-cart recoveries and 3% on affiliate referral sales.",
           "source": "https://docs.lemonsqueezy.com/help/getting-started/fees",
-          "checkedOn": "2026-11-07"
+          "checkedOn": "2026-12-19"
         },
         {
           "label": "Payout fees",
           "value": "Bank payouts via Stripe: free for US bank accounts, 1% per payout outside the US. PayPal payouts: 50 cents per payout in the US, 3% capped at $30 per payout outside the US.",
           "source": "https://docs.lemonsqueezy.com/help/getting-started/fees",
-          "checkedOn": "2026-11-07"
+          "checkedOn": "2026-12-19"
         },
         {
           "label": "Product rules",
@@ -3138,7 +3138,7 @@
           "label": "Starter plan",
           "value": "$297 per year plus state fees. Includes LLC or C Corp formation, EIN, operating agreement, registered agent service and a US business address.",
           "source": "https://help.doola.com/what-is-doola-starter-plan-",
-          "checkedOn": "2026-11-26"
+          "checkedOn": "2026-12-19"
         },
         {
           "label": "Other plans",
@@ -3343,7 +3343,7 @@
           "label": "LLC formation",
           "value": "$399 one-time, with all state and government fees included. Includes a name check, state filing, the first year of registered agent service and help opening a US business bank account.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-19"
         },
         {
           "label": "Registered agent after year one",

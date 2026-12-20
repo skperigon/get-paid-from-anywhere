@@ -104,4 +104,4 @@ Sources: [Polar acceptable use](https://polar.sh/legal/acceptable-use-policy) an
 - Seller in Jamaica: Polar, since Jamaica is not on Creem's list.
 - No custom domain yet: Creem requires one before you can take live payments.
 
-See also [Paddle alternatives compared](/guides/paddle-alternatives/), [Polar vs Gumroad](/compare/polar-vs-gumroad/), [Polar vs Paddle](/compare/polar-vs-paddle/), [Polar vs Stripe](/compare/polar-vs-stripe/), [selling SaaS](/sell/saas/) and [all providers](/providers/).
+See also [Paddle alternatives compared](/guides/paddle-alternatives/), [Polar vs Gumroad](/compare/polar-vs-gumroad/), [Polar vs Paddle](/compare/polar-vs-paddle/), [Polar vs Stripe](/compare/polar-vs-stripe/), [selling SaaS](/sell/saas/) [Gumroad payment methods and alternatives in Pakistan](/guides/gumroad-alternatives-pakistan/) and [all providers](/providers/).
