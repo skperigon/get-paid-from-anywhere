@@ -1,7 +1,7 @@
 ---
 order: 302
 idea: 302
-status: ready
+status: published
 path: "guides/stripe-supported-countries"
 title: "Stripe Supported Countries: Full 51-Country List & Alternatives (2026)"
 h1: "Stripe supported countries: all 51 listed markets and what to use if yours is missing"
