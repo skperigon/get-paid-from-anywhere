@@ -148,4 +148,5 @@ We do not give legal or tax advice. This page reports what Apple and each provid
 - [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/)
 - [Dodo Payments vs Paddle](/compare/dodo-payments-vs-paddle/)
 - [Paddle alternatives](/guides/paddle-alternatives/)
+- [Lemon Squeezy alternatives (closing Mar 2027)](/guides/lemon-squeezy-alternatives/)
 - [All providers](/providers/)

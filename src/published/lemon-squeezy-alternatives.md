@@ -3,17 +3,15 @@ order: 19
 idea: 23
 status: published
 path: "guides/lemon-squeezy-alternatives"
-title: "Moving off Lemon Squeezy: alternatives, fees and countries (checked 2026-11-20)"
-h1: "Moving off Lemon Squeezy: alternatives"
-description: "Lemon Squeezy closed new sign-ups on Nov 16, 2026 and stops processing payments on Mar 31, 2027. Where to move: Stripe Managed Payments, Paddle, Polar or Dodo Payments, with fees, countries and rules, a source and date for every fact."
-checkedOn: "2026-11-20"
+title: "Lemon Squeezy Alternatives (2026): Polar, Paddle, Dodo, Creem & Stripe"
+h1: "Lemon Squeezy alternatives: where to move before March 31, 2027"
+description: "Lemon Squeezy closed to new sellers on Nov 16, 2026 and stops processing on Mar 31, 2027. Top alternatives: Creem (3.9% + 40c), Dodo Payments (4% + 40c), Polar (5% + 50c), Paddle (5% + 50c), Gumroad (10% + 50c), FastSpring and Stripe Managed Payments (3.5% + Payments). Checked 2026-12-20."
+checkedOn: "2026-12-20"
 sources:
   - "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy"
-  - "https://www.lemonsqueezy.com/pricing"
   - "https://docs.lemonsqueezy.com/help/getting-started/fees"
   - "https://docs.lemonsqueezy.com/help/getting-started/supported-countries"
   - "https://docs.lemonsqueezy.com/help/getting-started/prohibited-products"
-  - "https://www.lemonsqueezy.com/blog/2026-update"
   - "https://www.paddle.com/pricing"
   - "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle"
   - "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle"
@@ -24,147 +22,131 @@ sources:
   - "https://dodopayments.com/pricing"
   - "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories"
   - "https://docs.dodopayments.com/miscellaneous/merchant-acceptance"
+  - "https://www.creem.io/pricing"
+  - "https://docs.creem.io/merchant-of-record/supported-countries"
+  - "https://gumroad.com/pricing"
+  - "https://fastspring.com/pricing/"
+  - "https://stripe.com/pricing"
   - "https://docs.stripe.com/payments/managed-payments/eligibility"
-  - "https://docs.stripe.com/payments/managed-payments/how-it-works"
 faqs:
   - q: "Is Lemon Squeezy shutting down?"
-    a: "Yes. In a November 16, 2026 post, Lemon Squeezy said it has closed new store sign-ups and will stop processing payments on March 31, 2027. It says it cannot extend that date. Existing sellers can keep taking payments until then. Checked on 2026-11-20."
-  - q: "Where should I move my Lemon Squeezy store?"
-    a: "Lemon Squeezy points sellers in supported countries to Stripe Managed Payments, with migration tooling due on December 2. If Managed Payments is not available where your business is based, you need another provider. Paddle, Polar and Dodo Payments are the merchants of record we track. Check each one's country and product rules first. Checked on 2026-11-20."
+    a: "Yes. Lemon Squeezy closed new store sign-ups on November 16, 2026 and will stop processing payments on March 31, 2027. Its announcement says it cannot extend that deadline. Existing sellers can keep taking payments until then while migrating. Checked on 2026-12-20."
+  - q: "What is the best Lemon Squeezy alternative in 2026?"
+    a: "It depends on your country and product. For SaaS and software, Paddle (5% + 50c flat, no international surcharge listed), Polar (5% + 50c Starter, lower rates on paid plans), Creem (3.9% + 40c, no international card surcharge) and Dodo Payments (4% + 40c US domestic) are the main live merchants of record. Sellers in Stripe's 37 supported locations can also move to Stripe Managed Payments (3.5% on top of Stripe Payments fees). Checked on 2026-12-20."
+  - q: "Paddle vs Lemon Squeezy vs Polar: how do they compare?"
+    a: "Lemon Squeezy is shutting down on March 31, 2027 and is closed to new sellers. Between Paddle and Polar, Paddle charges a flat 5% + 50 cents with no international or subscription surcharge listed, works across most countries (28 unsupported), and pays out once a month ($100 minimum). Polar's free Starter plan charges 5% + 50 cents plus 1.5% on non-US cards with no subscription surcharge, offers paid plans down to 3.4% + 30 cents, pays out to 118 countries via Stripe Connect Express, and explicitly accepts templates, eBooks and courses alongside SaaS. Checked on 2026-12-20."
   - q: "Can I move from Lemon Squeezy to Stripe Managed Payments?"
-    a: "Only if your business is in a location Stripe supports for Managed Payments. On 2026-11-02 that list covered the US, Canada, 31 European countries, Australia, Hong Kong, Japan and Singapore, and it included none of the 14 countries in our seller countries table, such as India, Pakistan and Nigeria. Stripe also reviews each business and allows digital products only. Lemon Squeezy also says Managed Payments is not a like-for-like replacement: digital fulfillment and storefronts need separate tools."
-  - q: "What is the closest alternative to Lemon Squeezy?"
-    a: "Polar's free Starter plan has the same 5% + 50 cents base rate and the same 1.5% surcharge on international cards, with no subscription surcharge. Paddle charges 5% + 50 cents with no surcharges listed, but it only works with software businesses. Dodo Payments has a lower base rate of 4% + 40 cents for US domestic cards. Fees checked on 2026-11-02."
-  - q: "Which Lemon Squeezy alternative accepts sellers from Pakistan?"
-    a: "Paddle (Pakistan is not on its unsupported list) and Polar (Pakistan is on its payout list). Dodo Payments did not list Pakistan on 2026-11-02."
-  - q: "Do Lemon Squeezy alternatives accept eBooks?"
-    a: "Polar and Dodo Payments both say eBooks get closer review. Paddle says it works with software businesses, so an eBook-only business is not a fit for it. Lemon Squeezy allowed eBooks, but it is closed to new sellers."
+    a: "Only if your business is based in one of Stripe Managed Payments' 37 supported locations: the US, Canada, 31 European countries, Australia, Hong Kong, Japan and Singapore. Stripe charges 3.5% per successful Managed Payments transaction on top of standard Stripe Payments fees, reviews each business, and supports fully automated digital products only. Lemon Squeezy also notes that Managed Payments is not a like-for-like replacement because digital fulfillment and storefronts require separate tools. Checked on 2026-12-20."
+  - q: "Which Lemon Squeezy alternative has the lowest fees?"
+    a: "Among published pay-as-you-go merchant of record rates, Creem lists 3.9% + 40 cents with no international card fee, and Dodo Payments lists 4% + 40 cents on US domestic cards (+1.5% international, +0.5% subscriptions). At higher monthly volume, Polar's paid plans drop to 3.8% + 40 cents ($20/mo), 3.6% + 35 cents ($100/mo) and 3.4% + 30 cents ($400/mo), plus 1.5% on non-US cards. FastSpring uses custom quotes. Checked on 2026-12-20."
+  - q: "Which Lemon Squeezy alternatives accept eBooks, templates and courses?"
+    a: "Polar explicitly lists templates, eBooks, PDFs, design assets and courses as acceptable (with closer review on eBooks). Dodo Payments welcomes digital goods and templates, with extra review on e-books. Gumroad (10% + 50 cents direct) accepts digital products, e-books, courses and memberships as a merchant of record. Paddle says it is built for software companies, though its digital products pages mention e-books and courses; confirm with Paddle before applying. Checked on 2026-12-20."
 ---
 
-> **Update 2026-11-20:** Lemon Squeezy closed new store sign-ups on Nov 16, 2026 and will stop processing payments on Mar 31, 2027. Its [own post](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy) says it cannot extend that date. Source checked 2026-11-20.
+Lemon Squeezy closed new store sign-ups on November 16, 2026 and will stop processing payments on March 31, 2027, so both existing and new sellers need a live merchant of record alternative. The main live replacements are [Paddle](/provider/paddle/), [Polar](/provider/polar/), [Dodo Payments](/provider/dodo-payments/), Creem, Gumroad, FastSpring, and [Stripe](/provider/stripe/) Managed Payments (for businesses in 37 supported locations).
 
-Lemon Squeezy is a merchant of record: it sells to your customer, handles sales tax and VAT, and pays you out. If you sell through it today, you need a new provider before March 31, 2027. If you were about to sign up, you can no longer do that. The merchants of record that work the same way are [Paddle](/provider/paddle/), [Polar](/provider/polar/) and [Dodo Payments](/provider/dodo-payments/), and Lemon Squeezy points some sellers to Stripe Managed Payments. This page compares them on fees, payouts, seller countries and product rules. Fee, country and product facts come from each provider's own pages, checked on 2026-11-02. The shutdown facts were checked on 2026-11-20.
+This page compares every major Lemon Squeezy alternative on fees, surcharges, payouts, supported seller countries and product rules, all verified on each provider's own site on 2026-12-20. Policies and fees change and approval is up to each provider, so verify directly with the provider before you migrate.
 
-## What Lemon Squeezy says to do
+This page is not legal or tax advice. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.
 
-From its [Nov 16, 2026 post](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy), checked 2026-11-20:
+## Lemon Squeezy shutdown timeline (checked 2026-12-20)
 
-- You can keep accepting payments through Lemon Squeezy until March 31, 2027 while you prepare.
-- If your business is in a country Stripe Managed Payments supports, you can move to it. Lemon Squeezy says migration tooling arrives on December 2 and it will email you.
-- If Managed Payments is not available where you are, move to another provider. Lemon Squeezy links an [export guide](https://docs.lemonsqueezy.com/help/orders/exporting-orders) for customer, order and subscription data, and a migration intake form for help moving subscriptions.
-- It also suggests setting up a company in a supported country, for example with Stripe Atlas, if you want Managed Payments.
+From Lemon Squeezy's [November 16, 2026 announcement](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy), re-verified on 2026-12-20:
 
-## Moving off Lemon Squeezy: a short plan
+- **Nov 16, 2026:** New store sign-ups closed.
+- **Dec 2, 2026:** Migration tooling to Stripe Managed Payments scheduled for businesses in supported countries.
+- **Mar 31, 2027:** Lemon Squeezy stops processing payments. The post states it cannot extend this deadline.
+- **If you cannot use Stripe Managed Payments:** Lemon Squeezy provides an [export guide](https://docs.lemonsqueezy.com/help/orders/exporting-orders) for customer, order and subscription data, plus a migration intake form for help moving subscriptions. It also notes that founders can form a US company (for example with [Stripe Atlas](/provider/stripe-atlas/)) to qualify for a supported location.
 
-1. Check your country in the seller countries table below. If Paddle or Polar covers it, you have a direct route. Confirm on the provider's own page.
-2. Check your product against the "What you can sell" table. Approval depends on what you sell as well as where you are.
-3. Export your data using Lemon Squeezy's export guide.
-4. Ask the new provider how it handles existing subscriptions before you switch. We could not confirm on any provider's site that card subscriptions move across without your customers re-entering details.
-5. Leave time before March 31, 2027.
+## Lemon Squeezy alternatives compared (checked 2026-12-20)
 
-## Why sellers were already looking
+| Provider (checked 2026-12-20) | Base fee | Extra surcharges | Payout schedule & method | Seller country coverage | Best product fit |
+| --- | --- | --- | --- | --- | --- |
+| **Creem** | 3.9% + 40c ($0/mo) | None listed for international cards | 1st and 15th of each month; bank transfer or USDC wallet | 143 countries listed (partner restrictions on 6) | SaaS, AI tools, digital products (requires custom domain) |
+| **[Dodo Payments](/provider/dodo-payments/)** | 4% + 40c US domestic cards ($0/mo) | +1.5% international, +0.5% subscriptions, +3% PayPal, +3% BNPL | Free if >=$1,000 ($5 if <$1,000; $25 USD SWIFT) | 177 countries (by government ID) | SaaS, AI, digital goods, templates (eBooks extra review) |
+| **[Polar](/provider/polar/)** | Starter: 5% + 50c ($0/mo); Pro $20/mo 3.8% + 40c; Growth $100/mo 3.6% + 35c; Scale $400/mo 3.4% + 30c | +1.5% non-US cards; no subscription surcharge on Starter/paid plans | Stripe Connect Express payouts (Stripe payout fees passed through) | 118 payout countries | SaaS, developer tools, templates, courses, eBooks (extra review) |
+| **[Paddle](/provider/paddle/)** | 5% + 50c ($0/mo) | None listed for international or subscriptions | Monthly (sent 2nd to 15th, $100 min); wire or Payoneer ($0 most countries, $15 SWIFT for some) | Worldwide except 28 unsupported countries | B2B SaaS, consumer software, games |
+| **Gumroad** | 10% + 50c direct; 30% via Discover ($0/mo) | None listed on pricing page (MoR since Jan 1, 2025) | Direct deposit or PayPal (varies by country) | Varies by payout method (check Gumroad payout list) | Creators, eBooks, courses, memberships (no AI services) |
+| **FastSpring** | Custom quote (revenue-share flat rate) | All-in-one quote (no published public rate) | Custom / unknown on public pricing page | Global (check with sales) | Established SaaS, software and digital goods |
+| **[Stripe](/provider/stripe/) Managed Payments** | 3.5% MoR fee + Stripe Payments (US domestic cards 2.9% + 30c) | Standard Stripe Payments international and FX fees apply separately | Standard Stripe payout schedule | 37 business locations only (US, CA, 31 Europe, AU, HK, JP, SG) | Fully automated digital goods, SaaS, eBooks, courses |
+| **[Lemon Squeezy](/provider/lemon-squeezy/) (closing)** | 5% + 50c | +1.5% non-US, +1.5% PayPal, +0.5% subscriptions | Closed to new sellers; stops Mar 31, 2027 | 119 bank payout countries (archived) | Closing Mar 31, 2027 |
 
-- Product rules. Lemon Squeezy prohibits services of any kind, physical goods, job boards, advertising, marketplaces, resell-rights (PLR and MRR) products, and NFT and crypto products, among others. Source: [Lemon Squeezy prohibited products](https://docs.lemonsqueezy.com/help/getting-started/prohibited-products).
-- Payout countries. You need a bank payout in a listed country or a PayPal payout. Indian merchants without a pre-approved Stripe account must use PayPal. Source: [Lemon Squeezy supported countries](https://docs.lemonsqueezy.com/help/getting-started/supported-countries).
-- Fees that stack. On top of 5% + 50 cents, Lemon Squeezy adds 1.5% for transactions from outside the US, 1.5% for PayPal and 0.5% for subscriptions. Source: [Lemon Squeezy fees](https://docs.lemonsqueezy.com/help/getting-started/fees).
-- The Stripe transition. Stripe acquired Lemon Squeezy in 2024. In a January 28, 2026 post, Lemon Squeezy's co-founder said the team is building Stripe Managed Payments, acknowledged slower support responses and less frequent product updates, and said the goal is an easy way for Lemon Squeezy users to migrate. Source: [Lemon Squeezy 2026 update](https://www.lemonsqueezy.com/blog/2026-update).
+Sources: [Creem pricing](https://www.creem.io/pricing), [Creem supported countries](https://docs.creem.io/merchant-of-record/supported-countries), [Dodo pricing](https://dodopayments.com/pricing), [Dodo accepted countries](https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories), [Polar fees](https://polar.sh/docs/merchant-of-record/fees), [Polar supported countries](https://polar.sh/docs/merchant-of-record/supported-countries), [Paddle pricing](https://www.paddle.com/pricing), [Paddle countries](https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle), [Paddle payouts](https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid), [Gumroad pricing](https://gumroad.com/pricing), [FastSpring pricing](https://fastspring.com/pricing/), [Stripe pricing](https://stripe.com/pricing), [Stripe Managed Payments eligibility](https://docs.stripe.com/payments/managed-payments/eligibility), [Lemon Squeezy shutdown post](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy).
 
-## Fees compared
+## Paddle vs Lemon Squeezy vs Polar
 
-| Fee (checked 2026-11-02) | [Lemon Squeezy](/provider/lemon-squeezy/) (closed to new sellers) | [Paddle](/provider/paddle/) | [Polar](/provider/polar/) (free Starter plan) | [Dodo Payments](/provider/dodo-payments/) |
-| --- | --- | --- | --- | --- |
-| Base rate | 5% + 50 cents | 5% + 50 cents per checkout transaction | 5% + 50 cents | 4% + 40 cents for US domestic cards |
-| International | +1.5% outside the US | No surcharge listed. Paddle says its pricing is all-inclusive | +1.5% for non-US cards | +1.5% for international cards |
-| Subscriptions | +0.5% | No surcharge listed | No subscription fee | +0.5% |
-| PayPal | +1.5% | No surcharge listed | Not listed | +3% |
-| Disputes | unknown. Not listed on the fees page | unknown. No fee shown | $15 | $30 |
-| Monthly fee | None | None | None on Starter. Paid plans from $20 a month with lower rates | None |
+Many migrating founders narrow the choice down to Paddle and Polar. Here is how they compare on the facts checked 2026-12-20:
 
-Sources: [Lemon Squeezy fees](https://docs.lemonsqueezy.com/help/getting-started/fees), [Paddle pricing](https://www.paddle.com/pricing), [Polar fees](https://polar.sh/docs/merchant-of-record/fees) and [Dodo pricing](https://dodopayments.com/pricing).
+- **Pricing on international sales:** Paddle charges 5% + 50 cents with no international card surcharge listed. Polar Starter charges 5% + 50 cents plus 1.5% for cards issued outside the US (6.5% + 50 cents total on non-US cards). Once monthly volume passes ~$1,379/mo, Polar Pro ($20/mo, 3.8% + 40 cents) beats Starter; Growth ($100/mo, 3.6% + 35 cents) breaks even around ~$5,634/mo; Scale ($400/mo, 3.4% + 30 cents) breaks even around ~$19,048/mo.
+- **Payout cadence:** Paddle pays once a month (between the 2nd and 15th, $100 minimum) via wire or Payoneer. Polar pays out via Stripe Connect Express across 118 countries.
+- **Country coverage:** Paddle accepts sellers worldwide except 28 sanctioned or unsupported countries, so it covers Brazil, Nepal and Morocco, which are not on Polar's 118-country payout list.
+- **Product scope:** Paddle states it is built for software companies. Polar explicitly accepts SaaS, templates, eBooks, PDFs, code, icons, fonts, design assets and courses (eBooks receive closer review).
 
-Other fee notes from the same pages:
+For a deeper side-by-side breakdown, see [Polar vs Paddle](/compare/polar-vs-paddle/) and [Polar vs Lemon Squeezy](/compare/polar-vs-lemon-squeezy/).
 
-- Lemon Squeezy adds 5% on recovered abandoned-cart sales and 3% on affiliate referral sales, and offers custom pricing for products under $10.
-- Paddle offers custom pricing for products under $10.
-- Polar's paid plans: Pro $20 a month at 3.8% + 40 cents, Growth $100 a month at 3.6% + 35 cents, Scale $400 a month at 3.4% + 30 cents. Organizations created before May 27, 2026 keep an Early Member rate of 4% + 40 cents, plus 0.5% on subscriptions.
-- Dodo charges $1 per refund, 3% extra for buy now, pay later, and 1.5% for ACH and SEPA bank debits, capped at $15 or 15 euros.
+## Seller country availability in 14 founder markets (checked 2026-12-20)
 
-### Worked examples
+| Country | Paddle | Polar | Creem | Dodo Payments (by ID) | Stripe Managed Payments |
+| --- | --- | --- | --- | --- | --- |
+| [India](/country/india/) | Supported | Supported | Supported | Supported | Not supported |
+| [Pakistan](/country/pakistan/) | Supported | Supported | Supported (partner restrictions) | Not listed | Not supported |
+| [Nigeria](/country/nigeria/) | Supported | Supported | Supported | Not listed (new sellers) | Not supported |
+| [Bangladesh](/country/bangladesh/) | Supported | Supported | Supported (partner restrictions) | Not listed (new sellers) | Not supported |
+| [Brazil](/country/brazil/) | Supported | Not listed | Supported | Supported | Not supported |
+| [Nepal](/country/nepal/) | Supported | Not listed | Supported (partner restrictions) | Supported | Not supported |
+| [Kenya](/country/kenya/) | Supported | Supported | Supported | Not listed | Not supported |
+| [Egypt](/country/egypt/) | Supported | Supported | Supported | Not listed (new sellers) | Not supported |
+| [Morocco](/country/morocco/) | Supported | Not listed | Supported | Not listed (new sellers) | Not supported |
+| [UAE](/country/uae/) | Supported | Supported | Supported | Supported | Not supported |
+| [Israel](/country/israel/) | Supported | Supported | Supported | Supported | Not supported |
+| [Indonesia](/country/indonesia/) | Supported | Supported | Supported | Supported | Not supported |
+| [Philippines](/country/philippines/) | Supported | Supported | Supported | Supported | Not supported |
+| [South Africa](/country/south-africa/) | Supported | Supported | Supported | Supported | Not supported |
 
-Our own arithmetic on the published rates, for a $30 sale, before tax and payout costs:
+Notes: "Supported" for Paddle means the country is not on its 28-country unsupported list. Dodo Payments bases eligibility on the country that issued every director's and beneficial owner's government ID, not where the company is registered. Creem's bank transfer partner applies extra restrictions (such as personal-account-only payouts) in countries marked with a partner restriction note.
 
-| $30 sale | Lemon Squeezy (closed) | Paddle | Polar Starter | Dodo Payments |
-| --- | --- | --- | --- | --- |
-| One-time, US card | $2.00 | $2.00 | $2.00 | $1.60 |
-| One-time, non-US card | $2.45 | $2.00 | $2.45 | $2.05 |
-| Monthly subscription, non-US card | $2.60 | $2.00 | $2.45 | $2.20 |
+## Worked fee examples on a $30 sale (checked 2026-12-20)
 
-Paddle's flat rate is the cheapest here once international and subscription surcharges apply. Dodo is the cheapest on US card sales. If most of your buyers are outside the US, Lemon Squeezy costs the most of the four in these examples, tied with Polar Starter on one-time sales.
+Our arithmetic on published rates, before tax and payout fees:
 
-## How you get paid
-
-| Payouts (checked 2026-11-02) | Lemon Squeezy (closed) | Paddle | Polar | Dodo Payments |
-| --- | --- | --- | --- | --- |
-| Schedule | Twice a month | Monthly. Balances over your threshold (minimum $100) convert on the 1st and are sent by the 15th | Manual withdrawals that you start | unknown. Not stated on the pricing page |
-| Method | Bank payout or PayPal | Wire transfer or Payoneer | Stripe Connect Express | unknown. The pricing page lists standard payouts and USD SWIFT payouts |
-| Payout fees | Bank: free to US banks, 1% per payout outside the US. PayPal: 50 cents in the US, 3% capped at $30 outside the US | None for most countries. A $15 SWIFT fee may apply in some | Stripe's fees passed through: 0.25% + 25 cents per payout, a cross-border fee of 0% to 1.25% by payout country, and $2 on a payout after 30 days with no other payout | Free, with a $5 fee on payouts under $1,000. USD SWIFT payouts $25 |
-
-Sources: [Lemon Squeezy pricing](https://www.lemonsqueezy.com/pricing), [Lemon Squeezy fees](https://docs.lemonsqueezy.com/help/getting-started/fees), [Paddle payouts](https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid), [Polar fees](https://polar.sh/docs/merchant-of-record/fees) and [Dodo pricing](https://dodopayments.com/pricing).
-
-## Seller countries
-
-Each provider decides who can sell differently. Lemon Squeezy uses a bank payout list plus PayPal. Paddle accepts sellers from anywhere except a list of unsupported countries and regions. Polar uses a Stripe Connect Express payout list. Dodo goes by the country on your government ID, and for companies also the ID country of every director and beneficial owner.
-
-| Country (checked 2026-11-02) | Lemon Squeezy (closed to new sellers) | Paddle | Polar | Dodo Payments |
-| --- | --- | --- | --- | --- |
-| [India](/country/india/) | Closed to new sellers | Not on unsupported list | Listed | Listed |
-| [Pakistan](/country/pakistan/) | Closed to new sellers | Not on unsupported list | Listed | Not listed |
-| [Nigeria](/country/nigeria/) | Closed to new sellers | Not on unsupported list | Listed | Existing merchants only |
-| [Bangladesh](/country/bangladesh/) | Closed to new sellers | Not on unsupported list | Listed | Existing merchants only |
-| [Egypt](/country/egypt/) | Closed to new sellers | Not on unsupported list | Listed | Existing merchants only |
-| [Morocco](/country/morocco/) | Closed to new sellers | Not on unsupported list | Not listed (rechecked 2026-11-14) | Existing merchants only |
-| [Kenya](/country/kenya/) | Closed to new sellers | Not on unsupported list | Listed | Not listed |
-| [Brazil](/country/brazil/) | Closed to new sellers | Not on unsupported list | Not listed | Listed |
-| [Nepal](/country/nepal/) | Closed to new sellers | Not on unsupported list | Not listed | Listed |
-| [UAE](/country/uae/) | Closed to new sellers | Not on unsupported list | Listed | Listed |
-| [Israel](/country/israel/) | Closed to new sellers | Not on unsupported list | Listed | Listed |
-| [Indonesia](/country/indonesia/) | Closed to new sellers | Not on unsupported list | Listed | Listed |
-| [Philippines](/country/philippines/) | Closed to new sellers | Not on unsupported list | Listed | Listed |
-| [South Africa](/country/south-africa/) | Closed to new sellers | Not on unsupported list | Listed | Listed |
-
-Sources: [Lemon Squeezy supported countries](https://docs.lemonsqueezy.com/help/getting-started/supported-countries), [Paddle supported countries](https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle), [Polar supported countries](https://polar.sh/docs/merchant-of-record/supported-countries) and [Dodo accepted countries](https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories). Dodo has kept only existing merchants from Nigeria, Bangladesh, Egypt and Morocco since March 23, 2026. For more on Dodo, see [Dodo Payments supported countries](/guides/dodo-payments-supported-countries/).
-
-## What you can sell
-
-| Product rules (checked 2026-11-02) | Allowed | Not allowed (examples) |
-| --- | --- | --- |
-| Lemon Squeezy (closed to new sellers) | Software, SaaS, eBooks, PDFs, design assets, photos, audio and video | Services of any kind, physical goods, job boards, advertising, marketplaces, PLR and MRR products, NFT and crypto |
-| Paddle | Software businesses, including B2B SaaS, consumer software and games | Physical products, human services not tied to software, marketplaces, advertising and marketing services, gambling, regulated financial services |
-| Polar | Software and SaaS, digital products, premium content and access | Physical goods, human services, marketplaces, job boards. Directories, eBooks, AI content generation, marketing tools and VPNs get closer review |
-| Dodo Payments | SaaS and AI products, digital goods, templates, plugins and apps | 32 prohibited categories, including manual services, physical goods, gaming and virtual goods, hosting and VPNs, marketplaces. AI content generation, marketing tools, e-books and productised services get extra review |
-
-Sources: [Lemon Squeezy prohibited products](https://docs.lemonsqueezy.com/help/getting-started/prohibited-products), [Paddle acceptable use](https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle), [Polar acceptable use](https://polar.sh/legal/acceptable-use-policy) and [Dodo merchant acceptance](https://docs.dodopayments.com/miscellaneous/merchant-acceptance). Each lists more categories than shown here.
+| Scenario ($30 sale) | Creem | Dodo Payments | Polar Starter | Paddle | Gumroad (direct) | Stripe Managed Payments (US entity) |
+| --- | --- | --- | --- | --- | --- | --- |
+| US card, one-time | $1.57 | $1.60 | $2.00 | $2.00 | $3.50 | $2.22 (2.9% + 30c + 3.5%) |
+| US card, subscription | $1.57 | $1.75 | $2.00 | $2.00 | $3.50 | $2.22 (+ Stripe Billing if used) |
+| Non-US card, one-time | $1.57 | $2.05 | $2.45 | $2.00 | $3.50 | Higher (Payments intl/FX + 3.5%) |
+| Non-US card, subscription | $1.57 | $2.20 | $2.45 | $2.00 | $3.50 | Higher (Payments intl/FX + 3.5%) |
 
 ## What about Stripe Managed Payments?
 
-Managed Payments is Stripe's own merchant of record product, and the one Lemon Squeezy now points sellers to. It handles sales tax, VAT and GST on sales to customers in more than 80 countries. It is open only to businesses based in the US, Canada, 31 European countries, Australia, Hong Kong, Japan and Singapore. It allows digital products only, excludes marketplaces, and Stripe reviews each business. We could not find its fee on Stripe's pricing page, so the fee is unknown here. Sources: [Managed Payments eligibility](https://docs.stripe.com/payments/managed-payments/eligibility) and [how Managed Payments works](https://docs.stripe.com/payments/managed-payments/how-it-works).
+Stripe Managed Payments is Stripe's own merchant of record product, and it is where Lemon Squeezy points eligible sellers. On 2026-12-20, [Stripe's pricing page](https://stripe.com/pricing) listed Managed Payments at **3.5% per successful transaction**, with standard Stripe Payments pricing applied separately (for US domestic cards, 2.9% + 30 cents, making a combined 6.4% + 30 cents before any international or Billing fees).
 
-None of the 14 countries in the seller countries table above are on that list, so sellers there cannot use Managed Payments directly. Lemon Squeezy itself suggests forming a company in a supported country, such as with Stripe Atlas, if you want it.
+Eligibility is narrow: your business must be based in one of 37 locations (US, Canada, 31 European countries, Australia, Hong Kong, Japan, Singapore), sell fully automated digital products directly (no marketplaces, Connect platforms or Express accounts), and pass Stripe's review ([Managed Payments eligibility](https://docs.stripe.com/payments/managed-payments/eligibility)). None of the 14 countries in the table above are eligible directly.
 
-## Which to pick
+## Moving off Lemon Squeezy: a 5-step checklist
 
-- You sell software and want one flat rate: Paddle. It charges 5% + 50 cents with no surcharges listed and accepts sellers from most countries, but pays out only once a month.
-- You want pricing close to Lemon Squeezy's with fewer surcharges: Polar. The free Starter plan matches its old base rate and has no subscription fee. Not available for Brazil or Nepal.
-- Most of your sales are US card payments: Dodo Payments has the lowest base rate. It does not accept new sellers from Pakistan, Kenya, Nigeria, Bangladesh, Egypt or Morocco.
-- You sell eBooks, PDFs or design assets: Polar and Dodo review them more closely, and Paddle is for software. Ask each before you move.
-- You are based in a Managed Payments country: Lemon Squeezy points you to Stripe Managed Payments. Read what it does and does not cover first.
+1. **Check your country first.** Confirm your residence and government ID country against the table above and the provider's own page.
+2. **Check your product rules.** Paddle focuses on software; Polar, Dodo and Creem accept SaaS and digital goods (with closer review on eBooks at Polar and Dodo); Gumroad prohibits AI services.
+3. **Export your data.** Use Lemon Squeezy's export guide for customers, orders and subscriptions.
+4. **Plan subscription migration.** Ask your new provider how it handles active card subscriptions before switching, and submit Lemon Squeezy's migration intake form if you need assistance.
+5. **Leave buffer before March 31, 2027.** Account verification and domain reviews take time.
 
-Approval is up to each provider. Confirm your country and product with them before you build your checkout.
+## Which Lemon Squeezy alternative to pick
+
+- **Lowest flat rate on international sales:** Creem (3.9% + 40 cents, no international surcharge listed, 143 countries, twice-monthly payouts). Requires your own custom domain.
+- **Established SaaS MoR with global seller coverage:** Paddle (5% + 50 cents flat, worldwide except 28 unsupported countries, monthly payouts).
+- **Developer tools, SaaS or digital downloads with volume scaling:** Polar (5% + 50 cents Starter with no subscription surcharge, paid plans down to 3.4% + 30 cents, 118 payout countries).
+- **US-card-heavy SaaS or templates in an eligible ID country:** Dodo Payments (4% + 40 cents US domestic, 177 countries by government ID).
+- **Non-software creator products (eBooks, courses) with built-in storefront:** Gumroad (10% + 50 cents direct, merchant of record, no AI services).
+- **Higher-volume B2B software wanting negotiated pricing:** FastSpring (custom flat-rate quote).
+- **Already on Stripe in one of 37 supported locations:** Stripe Managed Payments (3.5% + Payments fees), if you do not need Lemon Squeezy's built-in storefront or fulfillment.
 
 ## See also
 
-- [Polar vs Lemon Squeezy (closed to new sellers)](/compare/polar-vs-lemon-squeezy/)
-- [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/)
+- [Stripe alternatives hub](/stripe-alternatives/)
 - [Paddle alternatives compared](/guides/paddle-alternatives/)
+- [Polar alternatives compared](/guides/polar-alternatives/)
+- [Polar vs Paddle](/compare/polar-vs-paddle/)
+- [Polar vs Lemon Squeezy (closing Mar 2027)](/compare/polar-vs-lemon-squeezy/)
 - [Lemon Squeezy supported countries (archived list & live alternatives)](/guides/lemon-squeezy-supported-countries/)
+- [Merchant of record for digital products](/sell/digital-products/)
 - [All providers compared](/providers/)

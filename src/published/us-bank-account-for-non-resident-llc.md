@@ -3,10 +3,10 @@ order: 22
 idea: 27
 status: published
 path: "guides/us-bank-account-for-non-resident-llc"
-title: "US bank account for a non-resident LLC (checked 2026-11-05)"
+title: "US Bank Account for a Non-Resident LLC (2026): Mercury, Wise, Airwallex & Relay"
 h1: "US bank account for a non-resident LLC"
 description: "Mercury, Wise Business, Airwallex and Relay each have different rules for a US LLC owned by founders living outside the US. What each provider's own eligibility pages say, with sources and a date."
-checkedOn: "2026-11-05"
+checkedOn: "2026-12-20"
 sources:
   - "https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account"
   - "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries"
@@ -26,18 +26,18 @@ sources:
   - "https://support.relayfi.com/hc/en-us/articles/38050807932436-How-to-Open-a-Relay-Business-Account"
 faqs:
   - q: "Can a non-US resident open a US business bank account for a US LLC?"
-    a: "Sometimes. Mercury, Airwallex and Relay all say they support US-registered companies with non-US founders, subject to country lists, address rules and application review. Wise Business can give US companies USD account details in eligible cases, but Wise is a money services business, not a bank. Approval is never guaranteed. Checked on 2026-11-05."
+    a: "Sometimes. Mercury, Airwallex and Relay all say they support US-registered companies with non-US founders, subject to country lists, address rules and application review. Wise Business can give US companies USD account details in eligible cases, but Wise is a money services business, not a bank. Approval is never guaranteed. Checked on 2026-12-20."
   - q: "Does forming a Wyoming or Delaware LLC guarantee Mercury approval?"
     a: "No. Mercury requires a US-formed company, but it also blocks founders who live in countries on its prohibited list. The state of formation does not remove a residence ban. Mercury also rejects registered agent, P.O. box and UPS Store addresses as the principal place of business."
   - q: "Which of Mercury, Wise, Airwallex and Relay is a real bank?"
-    a: "None of Mercury, Wise or Airwallex is an FDIC-insured bank on its own. Mercury says banking services are provided through Choice Financial Group and Column N.A., Members FDIC. Relay says deposits are available through Thread Bank, Member FDIC. Wise says it is a money services business."
+    a: "None of Mercury, Wise or Airwallex is an FDIC-insured bank on its own. Mercury says banking services are provided through Choice Financial Group and Column N.A., Members FDIC. Relay's [pricing page](https://relayfi.com/pricing/) (checked 2026-12-20) lists Starter at $0/month (1.26% APY on savings), Grow at $30/month (1.99% APY) and Scale at $90/month discounted ($120 list, 3.42% APY). Relay says deposits are available through Thread Bank, Member FDIC. Wise says it is a money services business."
   - q: "I live in Pakistan, Nigeria, Bangladesh or Nepal. Which options are out?"
     a: "Mercury lists all four as prohibited by residence. Relay lists Pakistan and Nigeria on its prohibited countries page (citizenship or residency). Wise lists Pakistan, Nigeria and Bangladesh among places where USD account details are unavailable by address. Airwallex can onboard a US-registered company, but no owner or UBO may live in a restricted country or territory on Airwallex's list. Confirm each list before you apply."
 ---
 
-A US LLC does not automatically come with a US bank account. Mercury, Wise Business, Airwallex and Relay each publish their own rules for non-resident owners. Facts below come from those pages, checked on 2026-11-05. Eligibility changes, and applying does not guarantee approval, so verify with the provider before you rely on any option.
+A US LLC does not automatically come with a US bank account. Mercury, Wise Business, Airwallex and Relay each publish their own rules for non-resident owners. Facts below come from those pages, checked on 2026-12-20. Eligibility changes, and applying does not guarantee approval, so verify with the provider before you rely on any option.
 
-This page is about business accounts for a US-registered company. It is not tax, legal or immigration advice.
+This page is about business accounts for a US-registered company. It is not tax, legal or immigration advice. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.
 
 ## What usually decides eligibility
 
@@ -51,7 +51,7 @@ Registered agent addresses, P.O. boxes and virtual mailboxes are commonly reject
 
 ## Options compared
 
-| Provider (checked 2026-11-05) | What it is | US LLC with non-resident owners? | Country gate | Address notes |
+| Provider (checked 2026-12-20) | What it is | US LLC with non-resident owners? | Country gate | Address notes |
 | --- | --- | --- | --- | --- |
 | [Mercury](/provider/mercury/) | Fintech. Banking via partner banks | Yes, if eligibility and country rules pass | Founders living in listed countries are blocked (residence, not citizenship) | Principal place of business can be US or international; registered agent, P.O. box and UPS Store addresses are not accepted |
 | [Wise Business](/provider/wise-business/) | Money services business with multi-currency balances and local receiving details | Limited companies are a supported type. Wise confirms business-country support during sign-up | Wise has a list of places it does not serve. Separate rules limit who can get USD account details | Trading address must be a physical location. PO boxes, registration agencies and similar virtual addresses are not accepted |
@@ -72,13 +72,13 @@ Mercury's [eligibility page](https://support.mercury.com/hc/en-us/articles/28770
 
 Mercury's [prohibited countries page](https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries) says it cannot open accounts for founders who live in, or businesses that operate or do business in, the listed countries and regions. The rule is based on residence, not citizenship. Citizens of a listed country who currently reside elsewhere may still be eligible after review.
 
-Sanctioned entries on that page (checked 2026-11-05): Cuba, Iran, North Korea, and Russian-occupied regions of Ukraine (Crimea, Donetsk, Kherson, Luhansk, Zaporizhzhia).
+Sanctioned entries on that page (checked 2026-12-20): Cuba, Iran, North Korea, and Russian-occupied regions of Ukraine (Crimea, Donetsk, Kherson, Luhansk, Zaporizhzhia).
 
-Prohibited countries on that page (checked 2026-11-05): Afghanistan, Albania, Angola, Bangladesh, Belarus, Bhutan, Bosnia and Herzegovina, Burkina Faso, Burundi, Cambodia, Cameroon, Central African Republic, Congo (the Democratic Republic of the), Congo (the), Croatia, Eritrea, Gambia, Haiti, Indonesia, Iraq, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Maldives, Mali, Mozambique, Myanmar (Burma), Nepal, Nicaragua, Nigeria, Pakistan, Palestine (State of), Philippines, Russia, Somalia, South Sudan, Sudan, Syria, Ukraine, Uzbekistan, Vanuatu, Venezuela, Vietnam, Yemen, Zimbabwe.
+Prohibited countries on that page (checked 2026-12-20): Afghanistan, Albania, Angola, Bangladesh, Belarus, Bhutan, Bosnia and Herzegovina, Burkina Faso, Burundi, Cambodia, Cameroon, Central African Republic, Congo (the Democratic Republic of the), Congo (the), Croatia, Eritrea, Gambia, Haiti, Indonesia, Iraq, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Maldives, Mali, Mozambique, Myanmar (Burma), Nepal, Nicaragua, Nigeria, Pakistan, Palestine (State of), Philippines, Russia, Somalia, South Sudan, Sudan, Syria, Ukraine, Uzbekistan, Vanuatu, Venezuela, Vietnam, Yemen, Zimbabwe.
 
 ### Mercury status for 14 founder markets
 
-| Country | Mercury by residence (checked 2026-11-05) |
+| Country | Mercury by residence (checked 2026-12-20) |
 | --- | --- |
 | [India](/country/india/) | Not on prohibited list |
 | [Pakistan](/country/pakistan/) | Prohibited |
@@ -97,7 +97,7 @@ Prohibited countries on that page (checked 2026-11-05): Afghanistan, Albania, An
 
 Source: [Mercury prohibited countries](https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries). Passing the country check still requires a US company, a valid principal address, and application approval.
 
-Mercury's [pricing page](https://mercury.com/pricing) lists a $0 base plan, Mercury Plus at $35 per month or $29.90 a month with annual pricing (rechecked 2026-11-25), free USD ACH, domestic wires and USD international wires on the plans shown, and a 1% currency exchange fee on non-USD international wires.
+Mercury's [pricing page](https://mercury.com/pricing) lists a $0 base plan, Mercury Plus at $35 per month or $29.90 a month with annual pricing (rechecked 2026-12-20), free USD ACH, domestic wires and USD international wires on the plans shown, and a 1% currency exchange fee on non-USD international wires.
 
 ## Wise Business
 
@@ -149,7 +149,7 @@ Relay's [FAQ](https://relayfi.com/faqs/) says it supports US corporations, LLCs,
 
 Relay's own [How to open a Relay account](https://support.relayfi.com/hc/en-us/articles/38050807932436-How-to-Open-a-Relay-Business-Account) page says every beneficial owner must have a valid SSN. That conflicts with the required-documents page, which allows a passport number. Treat SSN requirements for non-US owners as unknown until Relay confirms your case.
 
-Relay says deposits are available through Thread Bank, Member FDIC.
+Relay's [pricing page](https://relayfi.com/pricing/) (checked 2026-12-20) lists Starter at $0/month (1.26% APY on savings), Grow at $30/month (1.99% APY) and Scale at $90/month discounted ($120 list, 3.42% APY). Relay says deposits are available through Thread Bank, Member FDIC.
 
 ## How to choose
 
@@ -175,6 +175,8 @@ Formation services tracked elsewhere on this site include [doola](/provider/dool
 ## See also
 
 - [All providers compared](/providers/)
+- [Mercury for non-US residents: full eligibility and prohibited countries](/guides/mercury-for-non-us-residents/)
+- [Stripe alternatives hub](/stripe-alternatives/)
 - [Mercury](/provider/mercury/)
 - [Wise Business](/provider/wise-business/)
 - [Airwallex](/provider/airwallex/)

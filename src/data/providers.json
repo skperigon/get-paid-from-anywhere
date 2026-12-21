@@ -30,7 +30,7 @@
           "label": "Countries",
           "value": "51 countries listed on Stripe's global availability page. Some carry labels: India and Indonesia are marked Preview. Cote d'Ivoire, Ghana, Kenya, Nigeria and South Africa are marked Extended network.",
           "source": "https://stripe.com/global",
-          "checkedOn": "2026-12-19"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "India",
@@ -42,7 +42,7 @@
           "label": "Standard card fee (US pricing page)",
           "value": "2.9% + 30 cents per successful domestic card transaction",
           "source": "https://stripe.com/pricing",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Dispute fee (US pricing page)",
@@ -54,7 +54,7 @@
           "label": "Managed Payments eligibility",
           "value": "Stripe merchant of record product for digital goods: software, video games, digital media, online courses and training, and electronically supplied services. Physical goods, professional services and live in-person events are not supported. Business must be based in one of 37 supported locations: US, Canada, 31 European countries, Australia, Hong Kong, Japan or Singapore. Direct integrations only; Connect platforms and Express accounts are not supported.",
           "source": "https://docs.stripe.com/payments/managed-payments/eligibility",
-          "checkedOn": "2026-12-19"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Managed Payments and services",
@@ -72,7 +72,7 @@
           "label": "Managed Payments fee (US pricing page)",
           "value": "3.5% per successful Managed Payments transaction, in addition to Payments fees",
           "source": "https://stripe.com/pricing",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Billing fee (US pricing page)",
@@ -102,7 +102,7 @@
           "label": "Canada",
           "value": "Canada is a supported Stripe country (not Extended network). Domestic card pricing 2.9% + CA$0.30 per successful transaction, plus 0.8% for international cards and 2% if currency conversion is required.",
           "source": "https://stripe.com/en-ca/pricing",
-          "checkedOn": "2026-11-28"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Businesses outside supported countries",
@@ -624,13 +624,13 @@
           "label": "Setup fee",
           "value": "$500 one-time. Stripe says this includes Delaware filing fees, next-day incorporation and the first year of registered agent service.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-19"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Registered agent after year one",
           "value": "$100 per year after the first year.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-11-29"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "State",
@@ -648,7 +648,7 @@
           "label": "EIN timing",
           "value": "One to two business days with a US Social Security number, US company address and US phone number. Without all three, it can take several weeks.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-11-29"
+          "checkedOn": "2026-12-20"
         }
       ],
       "sellerCountries": {
@@ -704,7 +704,7 @@
           "label": "Fee",
           "value": "5% + 50 cents per checkout transaction, no monthly fees, migration fees or hidden extras. Custom pricing for high-volume or low-value transactions and for products under $10.",
           "source": "https://www.paddle.com/pricing",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Product type",
@@ -728,7 +728,7 @@
           "label": "Product rules",
           "value": "Built for software companies, including B2B SaaS, consumer software and games. Prohibits physical products, human services unrelated to software, and a long list of forbidden categories on the AUP page (last updated 13 April 2026 on that page).",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Services",
@@ -912,7 +912,7 @@
           "label": "Shutting down",
           "value": "In a November 16, 2026 post, Lemon Squeezy said it has closed new store sign-ups and will stop processing payments on March 31, 2027. Existing sellers can keep taking payments until then. It points sellers to Stripe Managed Payments where that is available, and to export and migration help where it is not.",
           "source": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy",
-          "checkedOn": "2026-12-19"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Seller countries",
@@ -1104,7 +1104,7 @@
           "label": "Fees",
           "value": "Starter (free): 5% + 50 cents. Pro ($20/month): 3.8% + 40 cents. Growth ($100/month): 3.6% + 35 cents. Scale ($400/month): 3.4% + 30 cents. International cards (issued outside the US, including cards saved in Link) +1.5%. Calculated on total paid, tax included.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Dispute fee",
@@ -1134,7 +1134,7 @@
           "label": "Product rules",
           "value": "Accepts Software and SaaS; digital products including templates, eBooks, PDFs, code, icons, fonts, design assets, photos, videos, audio and similar assets; and premium content and access including Discord or GitHub access, courses and subscription content. eBooks also appear on the restricted list that needs closer review. Not designed for primary human services or physical goods. Long prohibited and restricted lists on the acceptable use policy (effective October 1, 2026).",
           "source": "https://polar.sh/legal/acceptable-use-policy",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Services",
@@ -1768,7 +1768,7 @@
           "label": "Product rules",
           "value": "Welcomes SaaS and AI products, digital goods, and templates, plugins and apps. E-books and written digital publications (guides, playbooks, reports or downloadable written content) often require extra review. Courses are not named as a welcomed or prohibited category. Prohibits manual digital services where most value is human labour (custom design, development, coaching, freelancing or consulting), physical goods, and many other categories on the merchant acceptance policy. Also excluded: games and in-game items, and hosting, servers and infrastructure services.",
           "source": "https://docs.dodopayments.com/miscellaneous/merchant-acceptance",
-          "checkedOn": "2026-11-30"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Services",
@@ -2416,7 +2416,7 @@
           "label": "USD account details",
           "value": "Available when your address is in an eligible country. Unavailable for addresses in a published list that includes Bangladesh, Nigeria, Pakistan, Serbia, Sri Lanka, Türkiye, the UAE, Ukraine and Nevada, among others. Wise Business cannot get USD details if the US business has an address in Bangladesh, Cameroon, China, Nigeria or Pakistan, or the personal profile has an address in those countries or Ukraine.",
           "source": "https://wise.com/help/articles/2810318/can-i-get-usd-account-details",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Setup fee",
@@ -2440,7 +2440,7 @@
           "label": "USD receiving fees",
           "value": "With USD account details: no fee for ACH, 6.11 USD for domestic wires and 6.11 USD for Swift payments in USD. Wise says USD details are not a bank account.",
           "source": "https://wise.com/help/articles/2827506/how-do-i-receive-money-with-my-usd-account-details",
-          "checkedOn": "2026-11-26"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "US business addresses",
@@ -2450,9 +2450,9 @@
         },
         {
           "label": "Canadian business pricing",
-          "value": "On Wise's Canada site: registration free; account details to receive in 22 currencies 55 CAD; receiving a USD wire or Swift payment 6.11 USD fixed per payment; domestic CAD transfers in free.",
+          "value": "On Wise Canada business pricing: registration free; account details to receive in 22 currencies 55 CAD; incoming USD wire/Swift 6.11 USD; domestic CAD transfers free; non-Swift same-currency international transfers 0.3% up to 1 CAD.",
           "source": "https://wise.com/ca/pricing/business",
-          "checkedOn": "2026-11-28"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "US business pricing",
@@ -2578,25 +2578,25 @@
           "label": "Coverage claim",
           "value": "Payoneer says it covers 190+ countries and territories and 70+ currencies.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Receiving fees",
           "value": "Free from another Payoneer balance or a local-currency receiving account. 1% (minimum $1) via a receiving account in a non-local currency. Up to 3.99% + 49 cents when a payer uses a card.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Withdrawal fees",
           "value": "1.2% to 4% to a bank account in another currency or country, minimums of up to $20 may apply.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Annual account fee",
           "value": "$29.95 if the account receives less than $6,000 in 12 consecutive months",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Pakistan registration",
@@ -2614,7 +2614,7 @@
           "label": "Same-country local withdrawal",
           "value": "$1.50 USD to a bank account in the same country in local currency (in listed supported countries including the US, EU, UK, Canada, Australia, Japan, Kenya, Philippines, Singapore and Vietnam).",
           "source": "https://www.payoneer.com/about/pricing/",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-20"
         }
       ],
       "sellerCountries": {
@@ -2662,33 +2662,33 @@
       "facts": [
         {
           "label": "Eligibility",
-          "value": "Business must be registered in a listed country. The United States is listed and onboards to Airwallex Entity UNITED STATES OF AMERICA. Owners may live outside the US; Airwallex looks at where each owner lives, not nationality. No owner or UBO may live in a restricted country or territory.",
+          "value": "Business must be registered in one of 69 listed countries and territories. The United States is listed and onboards to Airwallex US. Registration in a listed country does not guarantee approval.",
           "source": "https://help.airwallex.com/hc/en-gb/articles/4408591334937-Eligible-Countries-and-Territories",
-          "checkedOn": "2026-11-05"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "US principal place of business",
           "value": "US companies need a genuine US principal place of business. Registered agent addresses are usually not accepted, with exceptions for e-commerce businesses and businesses incorporated within the last year. PO boxes and virtual mailboxes are not accepted. SSN or ITIN is not required for company entities; non-US persons verify with government photo ID and use the business EIN.",
           "source": "https://help.airwallex.com/hc/en-gb/articles/4419267227417-Documents-required-for-companies-in-the-US",
-          "checkedOn": "2026-11-26"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Fees",
           "value": "US Explore plan $0 per user a month (up to 10 free spend users), Grow $12 per user a month plus a platform fee, charged per legal entity. No setup fee, no monthly maintenance fee and no minimum balance on the business account. FX 0.5% above interbank for major currencies, 1% for others. Swift transfers $15 to $25 each. Fees for receiving money are not listed on the pricing page (unknown).",
           "source": "https://www.airwallex.com/us/pricing",
-          "checkedOn": "2026-12-01"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "SSN or ITIN",
           "value": "Companies, partnerships and other entity types do not need an SSN or ITIN. Non-US persons verify with a passport or other government photo ID and enter the business EIN as its Tax ID. A sole proprietorship needs the owner's SSN or ITIN.",
           "source": "https://help.airwallex.com/hc/en-gb/articles/4419267227417-Documents-required-for-companies-in-the-US",
-          "checkedOn": "2026-11-26"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Foreign-owned US companies",
           "value": "May be asked during review for more proof of US activity, such as a recent statement from a brick-and-mortar US bank (US neobank statements such as Mercury are not accepted for this), contracts with US businesses, invoices from US customers, US employees or a coworking lease.",
           "source": "https://help.airwallex.com/hc/en-gb/articles/4419267227417-Documents-required-for-companies-in-the-US",
-          "checkedOn": "2026-11-26"
+          "checkedOn": "2026-12-20"
         }
       ],
       "sellerCountries": {
@@ -2808,19 +2808,19 @@
           "label": "Prohibited countries",
           "value": "Based on residence, not citizenship. Sanctioned: Cuba, Iran, North Korea and Russian-occupied regions of Ukraine. 48 more prohibited countries, including Bangladesh, Croatia, Indonesia, Latvia, Nepal, Nigeria, Pakistan, the Philippines, Ukraine and Vietnam. Also applies to businesses that operate or do business in those countries. Citizens of a listed country who reside elsewhere may still be eligible after review.",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
-          "checkedOn": "2026-11-28"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "International founders",
           "value": "Supports US-registered companies with founders living outside the US. Requires existing or planned US operations. Principal place of business may be US or international; registered agent, P.O. box and UPS Store addresses are not accepted.",
           "source": "https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account",
-          "checkedOn": "2026-11-28"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Monthly fee",
           "value": "$0 base plan with no minimum balance, overdraft fees or account opening fees. Mercury Plus is $35 per month, or $29.90 per month with annual pricing. Mercury Pro is $350 per month, or $299 per month with annual pricing.",
           "source": "https://mercury.com/pricing",
-          "checkedOn": "2026-12-01"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "International wires",
@@ -2832,31 +2832,31 @@
           "label": "Banking partners",
           "value": "Choice Financial Group and Column N.A., Members FDIC. Mercury is a fintech company, not an FDIC-insured bank.",
           "source": "https://mercury.com/pricing",
-          "checkedOn": "2026-11-28"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Documents",
           "value": "State-filed formation document; IRS EIN document (CP575, 147c or returned SS-4, or an IRS EIN confirmation screenshot temporarily); ID for each 25%+ owner and one person with operating control. International applicants may provide a passport. You can apply with a completed SS-4 and provide the official EIN within 90 days of approval.",
           "source": "https://support.mercury.com/hc/en-us/articles/28770957425172-Gathering-your-documents",
-          "checkedOn": "2026-11-28"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Address rules",
           "value": "Legal address must be a physical US address, not a P.O. box. Physical address can be a verifiable residential or international address; P.O. boxes, virtual addresses, mail centers and registered agent addresses are not accepted. Each beneficial owner gives the physical address where they live.",
           "source": "https://support.mercury.com/hc/en-us/articles/28769699533588-Company-address-requirements",
-          "checkedOn": "2026-11-28"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Prohibited industries",
           "value": "Money services businesses and crypto exchanges, adult entertainment, cannabis, internet gambling, and trusts. Accounts hold fiat currency only.",
           "source": "https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account",
-          "checkedOn": "2026-11-28"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Receiving non-USD wires",
           "value": "USD accounts only. Receives international wires in 139 non-USD currencies, converted to USD on arrival. Column N.A. converts at the mid-market rate; Choice Financial Group uses intermediary banks that typically add a 2% to 3% markup. Mercury fee for receiving international wires: unknown (not listed on the pricing page).",
           "source": "https://support.mercury.com/hc/en-us/articles/34750478414740-Receiving-non-USD-payments",
-          "checkedOn": "2026-11-28"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Sending non-USD wires",
@@ -2868,7 +2868,7 @@
           "label": "Founders in Canada",
           "value": "Canada is not on Mercury's prohibited countries list. The company must still be formed and registered in the US or a US territory; a Canadian-only company does not qualify.",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
-          "checkedOn": "2026-11-28"
+          "checkedOn": "2026-12-20"
         }
       ],
       "sellerCountries": {
@@ -3138,19 +3138,19 @@
           "label": "Starter plan",
           "value": "$297 per year plus state fees. Includes LLC or C Corp formation, EIN, operating agreement, registered agent service and a US business address.",
           "source": "https://help.doola.com/what-is-doola-starter-plan-",
-          "checkedOn": "2026-12-19"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Other plans",
           "value": "Tax and Compliance $1,999 per year. Business-in-a-Box $2,999 per year or $329 per month. Pulse bookkeeping $300 per year after a 30-day trial.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-11-09"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Non-US founders",
           "value": "doola says you do not need to be a US citizen and that it serves 175+ countries.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-11-09"
+          "checkedOn": "2026-12-20"
         }
       ],
       "sellerCountries": {}
@@ -3173,25 +3173,25 @@
           "label": "Start plan",
           "value": "$399 one-time list price. On 2026-11-10 the pricing page showed an offer price of $99. Delaware or Wyoming, includes EIN setup. A registered agent and a US address are required separately.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-11-10"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Registered agent (Firstbase Agent)",
           "value": "$299 per state per year on the registered agent page. On 2026-11-10 the pricing page showed $50 monthly or $350 annually for the Agent plan, so confirm with Firstbase. Firstbase says a registered agent is required for incorporation.",
           "source": "https://www.firstbase.io/registered-agent-service",
-          "checkedOn": "2026-11-10"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "US address (Mailroom)",
           "value": "Basic: one physical business address in a state of your choice, $35 a month or $315 a year. Premium: an address in NYC, San Francisco or Florida, $50 a month or $350 a year. Firstbase says a US address is required for incorporation.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-11-27"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Non-US founders",
           "value": "The pricing page says Firstbase serves 190+ countries. Its restricted country list was not checked here.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-11-09"
+          "checkedOn": "2026-12-20"
         }
       ],
       "sellerCountries": {}
@@ -3343,19 +3343,19 @@
           "label": "LLC formation",
           "value": "$399 one-time, with all state and government fees included. Includes a name check, state filing, the first year of registered agent service and help opening a US business bank account.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-19"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Registered agent after year one",
           "value": "$99 per year.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Ongoing compliance",
           "value": "Pay as you go: state annual report $299 per year, bookkeeping priced by transaction volume, federal tax filing priced by revenue. Or Managed LLC at $149 per month, which covers registered agent, annual reports, bookkeeping and federal tax filing. Formation is billed separately.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Delaware C Corp",
@@ -3420,43 +3420,43 @@
           "label": "Who can open",
           "value": "US corporations, LLCs, general partnerships and sole proprietors. FAQ says owners who are citizens and residents of over 200 countries are supported when the business has a US operating presence.",
           "source": "https://relayfi.com/faqs/",
-          "checkedOn": "2026-11-05"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Prohibited countries",
           "value": "Blocks business owners who hold citizenship or residency in a published list that includes Nigeria, Pakistan, Russia, Ukraine and others. Applies to beneficial owners regardless of where the business is registered.",
           "source": "https://relayfi.com/hc/en-us/articles/10239600121748-Prohibited-Countries/",
-          "checkedOn": "2026-11-26"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Non-US owners",
           "value": "Accepts US-registered businesses owned by non-US citizens or residents when the business has a US operating presence. Required-documents page asks every beneficial owner for a physical US address and an SSN or passport number (passport only as ID for non-US citizens). Relay's How to Open page says every beneficial owner must have a valid SSN. Both pages were marked updated November 12, 2026, so the SSN rule for non-US owners is unknown.",
           "source": "https://relayfi.com/hc/en-us/articles/38049251551636-Required-Documents-and-Organization-Details-to-Open-a-Relay-Account-by-Entity-Type/",
-          "checkedOn": "2026-11-26"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Banking partner",
           "value": "Thread Bank, Member FDIC. Pass-through FDIC coverage is subject to conditions stated by Relay.",
           "source": "https://relayfi.com/faqs/",
-          "checkedOn": "2026-11-05"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Sole proprietors",
           "value": "Sole proprietors provide an SSN instead of an EIN. Relay says it cannot support sole proprietors without a valid SSN or a physical US address.",
           "source": "https://relayfi.com/hc/en-us/articles/38049251551636-Required-Documents-and-Organization-Details-to-Open-a-Relay-Account-by-Entity-Type/",
-          "checkedOn": "2026-11-26"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Address rules",
           "value": "A registered agent address can be the legal address, including for non-US residents, but not the operating address or a personal address. The operating address can be a home address (domestic or international) or a physical office; registered agent addresses, PO boxes, virtual mailboxes and mailbox rental services are not accepted. Every owner gives a verifiable personal residential address. The required-documents page separately lists a physical US address for every beneficial owner, so whether a non-US home address is enough is unknown.",
           "source": "https://relayfi.com/hc/en-us/articles/23792837830676-Using-a-Registered-Agent-Address-and-Operating-Address-for-Your-Business/",
-          "checkedOn": "2026-11-27"
+          "checkedOn": "2026-12-20"
         },
         {
           "label": "Pricing",
-          "value": "Starter $0 a month, Grow $30 a month, Scale $90 a month (limited-time discount from $120). No minimum balance and no overdraft fees. Receiving ACH, domestic wires and international wires $0 on all plans. Outgoing domestic wires $8 on Starter, $5 on Grow and Scale. Outgoing Swift international wires $25, $22 or $20 by plan; local-network international wires $5, $3 or $1.50. Same-day ACH $1 on Starter. Currency exchange as little as 1%.",
+          "value": "Starter $0 a month (1.26% APY on savings), Grow $30 a month (1.99% APY), Scale $90 a month limited-time discount from $120 (3.42% APY).",
           "source": "https://relayfi.com/pricing",
-          "checkedOn": "2026-12-01"
+          "checkedOn": "2026-12-20"
         }
       ],
       "sellerCountries": {

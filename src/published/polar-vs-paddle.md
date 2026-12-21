@@ -108,4 +108,4 @@ Both lists are long. If your product is near a listed category, read the full po
 - Seller in Brazil, Nepal, Morocco or China: Paddle, since these countries are not on Polar's payout list.
 - Selling templates, icons or design assets: Polar names them as acceptable. Paddle's pages we checked do not name them, so ask Paddle first.
 
-See also [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/), [Dodo Payments vs Paddle](/compare/dodo-payments-vs-paddle/), [Paddle alternatives](/guides/paddle-alternatives/) and [all providers](/providers/).
+See also [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/), [Dodo Payments vs Paddle](/compare/dodo-payments-vs-paddle/), [Paddle alternatives](/guides/paddle-alternatives/), [Lemon Squeezy alternatives](/guides/lemon-squeezy-alternatives/) and [all providers](/providers/).

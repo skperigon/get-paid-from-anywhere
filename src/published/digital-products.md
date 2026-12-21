@@ -3,10 +3,10 @@ order: 13
 idea: 16
 status: published
 path: "sell/digital-products"
-title: "Merchant of record for digital products: ebooks, templates and courses (checked 2026-11-07)"
+title: "Merchant of Record for Digital Products (2026): eBooks, Templates & Courses"
 h1: "Merchant of record for digital products: ebooks, templates and courses"
-description: "Paddle, Lemon Squeezy, Polar and Dodo Payments all act as merchant of record. What their own pages say about selling ebooks, templates, courses and other digital downloads, plus published fees, checked on 2026-11-07. Lemon Squeezy has closed to new sellers."
-checkedOn: "2026-11-07"
+description: "Paddle, Lemon Squeezy, Polar and Dodo Payments all act as merchant of record. What their own pages say about selling ebooks, templates, courses and other digital downloads, plus published fees, checked on 2026-12-20. Lemon Squeezy has closed to new sellers."
+checkedOn: "2026-12-20"
 sources:
   - "https://www.paddle.com/pricing"
   - "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle"
@@ -26,26 +26,28 @@ sources:
   - "https://docs.stripe.com/payments/managed-payments/eligibility"
 faqs:
   - q: "What does a merchant of record do for a digital product?"
-    a: "The MoR is the legal seller to your customer. It collects and remits sales tax and VAT, processes the payment, and handles much of the billing support and chargeback exposure. You get paid out after fees and tax. That is the same model used for SaaS, applied here to downloads and similar digital goods. Checked on 2026-11-07."
+    a: "The MoR is the legal seller to your customer. It collects and remits sales tax and VAT, processes the payment, and handles much of the billing support and chargeback exposure. You get paid out after fees and tax. That is the same model used for SaaS, applied here to downloads and similar digital goods. Checked on 2026-12-20."
   - q: "Which MoRs accept ebooks and templates?"
-    a: "Polar lists templates, eBooks, PDFs and similar digital assets as acceptable, and also puts eBooks on a restricted list that needs closer review. Dodo Payments welcomes digital goods and templates, and says e-books and written digital publications often need extra review. Paddle's digital products page and developer docs mention e-books and downloadable files; templates are not named on those pages. Stripe Managed Payments supports digital media such as e-books and digital images or artwork for eligible businesses. All checked on 2026-11-07."
+    a: "Polar lists templates, eBooks, PDFs and similar digital assets as acceptable, and also puts eBooks on a restricted list that needs closer review. Dodo Payments welcomes digital goods and templates, and says e-books and written digital publications often need extra review. Paddle's digital products page and developer docs mention e-books and downloadable files; templates are not named on those pages. Stripe Managed Payments supports digital media such as e-books and digital images or artwork for eligible businesses. All checked on 2026-12-20."
   - q: "Does Paddle accept ebooks, templates and courses?"
-    a: "Paddle's acceptable use page says it is built for software companies and prohibits physical products and human services unrelated to software. It does not list ebooks, templates or courses as acceptable examples. Separate official pages do discuss those product types: the digital products page and developer docs describe selling e-books, courses and downloadable files, and a taxable-categories help article includes eBooks and Digital Goods (examples include online video tutorials and digital artwork). Templates are not named on those pages. Confirm with Paddle before you apply. Checked on 2026-11-07."
+    a: "Paddle's acceptable use page says it is built for software companies and prohibits physical products and human services unrelated to software. It does not list ebooks, templates or courses as acceptable examples. Separate official pages do discuss those product types: the digital products page and developer docs describe selling e-books, courses and downloadable files, and a taxable-categories help article includes eBooks and Digital Goods (examples include online video tutorials and digital artwork). Templates are not named on those pages. Confirm with Paddle before you apply. Checked on 2026-12-20."
   - q: "Which MoRs accept pre-recorded courses?"
-    a: "Polar lists courses under premium content and access. Lemon Squeezy's pricing FAQ mentions courses, and its activate-your-store docs say premium courses and membership sites that use subscriptions or license keys are typically allowed. Paddle's digital products page and developer docs mention courses. Stripe Managed Payments lists online courses and training. Dodo Payments does not name courses as a welcomed or prohibited category on its merchant acceptance page. Live coaching and other human-delivered services are restricted or prohibited across these providers. Checked on 2026-11-07."
+    a: "Polar lists courses under premium content and access. Lemon Squeezy's pricing FAQ mentions courses, and its activate-your-store docs say premium courses and membership sites that use subscriptions or license keys are typically allowed. Paddle's digital products page and developer docs mention courses. Stripe Managed Payments lists online courses and training. Dodo Payments does not name courses as a welcomed or prohibited category on its merchant acceptance page. Live coaching and other human-delivered services are restricted or prohibited across these providers. Checked on 2026-12-20."
   - q: "Can I sell live coaching or other human services through these MoRs?"
-    a: "Usually no. Paddle, Polar and Dodo all restrict or prohibit human services where the main value is labour rather than a finished digital file. Stripe Managed Payments says products must be fully automated digital goods, and that live 1-1 coaching does not qualify. If coaching is the main product, these MoRs are a poor fit. Confirm each provider's acceptable-use page before you apply. Checked on 2026-11-07."
+    a: "Usually no. Paddle, Polar and Dodo all restrict or prohibit human services where the main value is labour rather than a finished digital file. Stripe Managed Payments says products must be fully automated digital goods, and that live 1-1 coaching does not qualify. If coaching is the main product, these MoRs are a poor fit. Confirm each provider's acceptable-use page before you apply. Checked on 2026-12-20."
   - q: "Is Stripe a merchant of record for digital products by default?"
-    a: "No. Standard Stripe Payments leaves you as the merchant. Stripe's Managed Payments product is a separate merchant of record offering for digital products, including e-books, digital images or artwork, online courses and training, and SaaS. Access needs an eligibility review, and your business must be based in a supported location (US, Canada, many European countries, Australia, Hong Kong, Japan or Singapore). The Managed Payments fee is charged in addition to Payments fees; the exact percentage was not shown as a clear public rate on the pricing page content we could read on 2026-11-07."
+    a: "No. Standard Stripe Payments leaves you as the merchant. Stripe's Managed Payments product is a separate merchant of record offering for digital products, including e-books, digital images or artwork, online courses and training, and SaaS. Access needs an eligibility review, and your business must be based in a supported location (US, Canada, many European countries, Australia, Hong Kong, Japan or Singapore). Stripe's pricing page lists Managed Payments at 3.5% per successful transaction, with standard Stripe Payments pricing applied separately. Checked on 2026-12-20."
   - q: "Do one-time downloads avoid the subscription surcharge?"
-    a: "On the published fee pages, yes for the add-ons that are billed only on subscriptions. Lemon Squeezy adds 0.5% for subscription payments. Dodo Payments adds 0.5% for subscriptions, addons and usage-based billing. Polar charges no separate subscription fee on Starter, Pro, Growth or Scale; the +0.5% subscription fee applies only to Early Member orgs created before May 27, 2026. Paddle's pricing page lists no subscription surcharge. A one-time ebook or template sale would not pick up those subscription add-ons. Checked on 2026-11-07."
+    a: "On the published fee pages, yes for the add-ons that are billed only on subscriptions. Lemon Squeezy adds 0.5% for subscription payments. Dodo Payments adds 0.5% for subscriptions, addons and usage-based billing. Polar charges no separate subscription fee on Starter, Pro, Growth or Scale; the +0.5% subscription fee applies only to Early Member orgs created before May 27, 2026. Paddle's pricing page lists no subscription surcharge. A one-time ebook or template sale would not pick up those subscription add-ons. Checked on 2026-12-20."
 ---
 
-> **Update 2026-11-20:** Lemon Squeezy closed new store sign-ups on Nov 16, 2026 and will stop processing payments on Mar 31, 2027 ([source](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy), checked 2026-11-20). It is no longer an option for new sellers. We keep its rows and numbers below, marked closed, only so existing Lemon Squeezy sellers can compare. For a new store, use Paddle, Polar or Dodo Payments, and check each one's country and product rules.
+> **Update 2026-12-20:** Lemon Squeezy closed new store sign-ups on Nov 16, 2026 and will stop processing payments on Mar 31, 2027 ([source](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy), checked 2026-12-20). It is no longer an option for new sellers. We keep its rows and numbers below, marked closed, only so existing Lemon Squeezy sellers can compare. For a new store, use Paddle, Polar or Dodo Payments, and check each one's country and product rules.
 
 A merchant of record (MoR) sells your digital product to the customer on your behalf. It collects the payment, handles sales tax and VAT in the markets it covers, and pays you the remainder after its fees. That is different from a payment processor such as standard Stripe, where you stay the merchant and own tax registration and remittance yourself.
 
-This page covers ebooks, PDFs, templates, design assets, pre-recorded courses and similar downloads. For subscription software, see [Merchant of record for SaaS](/sell/saas/). Facts were checked on 2026-11-07. Fees and acceptance rules change, so verify with the provider before you rely on any figure.
+This page covers ebooks, PDFs, templates, design assets, pre-recorded courses and similar downloads. For subscription software, see [Merchant of record for SaaS](/sell/saas/). Facts were checked on 2026-12-20. Fees and acceptance rules change, so verify with the provider before you rely on any figure.
+
+This page is not legal or tax advice. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.
 
 ## Why digital-product sellers use a merchant of record
 
@@ -59,19 +61,19 @@ Trade-offs that show up on the providers' own pages:
 
 ## Who offers MoR for digital products
 
-| Provider (checked 2026-11-07) | MoR? | What their own pages say about digital products | Published base fee |
+| Provider (checked 2026-12-20) | MoR? | What their own pages say about digital products | Published base fee |
 | --- | --- | --- | --- |
 | [Paddle](/provider/paddle/) | Yes | Digital products page and developer docs mention e-books, courses and downloadable files. The acceptable use page says Paddle is built for software companies. Templates are not named. | 5% + 50 cents per checkout transaction |
 | [Lemon Squeezy](/provider/lemon-squeezy/) (closed to new sellers) | Yes | Acceptable examples include eBooks, PDFs and design assets, plus software and SaaS, photos, audio and video. The pricing FAQ and activate-your-store docs mention courses. | 5% + 50 cents per transaction, plus listed add-ons |
 | [Polar](/provider/polar/) | Yes | Accepts templates, eBooks, PDFs and similar digital assets, and lists courses under premium content and access. eBooks also need closer review. | Starter: 5% + 50 cents. Paid plans lower the rate for a monthly fee |
 | [Dodo Payments](/provider/dodo-payments/) | Yes | Welcomes digital goods and templates, plugins and apps. Extra review for e-books and written digital publications. Courses are not named. | 4% + 40 cents for US domestic cards and wallets |
-| [Stripe](/provider/stripe/) Managed Payments | Yes (separate product) | Supports digital media (including e-books and digital images or artwork) and online courses and training, for eligible businesses | MoR fee is added on top of Payments fees; public percentage not clearly shown on the pricing page content we read |
+| [Stripe](/provider/stripe/) Managed Payments | Yes (separate product) | Supports digital media (including e-books and digital images or artwork) and online courses and training, for eligible businesses | 3.5% per successful transaction + standard Stripe Payments fees |
 
 Sources: [Paddle pricing](https://www.paddle.com/pricing), [Paddle acceptable use](https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle), [Paddle digital products](https://www.paddle.com/solutions/sell-digital-products), [Paddle developer docs for digital products](https://developer.paddle.com/get-started/how-paddle-works/digital-products), [Lemon Squeezy pricing](https://www.lemonsqueezy.com/pricing), [Lemon Squeezy prohibited products](https://docs.lemonsqueezy.com/help/getting-started/prohibited-products), [Lemon Squeezy activate your store](https://docs.lemonsqueezy.com/help/getting-started/activate-your-store), [Polar fees](https://polar.sh/docs/merchant-of-record/fees), [Polar acceptable use](https://polar.sh/legal/acceptable-use-policy), [Dodo pricing](https://dodopayments.com/pricing), [Dodo merchant acceptance](https://docs.dodopayments.com/miscellaneous/merchant-acceptance), [Stripe pricing](https://stripe.com/pricing), [Stripe Managed Payments eligibility](https://docs.stripe.com/payments/managed-payments/eligibility).
 
 ## Fees for one-time downloads
 
-Most ebooks, templates and pre-recorded courses are one-time checkout, not a monthly renewal. That matters because some MoRs add a subscription surcharge only when the payment is a subscription. Here is what each provider's fee page said on 2026-11-07.
+Most ebooks, templates and pre-recorded courses are one-time checkout, not a monthly renewal. That matters because some MoRs add a subscription surcharge only when the payment is a subscription. Here is what each provider's fee page said on 2026-12-20.
 
 | Fee | Paddle | Lemon Squeezy (closed to new sellers) | Polar | Dodo Payments |
 | --- | --- | --- | --- | --- |
@@ -162,7 +164,7 @@ Stripe's [Managed Payments eligibility docs](https://docs.stripe.com/payments/ma
 
 Products must be fully automated digital goods. Stripe says that if the service involves human intervention, such as live 1-1 coaching, it does not qualify. Physical goods, professional services (consulting, marketing, design, development or tech support) and live in-person events are unsupported.
 
-The business must be based in a supported location (US, Canada, a listed set of European countries, Australia, Hong Kong, Japan or Singapore). Connect platforms and Express accounts are not supported. Stripe reviews each business for access. The Managed Payments fee is charged in addition to Payments fees; the public percentage was not clearly shown on the [pricing page](https://stripe.com/pricing) content we could read on 2026-11-07.
+The business must be based in a supported location (US, Canada, a listed set of European countries, Australia, Hong Kong, Japan or Singapore). Connect platforms and Express accounts are not supported. Stripe reviews each business for access. On 2026-12-20, Stripe's [pricing page](https://stripe.com/pricing) listed Managed Payments at 3.5% per successful transaction, with standard Stripe Payments pricing (such as 2.9% + 30 cents for US domestic cards) applied separately.
 
 ## How to choose for ebooks, templates and courses
 

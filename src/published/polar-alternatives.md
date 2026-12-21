@@ -143,4 +143,5 @@ Approval is up to each provider. Confirm your country and product with them befo
 - [Polar vs Gumroad](/compare/polar-vs-gumroad/)
 - [Polar vs Stripe](/compare/polar-vs-stripe/)
 - [Paddle alternatives](/guides/paddle-alternatives/)
+- [Lemon Squeezy alternatives (closing Mar 2027)](/guides/lemon-squeezy-alternatives/)
 - [All providers compared](/providers/)
