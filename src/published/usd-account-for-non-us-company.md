@@ -1,7 +1,7 @@
 ---
 order: 303
 idea: 303
-status: ready
+status: published
 path: "guides/usd-account-for-non-us-company"
 title: "USD Account for a Non-US Company (2026): No US LLC Needed vs US Bank Route"
 h1: "USD account for a non-US company: direct foreign-entity accounts vs forming a US LLC"
