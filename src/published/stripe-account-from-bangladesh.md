@@ -101,4 +101,4 @@ For a side-by-side of the two open options, see [Polar vs Paddle](/compare/polar
 
 ## Related pages
 
-For every provider's status for Bangladesh in one table, see [Bangladesh](/country/bangladesh/). For forming a US company, see [Stripe Atlas alternatives](/guides/stripe-atlas-alternatives/).
+For every provider's status for Bangladesh in one table, see [Bangladesh](/country/bangladesh/). For forming a US company, see [Stripe Atlas alternatives](/guides/stripe-atlas-alternatives/) and [US LLC for Stripe](/guides/us-llc-for-stripe/).

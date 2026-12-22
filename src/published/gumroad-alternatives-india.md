@@ -98,4 +98,6 @@ Your bank may also charge to receive an international transfer. We did not verif
 - Many buyers in India: Dodo publishes an India rate for UPI and Indian cards.
 - Want one flat rate with no international card surcharge: Creem or Paddle.
 
+If you can receive money with Stripe or PayPal in India and want a flat monthly plan instead of a percentage, see [Sellfy vs Gumroad](/compare/sellfy-vs-gumroad/). Sellfy pays into your own Stripe or PayPal account and is not a merchant of record.
+
 For head-to-head detail, see [Polar vs Gumroad](/compare/polar-vs-gumroad/), [Polar vs Creem](/compare/polar-vs-creem/) and [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/), [Gumroad payment methods and alternatives in Pakistan](/guides/gumroad-alternatives-pakistan/), or the [India country page](/country/india/).

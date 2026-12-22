@@ -101,4 +101,6 @@ Sources: [Polar acceptable use](https://polar.sh/legal/acceptable-use-policy), [
 - Seller in Morocco: Gumroad, since Morocco is not on Polar's payout list.
 - Seller in Brazil: neither payout list includes Brazil. Gumroad allows new Stripe connections for Brazilian creators.
 
+If you can receive money with Stripe or PayPal and sell enough each month, a store builder with a flat monthly plan can cost less than Gumroad's percentage. See [Sellfy vs Gumroad](/compare/sellfy-vs-gumroad/).
+
 See also [Polar vs Paddle](/compare/polar-vs-paddle/), [Polar vs Lemon Squeezy (closed to new sellers)](/compare/polar-vs-lemon-squeezy/), [selling digital products](/sell/digital-products/) [Gumroad payment methods and alternatives in Pakistan](/guides/gumroad-alternatives-pakistan/) and [all providers](/providers/).

@@ -127,3 +127,4 @@ The state you form in does not change bank or payment provider country rules. Me
 - [Stripe Atlas alternatives](/guides/stripe-atlas-alternatives/)
 - [US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/)
 - [All providers compared](/providers/)
+- [US LLC for Stripe: what non-residents need](/guides/us-llc-for-stripe/)

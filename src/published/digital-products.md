@@ -182,6 +182,10 @@ The business must be based in a supported location (US, Canada, a listed set of 
 
 Country eligibility is a separate gate from product fit. Seller-country detail for these providers is covered in [Paddle alternatives](/guides/paddle-alternatives/) and [Dodo Payments supported countries](/guides/dodo-payments-supported-countries/).
 
+## Store builders that are not merchants of record
+
+Some sellers use a store builder instead and take payments through their own Stripe or PayPal account. [Sellfy](/provider/sellfy/) charges a flat plan from $22 a month billed yearly with no Sellfy transaction fee, and is not a merchant of record, so sales tax stays with you. It only works for paid sales where you can receive money with Stripe or PayPal. See [Sellfy vs Gumroad](/compare/sellfy-vs-gumroad/) for the fee comparison.
+
 ## What this page does not cover
 
 - Your home-country income tax on MoR payouts. Ask a local tax professional.
@@ -199,4 +203,5 @@ Country eligibility is a separate gate from product fit. Seller-country detail f
 - [Dodo Payments vs Paddle](/compare/dodo-payments-vs-paddle/)
 - [Polar vs Lemon Squeezy (closed to new sellers)](/compare/polar-vs-lemon-squeezy/)
 - [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/)
+- [Sellfy vs Gumroad](/compare/sellfy-vs-gumroad/)
 - [All providers](/providers/)

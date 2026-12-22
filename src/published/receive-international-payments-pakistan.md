@@ -117,7 +117,7 @@ If you still want a US entity (for example, to hold a US company or apply for St
 | [StartGlobal](/provider/startglobal/) | $399 one-time (state fees included) | LLC in any US state with first-year registered agent and bank account guidance. Serves 150+ countries |
 | [Stripe Atlas](/provider/stripe-atlas/) | $500 one-time (Delaware fees included) | Delaware C Corp or LLC, EIN filing, first-year registered agent, and access to open a Stripe Treasury account |
 
-Forming a US company creates US federal and state tax filing duties and does not bypass bank residence restrictions. Compare options in [Stripe Atlas alternatives](/guides/stripe-atlas-alternatives/).
+Forming a US company creates US federal and state tax filing duties and does not bypass bank residence restrictions. Compare options in [Stripe Atlas alternatives](/guides/stripe-atlas-alternatives/). If the goal is a US Stripe account, see [US LLC for Stripe](/guides/us-llc-for-stripe/) for what Stripe asks for beyond the LLC.
 
 ## See also
 

@@ -90,7 +90,7 @@ If you need Stripe directly (for example, Stripe Connect, custom billing, or sel
 | [StartGlobal](/provider/startglobal/) | $399 one-time (state fees included) | LLC in any of the 50 states ($599 one-time for Delaware C Corp) | $99/yr (or $149/mo Managed LLC) | Includes state filing fees and first-year registered agent; EIN inclusion is not stated on the pricing page (unknown) ([pricing](https://startglobal.co/pricing)) |
 | [Stripe Atlas](/provider/stripe-atlas/) | $500 one-time (Delaware fees included) | Delaware C Corp or LLC | $100/yr | Built by Stripe; includes Delaware filing fees and first-year registered agent; excludes founders in Cuba, Iran, North Korea, Syria and Crimea ([Stripe Atlas](https://stripe.com/atlas)) |
 
-Forming a US company adds annual state fees and US federal tax filings (such as Form 5472 for foreign-owned single-member LLCs) and does not guarantee Stripe or bank approval. Compare the full setup in [doola vs Stripe Atlas](/compare/doola-vs-stripe-atlas/) and [US bank accounts for non-resident LLCs](/guides/us-bank-account-for-non-resident-llc/).
+Forming a US company adds annual state fees and US federal tax filings (such as Form 5472 for foreign-owned single-member LLCs) and does not guarantee Stripe or bank approval. Stripe also asks for a physical US business address and an EIN. What Stripe requires and how the formation services compare on EIN and address is in [US LLC for Stripe](/guides/us-llc-for-stripe/). Compare the full setup in [doola vs Stripe Atlas](/compare/doola-vs-stripe-atlas/) and [US bank accounts for non-resident LLCs](/guides/us-bank-account-for-non-resident-llc/).
 
 ## See also
 

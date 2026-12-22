@@ -75,7 +75,7 @@ Clemta's Essentials plan is $349 a year plus the state fee. Its pricing page lis
 
 ## StartGlobal
 
-StartGlobal forms an LLC for $399 one-time, with state and government fees included, in any of the 50 states. The price includes a name check, the first year of registered agent service and help opening a US business bank account. After year one the registered agent is $99 a year. A state annual report is $299 a year, or Managed LLC covers registered agent, annual reports, bookkeeping and federal tax filing for $149 a month. A Delaware C Corp is $599 one-time. StartGlobal says it serves founders from 150+ countries, and its [terms](https://startglobal.co/terms/) bar people in countries under comprehensive OFAC sanctions. Whether the EIN is included is not stated on the pricing page. Checked on 2026-12-16.
+StartGlobal forms an LLC for $399 one-time, with state and government fees included, in any of the 50 states. The price includes a name check, the first year of registered agent service and help opening a US business bank account. After year one the registered agent is $99 a year. A state annual report is $299 a year, or Managed LLC covers registered agent, annual reports, bookkeeping and federal tax filing for $149 a month. A Delaware C Corp is $599 one-time. StartGlobal says it serves founders from 150+ countries, and its [terms](https://startglobal.co/terms/) bar people in countries under comprehensive OFAC sanctions. Whether the EIN is included is not stated on the pricing page. Checked on 2026-12-16. If you want to look at it, here is [StartGlobal](https://startglobal.co/).
 
 ## Before you choose
 
@@ -90,3 +90,4 @@ StartGlobal forms an LLC for $399 one-time, with state and government fees inclu
 - [All providers compared](/providers/)
 - [US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/)
 - [Mercury for non-US residents](/guides/mercury-for-non-us-residents/)
+- [US LLC for Stripe: what non-residents need](/guides/us-llc-for-stripe/)
