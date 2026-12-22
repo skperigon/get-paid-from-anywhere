@@ -3567,6 +3567,126 @@
           "checkedOn": "2026-11-05"
         }
       }
+    },
+    {
+      "slug": "sellfy",
+      "name": "Sellfy",
+      "category": "Online store builder",
+      "website": "https://sellfy.com/",
+      "affiliateUrl": "https://sellfy.com?via=founderpayouts",
+      "summary": "Online store builder for digital downloads, subscriptions, physical products and print-on-demand merch. Flat monthly plan with no Sellfy transaction fee. Payments go to your own Stripe or PayPal account. Not a merchant of record.",
+      "merchantOfRecord": {
+        "value": "No",
+        "note": "Sellfy says it is not the merchant of record and that you are the merchant of record for all your transactions. You handle tax collection and compliance yourself.",
+        "source": "https://docs.sellfy.com/article/366-merchant-of-record",
+        "checkedOn": "2026-12-22"
+      },
+      "facts": [
+        {
+          "label": "What it is",
+          "value": "An e-commerce platform for creators to sell digital products, physical products, digital subscriptions and print-on-demand merch, from a store built on Sellfy or embedded on your own site. To use Sellfy you need at least one of PayPal or Stripe connected.",
+          "source": "https://docs.sellfy.com/article/138-what-is-sellfy",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Plans",
+          "value": "Starter $29 a month, or $22 a month billed yearly, up to $10,000 in sales per year. Business $79 a month, or $59 a month billed yearly, up to $50,000. Premium $159 a month, or $119 a month billed yearly, up to $200,000. 14-day free trial, no card required.",
+          "source": "https://sellfy.com/pricing/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Transaction fees",
+          "value": "Sellfy charges 0% transaction fees on every plan. Stripe or PayPal charge their own processing fees, which Sellfy says average 2.9% + 30 cents per transaction.",
+          "source": "https://docs.sellfy.com/article/42-how-to-receive-payments-from-customers",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Sales limits",
+          "value": "Each plan has a yearly sales limit counted over the last 12 months. If you go over and do not upgrade, Sellfy may charge a 2% fee on sales above the limit. The store keeps running.",
+          "source": "https://docs.sellfy.com/article/326-your-subscription-plan-yearly-revenue-limit",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Free trial",
+          "value": "You can build a store during the 14-day trial, but checkout is not enabled, so you cannot take payments until you subscribe to a paid plan.",
+          "source": "https://docs.sellfy.com/article/42-how-to-receive-payments-from-customers",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Payment methods",
+          "value": "Stripe and PayPal only. Stripe takes credit and debit cards, Apple Pay and Google Pay. PayPal takes PayPal accounts, cards and local European methods such as iDEAL. Sellfy says it does not support extra Stripe services such as Alipay, and offers no other payment methods.",
+          "source": "https://docs.sellfy.com/article/42-how-to-receive-payments-from-customers",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Payouts",
+          "value": "Payments go straight to your own Stripe or PayPal account after each purchase, with no holding period by Sellfy. A new PayPal account may see its first deposits slowed by PayPal.",
+          "source": "https://docs.sellfy.com/article/42-how-to-receive-payments-from-customers",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Refunds",
+          "value": "Sellfy does not process payments or refunds. You issue refunds yourself in your Stripe or PayPal account.",
+          "source": "https://docs.sellfy.com/article/405-receiving-payments-with-stripe",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Seller countries",
+          "value": "Sellfy says its platform is available worldwide and recommends checking that Stripe or PayPal are available in your country. If both PayPal and Stripe do not allow receiving payments in your country, Sellfy says you can only use it to offer free products. Because payments run through your own Stripe or PayPal account, Sellfy does not get around either provider's country rules.",
+          "source": "https://sellfy.com/pricing/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "India note",
+          "value": "Sellers located in India can sell through Stripe domestically in INR or internationally in USD, but not both at the same time.",
+          "source": "https://docs.sellfy.com/article/405-receiving-payments-with-stripe",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "PayPal currency limits",
+          "value": "PayPal checkout options are limited for the Turkish lira (TRY) and the Indian rupee (INR).",
+          "source": "https://docs.sellfy.com/article/406-using-paypal-for-checkout",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Taxes",
+          "value": "Sellfy does not file taxes for you. It calculates EU VAT automatically when tax is enabled, and you set tax rates for other countries and states yourself. You report and pay taxes to your own tax authorities.",
+          "source": "https://docs.sellfy.com/article/130-paying-taxes",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Currencies",
+          "value": "You can price products in 25 currencies, including USD, EUR, GBP, INR, BRL and PHP. Sellfy bills its own subscription in USD.",
+          "source": "https://docs.sellfy.com/article/134-what-currencies-are-available-in-my-store",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Product rules",
+          "value": "Sellfy allows digital products made with AI. It does not allow adult content, third-party gift cards, redeemable game keys, IPTV services, raffle tickets, or cracked software and hacking tools, among other listed items.",
+          "source": "https://docs.sellfy.com/article/24-product-guidelines",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "sellerCountries": {},
+      "seo": {
+        "title": "Sellfy: plans, fees, payment methods and merchant of record status",
+        "description": "Sellfy is an online store builder that takes payments through your own Stripe or PayPal account and is not a merchant of record. Plans, fees, payment methods and country limits, each with a source link. Checked 2026-12-22.",
+        "lede": "Sellfy is an online store builder for digital downloads, subscriptions, physical products and print-on-demand merch. You pay a flat monthly plan, and customer payments go to your own Stripe or PayPal account. It is not a merchant of record, so sales tax and VAT stay with you, and it does not get around Stripe or PayPal country rules.",
+        "faqs": [
+          {
+            "q": "Is Sellfy a merchant of record?",
+            "a": "No. Sellfy says you are the merchant of record for all your transactions. It gives you tools to calculate and report tax, but you file and pay sales tax and VAT yourself."
+          },
+          {
+            "q": "Can I use Sellfy if Stripe and PayPal are not available in my country?",
+            "a": "Not for paid sales. Sellfy takes payments only through your own Stripe or PayPal account. Sellfy says that if both PayPal and Stripe do not allow receiving payments in your country, you can only use Sellfy to offer free products."
+          },
+          {
+            "q": "How much does Sellfy cost?",
+            "a": "Starter is $29 a month or $22 a month billed yearly, Business $79 or $59, and Premium $159 or $119. Sellfy charges no transaction fee, but Stripe or PayPal charge their own processing fees. Each plan has a yearly sales limit, and going over it without upgrading may add a 2% fee on sales above the limit. Checked 2026-12-22."
+          }
+        ]
+      }
     }
   ]
 }

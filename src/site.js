@@ -33,13 +33,14 @@ export function u(p) { return BASE + p; }
 export const GROUPS = [
   { key: 'mor', title: 'Merchants of record', match: (p) => p.category === 'Merchant of record' },
   { key: 'processor', title: 'Payment processors', match: (p) => p.category.startsWith('Payment processor') },
-  { key: 'banking', title: 'Accounts, banking and payouts', match: (p) => !p.category.startsWith('Payment processor') && p.category !== 'Merchant of record' && p.category !== 'US company formation' },
+  { key: 'banking', title: 'Accounts, banking and payouts', match: (p) => !p.category.startsWith('Payment processor') && p.category !== 'Merchant of record' && p.category !== 'US company formation' && p.category !== 'Online store builder' },
+  { key: 'store', title: 'Online store builders', match: (p) => p.category === 'Online store builder' },
   { key: 'formation', title: 'US company formation', match: (p) => p.category === 'US company formation' },
 ];
 export function groupOf(p) { return GROUPS.find((g) => g.match(p)); }
 
 // A provider link counts as an affiliate link only when the data sets one that
-// differs from the provider's normal website. Today none do.
+// differs from the provider's normal website.
 export function isAffiliate(p) { return Boolean(p.affiliateUrl && p.website && p.affiliateUrl !== p.website); }
 export function outHref(p) { return isAffiliate(p) ? p.affiliateUrl : p.website; }
 export function outRel(p) { return isAffiliate(p) ? 'sponsored nofollow noopener' : 'nofollow noopener'; }
@@ -194,6 +195,7 @@ export function plainType(p) {
   if (p.category === 'Merchant of record') return 'Sells for you, handles tax';
   if (p.category.startsWith('Payment processor')) return 'Card payments, you handle tax';
   if (p.category === 'US company formation') return 'Forms a US company';
+  if (p.category === 'Online store builder') return 'Store and checkout, you handle tax';
   if (/banking/i.test(p.category)) return 'US bank account';
   return 'Receive and move money';
 }
