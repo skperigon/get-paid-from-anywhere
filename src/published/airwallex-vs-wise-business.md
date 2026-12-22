@@ -1,7 +1,7 @@
 ---
 order: 304
 idea: 304
-status: ready
+status: published
 path: "compare/airwallex-vs-wise-business"
 title: "Airwallex vs Wise Business for Non-US Founders (2026)"
 h1: "Airwallex vs Wise Business for non-US founders"
