@@ -79,7 +79,7 @@ Sources: [doola pricing](https://www.doola.com/pricing/), [StartGlobal pricing](
 ## Which to pick
 
 - **Your country is on Stripe's list and you sell online:** Start with [Stripe](/provider/stripe/).
-- **You invoice international B2B clients or receive marketplace/Paddle payouts from outside Stripe's list:** Use [Payoneer](/provider/payoneer/).
+- **You invoice international B2B clients or receive marketplace/Paddle payouts from outside Stripe's list:** Use [Payoneer](/provider/payoneer/), or compare [Airwallex](/provider/airwallex/) and [Wise Business](/provider/wise-business/) if your company is registered in a country they support for lower FX spreads.
 - **You sell SaaS or digital products from outside Stripe's list and do not want a US LLC yet:** Use a merchant of record ([Paddle](/provider/paddle/), [Polar](/provider/polar/), Creem or [Dodo Payments](/provider/dodo-payments/)), and withdraw via Payoneer or bank transfer.
 
 Confirm current fees, country eligibility and account rules with each provider before you sign up. This page is information, not legal, tax or financial advice. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.

@@ -2392,73 +2392,67 @@
       "category": "Multi-currency account",
       "website": "https://wise.com/business/",
       "affiliateUrl": "https://wise.com/business/",
-      "summary": "Multi-currency business account with local receiving details in several currencies, including USD in eligible cases. Wise is a money services business, not a bank. Wise confirms whether it supports businesses in your country during sign-up.",
+      "summary": "Multi-currency business account (money services business, not a bank) with $0 monthly fees and local receiving details in 22 currencies after a one-time setup fee ($31 USD in the US, 55 CAD in Canada). Wise confirms whether it supports businesses in your country during sign-up.",
       "merchantOfRecord": {
         "value": "No",
-        "note": "Wise is an account and transfer provider.",
+        "note": "Wise is a multi-currency business account and money transfer provider, not a merchant of record.",
         "source": "https://wise.com/help/articles/2977974/can-my-business-use-wise",
-        "checkedOn": "2026-10-22"
+        "checkedOn": "2026-12-21"
       },
       "facts": [
         {
-          "label": "Unsupported countries",
-          "value": "Wise lists places it does not serve, including Afghanistan, Belarus, Cuba, Iran, Iraq, North Korea, Russia, Syria, Venezuela, Yemen and several others, plus named Ukraine regions.",
-          "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-12-17"
-        },
-        {
-          "label": "Business country support",
-          "value": "Wise works for sole traders, freelancers, limited and public companies and some partnerships. It says it will tell you whether it supports businesses in your country when you add your details.",
-          "source": "https://wise.com/help/articles/2977974/can-my-business-use-wise",
-          "checkedOn": "2026-12-17"
-        },
-        {
-          "label": "USD account details",
-          "value": "Available when your address is in an eligible country. Unavailable for addresses in a published list that includes Bangladesh, Nigeria, Pakistan, Serbia, Sri Lanka, Türkiye, the UAE, Ukraine and Nevada, among others. Wise Business cannot get USD details if the US business has an address in Bangladesh, Cameroon, China, Nigeria or Pakistan, or the personal profile has an address in those countries or Ukraine.",
-          "source": "https://wise.com/help/articles/2810318/can-i-get-usd-account-details",
-          "checkedOn": "2026-12-20"
-        },
-        {
-          "label": "Setup fee",
-          "value": "Brazil: registration fee at sign-up. India: no extra charge to get account details. Most other regions: free to sign up, with a fee to get account details that depends on where the business is registered. Wise's US blog (updated 31 July 2026) states 31 USD one-time for US businesses. Check Wise's pricing page for your amount.",
+          "label": "Setup fee and monthly fee",
+          "value": "$0 monthly account fee and no minimum balance. Free to register in most regions, with a one-time fee to unlock local account details in 22 currencies: 31 USD in the US, 55 CAD in Canada, no extra charge in India, and a registration fee in Brazil. Refunded if Wise cannot verify your business.",
           "source": "https://wise.com/help/articles/2977969/fees-for-using-wise-business",
-          "checkedOn": "2026-11-05"
-        },
-        {
-          "label": "Pakistan USD details",
-          "value": "Pakistan is listed among countries where USD account details are unavailable for an address there. A US business with an address in Pakistan also cannot get USD details.",
-          "source": "https://wise.com/help/articles/2810318/can-i-get-usd-account-details",
-          "checkedOn": "2026-12-17"
-        },
-        {
-          "label": "US company owner documents",
-          "value": "US businesses provide an EIN. An SSN is required for beneficial owners who live in the US or hold a US passport; non-US beneficial owners provide a copy of a photo ID. Sole proprietors provide an SSN or TIN. Wise cannot onboard businesses located in Nevada or US territories.",
-          "source": "https://wise.com/us/blog/wise-business-account-requirements-us",
-          "checkedOn": "2026-11-26"
-        },
-        {
-          "label": "USD receiving fees",
-          "value": "With USD account details: no fee for ACH, 6.11 USD for domestic wires and 6.11 USD for Swift payments in USD. Wise says USD details are not a bank account.",
-          "source": "https://wise.com/help/articles/2827506/how-do-i-receive-money-with-my-usd-account-details",
-          "checkedOn": "2026-12-20"
-        },
-        {
-          "label": "US business addresses",
-          "value": "The registered address can be a registration agency or attorney. The trading address must be a physical place of business, such as an office or coworking space; PO boxes, registration agencies, mail forwarding services and similar virtual addresses are not accepted. Whether the trading address can be outside the US is not stated on that page (unknown).",
-          "source": "https://wise.com/us/blog/wise-business-account-requirements-us",
-          "checkedOn": "2026-11-27"
-        },
-        {
-          "label": "Canadian business pricing",
-          "value": "On Wise Canada business pricing: registration free; account details to receive in 22 currencies 55 CAD; incoming USD wire/Swift 6.11 USD; domestic CAD transfers free; non-Swift same-currency international transfers 0.3% up to 1 CAD.",
-          "source": "https://wise.com/ca/pricing/business",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-21"
         },
         {
           "label": "US business pricing",
-          "value": "On Wise US business pricing: registration free; holding money free; account details to receive in 22 currencies 31 USD; receiving domestic (non-wire) payments free; receiving USD wire or Swift payments 6.11 USD each; sending and converting from 0.23% depending on currency.",
+          "value": "Registration free; holding money free; one-time setup fee 31 USD for account details in 22 currencies; receiving domestic non-wire payments (including USD ACH, EUR, GBP, AUD, CAD, HUF, NZD, PHP, SGD) free; receiving USD domestic wire or SWIFT 6.11 USD each; GBP SWIFT 2.16 GBP; EUR SWIFT 2.39 EUR; sending and converting from 0.23% at the mid-market rate (volume discounts over 25,000 USD).",
           "source": "https://wise.com/us/pricing/business",
-          "checkedOn": "2026-12-01"
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "label": "Canadian business pricing",
+          "value": "Registration free; holding money free; one-time setup fee 55 CAD for account details in 22 currencies; domestic CAD transfers free; non-SWIFT same-currency international transfers 0.3% up to 1 CAD (waived if you hold enough balance); incoming USD wire or SWIFT 6.11 USD; sending and converting from 0.19% (volume discounts over 35,000 CAD).",
+          "source": "https://wise.com/ca/pricing/business",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "label": "Multi-currency account details",
+          "value": "Local receiving details in 22 currencies (including USD, EUR, GBP, CAD, AUD and SGD where eligible), outbound payments to 160+ countries, multi-currency debit cards and batch transfers. Wise is a Money Services Business (MSB), not a bank; eligible US accounts can opt into Basic Interest with pass-through FDIC coverage up to $250,000 via program banks.",
+          "source": "https://wise.com/us/business/",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "label": "Unsupported countries",
+          "value": "Wise does not operate in 21 countries plus 5 Ukraine regions: Afghanistan, Belarus, Burundi, Central African Republic, Chad, Congo, DR Congo, Cuba, Eritrea, Iran, Iraq, North Korea, Libya, Myanmar, Somalia, South Sudan, Russia, Sudan, Syria, Yemen, Venezuela, and Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia.",
+          "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "label": "USD account details",
+          "value": "Available when your address is in an eligible country. Unavailable for addresses in a published list including Bangladesh, Cameroon, Guinea-Bissau, Nevada, Nigeria, Pakistan, Serbia, Sri Lanka, Turkiye, the UAE and Ukraine (plus the 21 unsupported countries). Wise Business also cannot issue USD details if a US business has an address in Bangladesh, Cameroon, China, Nigeria or Pakistan, or if the personal profile has an address in those countries or Ukraine.",
+          "source": "https://wise.com/help/articles/2810318/can-i-get-usd-account-details",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "label": "USD receiving fees",
+          "value": "With USD account details: free for US ACH in most countries (small fee for businesses in Canada or the Netherlands), 6.11 USD for US domestic wires and 6.11 USD for incoming USD SWIFT payments. Wise notes USD details are not a bank account.",
+          "source": "https://wise.com/help/articles/2827506/how-do-i-receive-money-with-my-usd-account-details",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "label": "Business eligibility and restrictions",
+          "value": "Supports sole traders, freelancers, limited and public companies, most partnerships, and trusts in Australia, Canada, New Zealand and the US. Does not support crypto, tobacco, adult content, bearer-share entities, EU/EEA businesses incorporated less than 12 months ago, UK partnerships (SLPs/ELPs/NILPs) or UK/EEA trusts (new registrations), or businesses in Nevada or US territories.",
+          "source": "https://wise.com/help/articles/2977974/can-my-business-use-wise",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "label": "US account requirements",
+          "value": "US companies provide legal name, EIN, registered address (registered agent or attorney allowed), physical trading address (PO boxes, registered agents, mail forwarding and virtual addresses are not accepted), list of UBOs (25%+ ownership) and one designated controller (SSN for US residents/citizens; photo ID for non-US owners), directors list, and website/business description. Sole proprietors need an SSN or TIN.",
+          "source": "https://wise.com/us/blog/wise-business-account-requirements-us",
+          "checkedOn": "2026-12-21"
         }
       ],
       "sellerCountries": {
@@ -2558,6 +2552,38 @@
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
           "checkedOn": "2026-12-13"
         }
+      },
+      "seo": {
+        "title": "Wise Business (2026): Fees, Canada Pricing, Countries & Requirements",
+        "description": "Wise Business charges $0/month with a one-time setup fee for 22-currency local account details ($31 USD in the US, CA$55 in Canada), mid-market FX from 0.19% to 0.23%, and $6.11 for USD wires/SWIFT. See supported countries and requirements, checked 2026-12-21.",
+        "h1": "Wise Business: fees, Canada pricing, supported countries and requirements",
+        "lede": "Wise Business is a multi-currency business account (a money services business, not a bank) with $0 monthly fees, local receiving details in 22 currencies after a one-time setup fee ($31 USD in the US, 55 CAD in Canada), and mid-market FX conversions starting from 0.19% to 0.23%.",
+        "faqs": [
+          {
+            "q": "What are Wise Business fees?",
+            "a": "Wise Business has $0 monthly fees and no minimum balance. Registration is free in most countries, with a one-time setup fee to unlock local account details in 22 currencies (31 USD in the US, 55 CAD in Canada, free in India). In the US, receiving domestic non-wire payments (including USD ACH, EUR, GBP, AUD and CAD) is free, incoming USD domestic wires and SWIFT payments cost 6.11 USD each, and sending or converting currencies starts from 0.23% at the mid-market exchange rate. Checked on 2026-12-21."
+          },
+          {
+            "q": "Is a Wise Business account available in Canada and what does it cost?",
+            "a": "Yes. Wise Business supports Canadian businesses with free registration, $0 monthly fees and a one-time 55 CAD fee for account details in 22 currencies. Domestic CAD transfers in are free, non-SWIFT same-currency international transfers carry a 0.3% fee up to 1 CAD (waived if you hold enough balance), incoming USD wire or SWIFT transfers cost 6.11 USD, and sending or converting currencies starts from 0.19% (with volume discounts over 35,000 CAD). Checked on 2026-12-21."
+          },
+          {
+            "q": "Which countries can use Wise Business?",
+            "a": "Wise operates in most countries worldwide and confirms business availability for your country during sign-up. It does not operate in 21 unsupported countries (Afghanistan, Belarus, Burundi, Central African Republic, Chad, Congo, DR Congo, Cuba, Eritrea, Iran, Iraq, North Korea, Libya, Myanmar, Somalia, South Sudan, Russia, Sudan, Syria, Yemen and Venezuela) plus five regions of Ukraine (Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia). Local USD account details have additional exclusions, including Bangladesh, Nigeria, Pakistan, Serbia, Sri Lanka, Turkiye, the UAE, Ukraine and Nevada. Checked on 2026-12-21."
+          },
+          {
+            "q": "What are the requirements to open a Wise Business account?",
+            "a": "You need a supported entity type (sole trader, freelancer, limited or public company, eligible partnership or AU/CA/NZ/US trust) operating outside Wise's prohibited industries (such as crypto, tobacco, adult content or bearer shares). For a US company, Wise asks for your legal entity name, EIN, registered address, a physical trading address (PO boxes, registered agents and virtual mailboxes are not accepted), a website and business description, directors, and details for all 25%+ beneficial owners and one controller (SSN for US residents/citizens; government photo ID for non-US owners). Wise cannot onboard US businesses located in Nevada or US territories, or EU/EEA businesses incorporated less than 12 months ago. Checked on 2026-12-21."
+          },
+          {
+            "q": "How does the Wise multi-currency business account work?",
+            "a": "Once you pay the one-time setup fee and pass verification, Wise Business gives you local receiving account details (such as routing and account numbers or IBANs) in 22 currencies so clients and platforms can pay you like a local. You can hold balances in multiple currencies, convert at the mid-market rate with a small upfront fee, spend via Wise Business debit cards, and pay suppliers in 160+ countries. Wise is a Money Services Business, not a bank. Checked on 2026-12-21."
+          },
+          {
+            "q": "Can a non-US founder get USD account details on Wise Business?",
+            "a": "Often yes, as long as neither your business address nor your personal profile is in an excluded country. Wise does not issue USD account details for addresses in about 32 restricted places, including Bangladesh, Nigeria, Pakistan, Serbia, Sri Lanka, Turkiye, the UAE and Ukraine, and blocks USD details for US companies whose business or personal profile address is in Bangladesh, Cameroon, China, Nigeria or Pakistan (or Ukraine for personal profiles). Checked on 2026-12-21."
+          }
+        ]
       }
     },
     {
@@ -2652,43 +2678,61 @@
       "category": "Business account and payments",
       "website": "https://www.airwallex.com/",
       "affiliateUrl": "https://www.airwallex.com/",
-      "summary": "Business account and payments platform. Onboards businesses registered in listed countries. US-registered companies onboard to Airwallex's US entity. Non-US owners are allowed if no owner or UBO lives in a restricted country and US principal-place-of-business rules are met.",
+      "summary": "Licensed multi-currency business account and payments platform (not a bank) for companies registered in 69 listed countries and territories. US companies onboard to Airwallex US; non-US owners are allowed if no owner or UBO lives in a restricted country and US principal-place-of-business rules are met.",
       "merchantOfRecord": {
         "value": "No",
-        "note": "",
+        "note": "Airwallex is a business account and payment processor, not a merchant of record.",
         "source": "https://help.airwallex.com/hc/en-gb/articles/4408591334937-Eligible-Countries-and-Territories",
-        "checkedOn": "2026-10-22"
+        "checkedOn": "2026-12-21"
       },
       "facts": [
         {
           "label": "Eligibility",
-          "value": "Business must be registered in one of 69 listed countries and territories. The United States is listed and onboards to Airwallex US. Registration in a listed country does not guarantee approval.",
+          "value": "Business must be registered in one of 69 listed countries and territories (including the US, UK, Canada, EEA, Australia, Singapore, Hong Kong, India via Singapore, Indonesia, Philippines, Vietnam, Israel, Mexico and Brazil). Pakistan and Nigeria are not on the eligible list. Registration in a listed country does not guarantee approval.",
           "source": "https://help.airwallex.com/hc/en-gb/articles/4408591334937-Eligible-Countries-and-Territories",
-          "checkedOn": "2026-12-20"
-        },
-        {
-          "label": "US principal place of business",
-          "value": "US companies need a genuine US principal place of business. Registered agent addresses are usually not accepted, with exceptions for e-commerce businesses and businesses incorporated within the last year. PO boxes and virtual mailboxes are not accepted. SSN or ITIN is not required for company entities; non-US persons verify with government photo ID and use the business EIN.",
-          "source": "https://help.airwallex.com/hc/en-gb/articles/4419267227417-Documents-required-for-companies-in-the-US",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-21"
         },
         {
           "label": "Fees",
-          "value": "US Explore plan $0 per user a month (up to 10 free spend users), Grow $12 per user a month plus a platform fee, charged per legal entity. No setup fee, no monthly maintenance fee and no minimum balance on the business account. FX 0.5% above interbank for major currencies, 1% for others. Swift transfers $15 to $25 each. Fees for receiving money are not listed on the pricing page (unknown).",
+          "value": "US Explore plan: $0/month if you hold a $10,000 minimum combined Wallet and Yield balance at month end, otherwise $29/month (1-month free trial). Grow plan: $12 per active Spend user/month plus a platform fee. FX conversions: 0.5% above interbank for major currencies (USD, EUR, GBP, AUD, HKD, SGD, CNY), 1.0% for all others. Domestic USD and CAD transfers are free; SWIFT transfers are $15 to $25 each. Card acceptance: 2.80% + $0.30 US domestic, 4.30% + $0.30 international. Local receiving fees are not itemized on the US pricing page (unknown).",
           "source": "https://www.airwallex.com/us/pricing",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "label": "Global Accounts",
+          "value": "Multi-currency Global Accounts let businesses collect and hold in 20+ currencies with local bank details in markets including the US, UK, Canada, Australia, Germany, Netherlands, Denmark, Estonia, Poland, Hong Kong, Singapore, Indonesia, Israel, Mexico, New Zealand and the UAE.",
+          "source": "https://www.airwallex.com/us/business-account/global-accounts",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "label": "Regulatory licenses",
+          "value": "Airwallex is a licensed fintech and payment institution, not a bank. Key entities: Airwallex US, LLC (state money transmitter licenses, NMLS #1928093) and AWX Capital US, LLC (FINRA/SEC/SIPC broker-dealer for Yield); Airwallex (UK) Ltd (FCA EMI #900876); Airwallex (Netherlands) B.V. (DNB EMI #R179622) and AWX Lithuania, UAB (Bank of Lithuania EMI #88); Airwallex Pty Ltd (Australia ASIC AFSL #487221); Airwallex (Singapore) Pte. Ltd. (MAS MPI #PS20200541); Airwallex (Hong Kong) Ltd (MSO #16-09-01929) and UniCard Solution Ltd (HKMA SVF #SVF0009); Airwallex (Canada) International Payments Ltd (FINTRAC MSB #M19395067).",
+          "source": "https://help.airwallex.com/hc/en-gb/articles/900001757106-How-is-Airwallex-licensed-and-regulated",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "label": "Acceptable use and prohibited industries",
+          "value": "Unsupported industries include adult content, illegal or unlicensed gambling, illegal drugs and controlled substances, counterfeit goods, weapons, payday and predatory lending, Ponzi/pyramid/MLM/telemarketing schemes, cyberlockers, unlicensed financial services, and cryptocurrency transactions. Airwallex's high-risk guide notes that CBD and cannabis products face automatic high-risk restrictions and Airwallex is not a traditional high-risk processor; confirm any regulated product directly with Airwallex.",
+          "source": "https://help.airwallex.com/hc/en-gb/articles/4410623274905-Unsupported-Industries",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "label": "US principal place of business",
+          "value": "US companies need a genuine US principal place of business. Registered agent addresses are usually not accepted, with exceptions for e-commerce businesses and businesses incorporated within the last year. PO boxes and virtual mailboxes are not accepted.",
+          "source": "https://help.airwallex.com/hc/en-gb/articles/4419267227417-Documents-required-for-companies-in-the-US",
+          "checkedOn": "2026-12-21"
         },
         {
           "label": "SSN or ITIN",
           "value": "Companies, partnerships and other entity types do not need an SSN or ITIN. Non-US persons verify with a passport or other government photo ID and enter the business EIN as its Tax ID. A sole proprietorship needs the owner's SSN or ITIN.",
           "source": "https://help.airwallex.com/hc/en-gb/articles/4419267227417-Documents-required-for-companies-in-the-US",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-21"
         },
         {
           "label": "Foreign-owned US companies",
           "value": "May be asked during review for more proof of US activity, such as a recent statement from a brick-and-mortar US bank (US neobank statements such as Mercury are not accepted for this), contracts with US businesses, invoices from US customers, US employees or a coworking lease.",
           "source": "https://help.airwallex.com/hc/en-gb/articles/4419267227417-Documents-required-for-companies-in-the-US",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-21"
         }
       ],
       "sellerCountries": {
@@ -2788,6 +2832,38 @@
           "source": "https://help.airwallex.com/hc/en-gb/articles/4408591334937-Eligible-Countries-and-Territories",
           "checkedOn": "2026-12-13"
         }
+      },
+      "seo": {
+        "title": "Airwallex (2026): Supported Countries, Licenses, Fees & Rules",
+        "description": "Airwallex supports businesses registered in 69 countries (India via Singapore; Pakistan not listed), holds money-transmitter and EMI licenses across the US, UK, EEA, Australia, Singapore, Hong Kong and Canada, and charges $0/mo on Explore with a $10k balance ($29/mo otherwise) plus 0.5% major-currency FX. Checked 2026-12-21.",
+        "h1": "Airwallex: supported countries, licenses, fees and acceptable use",
+        "lede": "Airwallex is a licensed multi-currency business account and payments platform (not a bank) for companies registered in 69 listed countries and territories, including US LLCs with non-US owners. Its US Explore plan is $0/month if you keep a $10,000 minimum combined balance ($29/month otherwise), with 0.5% FX above interbank for major currencies and 1.0% for others.",
+        "faqs": [
+          {
+            "q": "What licenses does Airwallex hold?",
+            "a": "Airwallex is a licensed fintech and payment institution rather than a bank, operating through regionally regulated entities. In the US, Airwallex US, LLC holds state money transmitter licenses (NMLS #1928093) and AWX Capital US, LLC is a FINRA/SEC/SIPC broker-dealer for Yield. Outside the US, it holds an FCA e-money license in the UK (#900876), DNB (#R179622) and Bank of Lithuania (#88) e-money licenses passported across the EEA, ASIC AFSL #487221 in Australia, MAS Major Payment Institution license #PS20200541 in Singapore, MSO (#16-09-01929) and HKMA SVF (#SVF0009) licenses in Hong Kong, and FINTRAC MSB #M19395067 in Canada, plus licenses in Brazil, China, Indonesia, Israel, Japan, Malaysia, Mexico, New Zealand, South Korea and Vietnam. Checked on 2026-12-21."
+          },
+          {
+            "q": "Which countries does Airwallex support, and what about India and Pakistan?",
+            "a": "Airwallex's Eligible Countries and Territories list covers 69 countries and territories where a business can be registered to apply, including the US, UK, Canada, EEA, Australia, Singapore, Hong Kong, India, Indonesia, Philippines, Vietnam, Israel, Mexico and Brazil. India-registered businesses are listed and onboarded to Airwallex's Singapore entity. Pakistan is not on the 69-country eligible list, so a Pakistan-registered business cannot apply directly. Checked on 2026-12-21."
+          },
+          {
+            "q": "Which countries are prohibited or restricted on Airwallex?",
+            "a": "Any business registered outside Airwallex's 69 eligible countries and territories cannot apply directly. In addition, Airwallex cannot serve businesses on sanctions lists, shell banks or bearer-share entities, and its US onboarding rules state that if any owner or ultimate beneficial owner (UBO) lives in a restricted country or territory, Airwallex cannot onboard the business. Separately, Airwallex publishes restricted country lists for incoming SWIFT deposits to its Denmark and Hong Kong Global Accounts. Checked on 2026-12-21."
+          },
+          {
+            "q": "Does Airwallex support CBD or cannabis businesses?",
+            "a": "Airwallex's Unsupported Industries page prohibits illegal drugs, controlled substances and products sold without required permits or licenses. Airwallex's own high-risk payment processing guide also notes that CBD and cannabis products face automatic high-risk restrictions and that Airwallex is not a traditional high-risk processor. If you sell licensed hemp or CBD products, verify eligibility directly with Airwallex before applying. Checked on 2026-12-21."
+          },
+          {
+            "q": "What does Airwallex's Acceptable Use Policy prohibit?",
+            "a": "Airwallex's Unsupported Industries summary of its Acceptable Use Policy lists adult content, illegal or unlicensed gambling, illegal drugs and controlled substances, counterfeit or unauthorized goods, weapons, payday and predatory lending, hate speech, Ponzi/pyramid/MLM/telemarketing schemes, endangered species, cultural relics, cyberlockers, unlicensed financial services, and transactions without genuine commercial purpose. Airwallex also states it cannot facilitate cryptocurrency or digital currency transactions. Checked on 2026-12-21."
+          },
+          {
+            "q": "Can a non-US founder open an Airwallex account with a US LLC?",
+            "a": "Yes, subject to review. Airwallex US accepts US-registered companies (including LLCs) with owners living outside the US as long as no owner or UBO lives in a restricted country, the company has an EIN, and it meets Airwallex's genuine US principal place of business rules (registered agent addresses are usually not accepted, with exceptions for e-commerce businesses and companies incorporated within the last year). Non-US owners do not need an SSN or ITIN for a company entity, though Airwallex may ask for extra proof of US operations during review (such as a brick-and-mortar US bank statement, US customer invoices or US contracts; neobank statements like Mercury are not accepted for this check). Checked on 2026-12-21."
+          }
+        ]
       }
     },
     {

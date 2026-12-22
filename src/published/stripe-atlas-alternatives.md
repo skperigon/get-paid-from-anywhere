@@ -82,7 +82,7 @@ StartGlobal forms an LLC for $399 one-time, with state and government fees inclu
 - Pick the entity and state first. A Delaware C corporation is the common choice for venture funding. Many solo founders pick an LLC.
 - Add up the first two years, not just the formation fee. Include the registered agent renewal, the EIN service if you need one, a US address if your bank asks for one, and state fees and taxes.
 - Check the provider's restricted country list against your citizenship and residence before you pay.
-- Forming a company does not open a bank account. See [US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/) for what banks require.
+- Forming a company does not open a bank account. See [US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/), [Airwallex](/provider/airwallex/) and [Wise Business](/provider/wise-business/) for what business accounts require.
 - Ask a tax professional about US filing duties for a foreign-owned company.
 
 ## See also
