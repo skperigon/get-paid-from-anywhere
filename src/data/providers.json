@@ -622,33 +622,39 @@
       "facts": [
         {
           "label": "Setup fee",
-          "value": "$500 one-time. Stripe says this includes Delaware filing fees, next-day incorporation and the first year of registered agent service.",
+          "value": "$500 one-time. Stripe says this includes Delaware filing fees, next-day incorporation, IRS EIN filing, Cooley-designed documents, founder equity issuance, 83(b) election filing and the first year of registered agent service.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "Registered agent after year one",
           "value": "$100 per year after the first year.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "State",
-          "value": "Delaware, as an LLC or a C corporation",
+          "value": "Delaware only, as an LLC or a C corporation (including C-Corp subsidiaries).",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-11-10"
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Banking and perks",
+          "value": "Companies can open a Stripe Treasury bank account ($0 minimums, $0 monthly fees), accept Stripe payments and fundraise on SAFEs before the EIN arrives. Includes $2.5K in Stripe credits, $200K+ in partner perks, and a $500 deposit if a Stripe Treasury account is opened within 7 days of incorporating.",
+          "source": "https://stripe.com/atlas",
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "Non-US founders",
-          "value": "Stripe says you can apply from almost anywhere. Its terms exclude founders and business activity in Cuba, Iran, North Korea, Syria and the Crimean region of Ukraine.",
+          "value": "Stripe says founders from anywhere in the world can apply without US citizenship, residency, a US address or an SSN. Its terms exclude founders and business activity in Cuba, Iran, North Korea, Syria and the Crimean region of Ukraine.",
           "source": "https://stripe.com/legal/atlas",
-          "checkedOn": "2026-11-29"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "EIN timing",
           "value": "One to two business days with a US Social Security number, US company address and US phone number. Without all three, it can take several weeks.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-22"
         }
       ],
       "sellerCountries": {
@@ -2592,7 +2598,7 @@
       "category": "Cross-border payments account",
       "website": "https://www.payoneer.com/",
       "affiliateUrl": "https://www.payoneer.com/",
-      "summary": "Account for receiving cross-border payments from clients and marketplaces. Fees depend on the payment method and corridor.",
+      "summary": "Cross-border payments account covering 190+ countries (including Pakistan) with no monthly fee, a $29.95 annual fee if under $6,000 received in 12 months, and 1.2% to 4% international bank withdrawal fees.",
       "merchantOfRecord": {
         "value": "No",
         "note": "Payoneer is a payments account provider.",
@@ -2602,45 +2608,63 @@
       "facts": [
         {
           "label": "Coverage claim",
-          "value": "Payoneer says it covers 190+ countries and territories and 70+ currencies.",
+          "value": "Payoneer says it covers 190+ countries and territories and 70+ currencies. It does not publish one complete master list of all 190+ supported countries on its pricing page.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-22"
         },
         {
-          "label": "Receiving fees",
-          "value": "Free from another Payoneer balance or a local-currency receiving account. 1% (minimum $1) via a receiving account in a non-local currency. Up to 3.99% + 49 cents when a payer uses a card.",
-          "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-20"
+          "label": "Restricted and sanctioned countries",
+          "value": "Payoneer Terms & Conditions (Nov 2026, section 21.6) bar anyone residing, working or conducting business in any OFAC-sanctioned country, and Payoneer may restrict other countries at its discretion. Payoneer Checkout fraud-prevention docs list Afghanistan, Cuba, Iran, Iraq, North Korea, Somalia, South Sudan, Sudan, Syria, Yemen, Crimea, and the Donetsk and Luhansk regions of Ukraine as sanctioned/unsupported.",
+          "source": "https://pubs.payoneer.com/legal/PayoneerTermsAndConditionsINC_Nov2026.htm",
+          "checkedOn": "2026-12-22"
         },
         {
-          "label": "Withdrawal fees",
-          "value": "1.2% to 4% to a bank account in another currency or country, minimums of up to $20 may apply.",
+          "label": "Monthly fee",
+          "value": "No monthly subscription fee for a standard Payoneer account. Certain account types in specific regions may require an Annual Plan or registration fee, which Payoneer says is disclosed during registration.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "Annual account fee",
-          "value": "$29.95 if the account receives less than $6,000 in 12 consecutive months",
+          "value": "$29.95 USD only if the account receives less than $6,000.00 USD (or equivalent) in any 12 consecutive months. Not charged in the first year for paid annual plans.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-22"
         },
         {
-          "label": "Pakistan registration",
-          "value": "Account types: Individual (no business registration), Sole Proprietor (FBR/NTN) and Company (SECP). Individual needs a government photo ID and selfie, a private residential address proven by a document in your name (no P.O. boxes), and a bank account in the exact registered name (IBAN). Applications are usually reviewed within 3 business days after all documents are submitted. One account per person.",
-          "source": "https://www.payoneer.com/resources/country-guides/payoneer-individual-account-in-pakistan/",
-          "checkedOn": "2026-11-08"
-        },
-        {
-          "label": "Pakistan withdrawals",
-          "value": "Payoneer says Individual accounts can withdraw to a local Pakistani bank account. Pakistan is not on the pricing page's list of countries with a flat local-currency withdrawal fee, so the Pakistan-specific fee is unknown. The pricing page gives a range of 1.2% to 4% for other bank withdrawals.",
+          "label": "Receiving fees (Global Payment Service)",
+          "value": "Free from another Payoneer balance or via a receiving account in your local currency. 1% (minimum $1.00 USD or equivalent) via a receiving account in a non-local currency. 1% from a payer using US ACH bank debit or an EU/UK bank account. Up to 3.99% + $0.49 USD when a payer uses a credit card or US PayPal. Marketplace fees vary by marketplace.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "Same-country local withdrawal",
-          "value": "$1.50 USD to a bank account in the same country in local currency (in listed supported countries including the US, EU, UK, Canada, Australia, Japan, Kenya, Philippines, Singapore and Vietnam).",
-          "source": "https://www.payoneer.com/about/pricing/",
-          "checkedOn": "2026-12-20"
+          "value": "$1.50 USD flat to a bank account in the same country in local currency in listed supported countries (all EU countries, USA, UK, Australia, Bulgaria, Canada, China, Czech Republic, Japan, Kenya, South Korea, Mexico, Malaysia, Norway, New Zealand, Philippines, Poland, Romania, Saudi Arabia, Sweden, Singapore, Thailand, Vietnam and listed UK territories).",
+          "source": "https://www.payoneer.com/pricing/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "International and FX withdrawal fees",
+          "value": "1.2% to 4% to a bank account in another currency or country (with or without currency conversion); a minimum fee of up to $20.00 USD or equivalent may apply in some countries. Moving funds between your own Payoneer currency balances costs 0.50%.",
+          "source": "https://www.payoneer.com/pricing/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Payoneer card fees",
+          "value": "$29.95 USD annual card fee; standard card delivery and additional virtual cards are free. Card purchases without FX are free in the card issuing country or up to 1.8% elsewhere; card purchases with FX are up to 3.5%.",
+          "source": "https://www.payoneer.com/pricing/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Business vs individual accounts",
+          "value": "Supports both individuals/freelancers (no business registration required) and registered businesses (Sole Proprietor and Company). One Payoneer account per person. In India, Payoneer operates as an RBI OPGSP (receive-only; no Payoneer Card issued). Fees for customers in Nigeria carry 7.5% VAT per NRS rules.",
+          "source": "https://pubs.payoneer.com/legal/PayoneerTermsAndConditionsINC_Nov2026.htm",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Pakistan registration and withdrawals",
+          "value": "Available in Pakistan for Individual (no business registration), Sole Proprietor (FBR/NTN) and Company (SECP) accounts (guide last modified Nov 28, 2026). Individual accounts require government photo ID, selfie, proof of private residential address (no PO boxes) and a Pakistani bank account IBAN in the exact registered name; reviews usually take 3 business days. Pakistan is not on the $1.50 flat local-withdrawal list, so the standard 1.2% to 4% bank withdrawal range applies (exact Pakistan rate is shown inside the account; unknown publicly).",
+          "source": "https://www.payoneer.com/resources/country-guides/payoneer-individual-account-in-pakistan/",
+          "checkedOn": "2026-12-22"
         }
       ],
       "sellerCountries": {
@@ -2653,7 +2677,7 @@
           "status": "listed",
           "note": "Payoneer publishes registration guides for Pakistan (Individual, Sole Proprietor, Company), last modified 28 Nov and 1 Sep 2026. Approval is up to Payoneer.",
           "source": "https://www.payoneer.com/resources/country-guides/payoneer-individual-account-in-pakistan/",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-22"
         },
         "nigeria": {
           "status": "unknown",
@@ -2670,6 +2694,38 @@
           "note": "Country eligibility was not verified on Payoneer's site.",
           "source": "https://www.payoneer.com/pricing/"
         }
+      },
+      "seo": {
+        "title": "Payoneer Supported Countries, Fees & Annual Fee (2026)",
+        "description": "Payoneer covers 190+ countries (including Pakistan) with no monthly fee, a $29.95 annual fee if you receive under $6,000 in 12 months, free local-currency receiving accounts (1% non-local), and 1.2% to 4% bank withdrawal fees. Checked 2026-12-22.",
+        "h1": "Payoneer: supported countries, fees and annual account fee",
+        "lede": "Payoneer is a cross-border payments account (not a bank or merchant of record) covering 190+ countries and territories, including Pakistan, with no monthly subscription fee. It charges a $29.95 annual account fee only if you receive less than $6,000 in 12 consecutive months, 0% to 1% on receiving-account inflows, and 1.2% to 4% on most international bank withdrawals.",
+        "faqs": [
+          {
+            "q": "Does Payoneer charge a monthly fee?",
+            "a": "No. Payoneer states that opening a Payoneer account typically does not require a monthly subscription fee. Instead, it charges a $29.95 USD annual account fee only if your account receives less than $6,000.00 USD (or equivalent) in any 12 consecutive months. Certain account types in specific regions may require an Annual Plan or registration fee, which Payoneer discloses during registration. Checked 2026-12-22."
+          },
+          {
+            "q": "Which countries does Payoneer support?",
+            "a": "Payoneer says it operates across 190+ countries and territories and 70+ currencies, though it does not publish a single public list of all 190+ countries on its pricing page. Its Terms & Conditions (Nov 2026) bar anyone residing, working or conducting business in OFAC-sanctioned countries, and its Checkout fraud-prevention docs list Afghanistan, Cuba, Iran, Iraq, North Korea, Somalia, South Sudan, Sudan, Syria, Yemen, Crimea, and the Donetsk and Luhansk regions of Ukraine as sanctioned/unsupported. Local $1.50 flat-fee withdrawals apply to a shorter listed set of countries (EU, US, UK, Canada, Australia, Japan, Kenya, Philippines, Singapore, Vietnam and others). Checked 2026-12-22."
+          },
+          {
+            "q": "Is Payoneer available in Pakistan, and what are the charges?",
+            "a": "Yes. Payoneer publishes official Pakistan registration guides (updated Nov 28, 2026) for Individual (no business registration), Sole Proprietor (FBR/NTN) and Company (SECP) accounts, with withdrawals to a local Pakistani bank account (IBAN in your exact registered name). Pakistan is not on Payoneer's $1.50 flat local-withdrawal list, so the standard 1.2% to 4% bank withdrawal fee range applies (exact per-corridor rates are shown inside your Payoneer account; exact PKR spread is unknown publicly). Receiving via a non-local currency receiving account costs 1% (minimum $1), and the $29.95 annual fee applies if you receive less than $6,000 in 12 months. Checked 2026-12-22."
+          },
+          {
+            "q": "What are Payoneer's fees for receiving money and Global Payment Service?",
+            "a": "On Payoneer's pricing page (checked 2026-12-22): receiving from another Payoneer balance is free; receiving via a receiving account in your local currency is free; receiving via a receiving account in a non-local currency (Global Payment Service) is 1% with a $1.00 USD minimum; US ACH bank debit and EU/UK bank transfers from a payer cost 1%; credit card and US PayPal payments from a payer cost up to 3.99% + $0.49 USD; and marketplace payout fees vary by marketplace."
+          },
+          {
+            "q": "What are Payoneer's international withdrawal and currency conversion fees?",
+            "a": "Withdrawing to a bank account in another currency or country costs 1.2% to 4%, and a minimum fee of up to $20.00 USD or equivalent may apply in some countries. Same-country local-currency withdrawals cost a flat $1.50 USD in listed supported countries (such as the US, UK, EU, Canada, Australia, Kenya, Philippines, Singapore and Vietnam). Converting funds between your own Payoneer currency balances costs 0.50%. Checked 2026-12-22."
+          },
+          {
+            "q": "Can individuals and freelancers use Payoneer, or do I need a registered business?",
+            "a": "Both individuals and registered businesses can use Payoneer. Payoneer offers Individual accounts (no business registration required) for freelancers and remote workers, as well as Sole Proprietor and Company accounts for registered businesses. Only one Payoneer account per person is allowed, and Payoneer is for business/client/marketplace payments rather than personal transfers. Checked 2026-12-22."
+          }
+        ]
       }
     },
     {
@@ -3214,19 +3270,19 @@
           "label": "Starter plan",
           "value": "$297 per year plus state fees. Includes LLC or C Corp formation, EIN, operating agreement, registered agent service and a US business address.",
           "source": "https://help.doola.com/what-is-doola-starter-plan-",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "Other plans",
           "value": "Tax and Compliance $1,999 per year. Business-in-a-Box $2,999 per year or $329 per month. Pulse bookkeeping $300 per year after a 30-day trial.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "Non-US founders",
           "value": "doola says you do not need to be a US citizen and that it serves 175+ countries.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-22"
         }
       ],
       "sellerCountries": {}
@@ -3247,27 +3303,33 @@
       "facts": [
         {
           "label": "Start plan",
-          "value": "$399 one-time list price. On 2026-11-10 the pricing page showed an offer price of $99. Delaware or Wyoming, includes EIN setup. A registered agent and a US address are required separately.",
+          "value": "$399 one-time list price; pricing page shows a $99 offer price plus state fee (end date unknown). Delaware or Wyoming (LLC or C-Corp), includes expedited EIN setup, banking partner access and $350K+ in deals. A registered agent and a US address are required separately.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "Registered agent (Firstbase Agent)",
-          "value": "$299 per state per year on the registered agent page. On 2026-11-10 the pricing page showed $50 monthly or $350 annually for the Agent plan, so confirm with Firstbase. Firstbase says a registered agent is required for incorporation.",
-          "source": "https://www.firstbase.io/registered-agent-service",
-          "checkedOn": "2026-12-20"
+          "value": "$299 per state per year. Firstbase says registered agent services are required for incorporation.",
+          "source": "https://www.firstbase.io/pricing",
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "US address (Mailroom)",
           "value": "Basic: one physical business address in a state of your choice, $35 a month or $315 a year. Premium: an address in NYC, San Francisco or Florida, $50 a month or $350 a year. Firstbase says a US address is required for incorporation.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Compliance and tax plans",
+          "value": "Firstbase One bundle is $199/month billed yearly ($2,388/year). Standalone tax filing is $899/year for a non-US owned single-member LLC (Form 5472 and Pro Forma Form 1120) or $1,799/year for a C-Corp or multi-member LLC.",
+          "source": "https://www.firstbase.io/pricing",
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "Non-US founders",
           "value": "The pricing page says Firstbase serves 190+ countries. Its restricted country list was not checked here.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-22"
         }
       ],
       "sellerCountries": {}
@@ -3290,31 +3352,31 @@
           "label": "LLC formation",
           "value": "$39 plus state fees, first year of registered agent service included",
           "source": "https://www.northwestregisteredagent.com/llc",
-          "checkedOn": "2026-11-10"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "Registered agent renewal",
           "value": "$125 per year, or $100 per state per year for five or more states",
           "source": "https://www.northwestregisteredagent.com/registered-agent",
-          "checkedOn": "2026-11-27"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "Non-US founders",
           "value": "Northwest says you do not need to be a US citizen or set foot in the US to form an LLC.",
           "source": "https://www.northwestregisteredagent.com/llc/non-citizen",
-          "checkedOn": "2026-11-09"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "EIN service",
           "value": "$50 with an SSN. $200 without an SSN. Not included in the $39 formation.",
           "source": "https://www.northwestregisteredagent.com/start-a-business/ein-tax-id",
-          "checkedOn": "2026-11-26"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "Mail forwarding",
           "value": "Commercial business address with a unique suite number. $49 per year with 15 scans, or $99 per year with 20 scans and an office lease. Registered agent service includes 10 free scans a year of non-state mail.",
           "source": "https://www.northwestregisteredagent.com/mail-forwarding",
-          "checkedOn": "2026-11-27"
+          "checkedOn": "2026-12-22"
         }
       ],
       "sellerCountries": {}
@@ -3419,61 +3481,61 @@
           "label": "LLC formation",
           "value": "$399 one-time, with all state and government fees included. Includes a name check, state filing, the first year of registered agent service and help opening a US business bank account.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "Registered agent after year one",
           "value": "$99 per year.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "Ongoing compliance",
           "value": "Pay as you go: state annual report $299 per year, bookkeeping priced by transaction volume, federal tax filing priced by revenue. Or Managed LLC at $149 per month, which covers registered agent, annual reports, bookkeeping and federal tax filing. Formation is billed separately.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "Delaware C Corp",
           "value": "$599 one-time, with Delaware filing and government fees included. Includes the first year of registered agent service, bylaws, the initial board consent, founder stock agreements and the 83(b) election.",
           "source": "https://startglobal.co/corp/",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "States",
           "value": "Any of the 50 states for an LLC. StartGlobal's LLC page says the process takes 1-3 business days.",
           "source": "https://startglobal.co/llc-formation/",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "EIN",
           "value": "Not stated. The pricing and LLC formation pages do not list an EIN as part of the $399 formation (unknown).",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "US business address",
           "value": "Sold separately. US Mailing Address is $9.99 per month or $99 per year with 10 scanned mails a year, extra mail $2.99 each, or $299 per year for unlimited mail.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "Bank account help",
           "value": "Included with formation. StartGlobal says it guides you to remote providers such as Mercury, Wise, Bluevine or Lili, depending on where you live.",
           "source": "https://startglobal.co/llc-formation/business-bank-account/",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "Non-US founders",
           "value": "StartGlobal says you do not need US citizenship, residency, an SSN or a visa, and that it serves founders from 150+ countries.",
           "source": "https://startglobal.co/llc-formation/",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-22"
         },
         {
           "label": "Excluded countries",
           "value": "Its terms bar anyone located in, organized under the laws of, or resident in a country under comprehensive OFAC sanctions, and anyone on an OFAC sanctions list. The terms do not name the countries.",
           "source": "https://startglobal.co/terms/",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-22"
         }
       ],
       "sellerCountries": {}

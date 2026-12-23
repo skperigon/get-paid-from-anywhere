@@ -98,5 +98,6 @@ Forming a US company adds annual state fees and US federal tax filings (such as 
 - [Stripe fees, countries and Managed Payments](/provider/stripe/)
 - [Paddle supported countries](/guides/paddle-supported-countries/)
 - [Dodo Payments supported countries](/guides/dodo-payments-supported-countries/)
+- [Stripe Atlas alternatives](/guides/stripe-atlas-alternatives/)
 - [doola vs Stripe Atlas](/compare/doola-vs-stripe-atlas/)
 - [US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/)

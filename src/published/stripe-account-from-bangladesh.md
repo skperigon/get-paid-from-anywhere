@@ -95,7 +95,7 @@ For a side-by-side of the two open options, see [Polar vs Paddle](/compare/polar
 
 ## What we could not verify
 
-- Payoneer's eligibility and fees for Bangladesh. We did not find a Payoneer page for Bangladesh on payoneer.com this run, so it is unknown here.
+- [Payoneer](/provider/payoneer/) eligibility and fees for Bangladesh. We did not find a Payoneer page for Bangladesh on payoneer.com this run, so it is unknown here.
 - Whether Stripe approves payments for a US company whose founder lives in Bangladesh.
 - Paddle's payout currency and fee for a Bangladeshi bank account.
 

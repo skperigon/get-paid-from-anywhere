@@ -175,6 +175,7 @@ Formation services tracked elsewhere on this site include [doola](/provider/dool
 ## See also
 
 - [All providers compared](/providers/)
+- [Stripe Atlas alternatives for non-US founders](/guides/stripe-atlas-alternatives/)
 - [Mercury for non-US residents: full eligibility and prohibited countries](/guides/mercury-for-non-us-residents/)
 - [Stripe alternatives hub](/stripe-alternatives/)
 - [Mercury](/provider/mercury/)

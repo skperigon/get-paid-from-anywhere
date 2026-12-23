@@ -111,7 +111,7 @@ A US company brings US filing duties and may have tax consequences at home, so s
 ## Banking and payouts
 
 - **Wise:** none of the five countries is on Wise's [list of places it does not serve](https://wise.com/help/articles/2978049/where-can-i-use-wise). Wise confirms business support during sign-up.
-- **Payoneer:** unknown. We have not verified Payoneer's rules for these countries on its site.
+- **[Payoneer](/provider/payoneer/):** unknown. We have not verified Payoneer's country-specific rules for these five countries on its site.
 
 ## Which option fits
 

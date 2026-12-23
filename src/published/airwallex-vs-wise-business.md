@@ -123,4 +123,5 @@ Forming a US company creates annual state and federal filing obligations (such a
 - [Wise Business full facts, fees and countries](/provider/wise-business/)
 - [USD account for a non-US company](/guides/usd-account-for-non-us-company/)
 - [US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/)
+- [Stripe Atlas alternatives for non-US founders](/guides/stripe-atlas-alternatives/)
 - [Stripe alternatives hub](/stripe-alternatives/)

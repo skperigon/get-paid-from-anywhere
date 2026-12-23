@@ -105,6 +105,6 @@ Your Pakistani bank may charge an incoming transfer fee. We did not verify State
 - **Selling courses, eBooks or templates with direct PKR bank payouts:** Gumroad works out of the box if you accept the higher fee.
 - **Selling SaaS or AI tools from Pakistan:** compare [Polar](/provider/polar/), Creem and [Paddle](/provider/paddle/).
 - **Want flat pricing with no non-US card surcharge:** Creem (3.9% + $0.40) or Paddle (5% + $0.50).
-- **Want payouts to Payoneer:** Paddle supports Payoneer payouts; Gumroad does not.
+- **Want payouts to Payoneer:** Paddle supports [Payoneer](/provider/payoneer/) payouts; Gumroad does not.
 
 For more detail, see [Stripe alternatives by country](/stripe-alternatives/), [how to receive international payments in Pakistan](/guides/receive-international-payments-pakistan/), the [Pakistan country page](/country/pakistan/), [Polar vs Gumroad](/compare/polar-vs-gumroad/), [Polar vs Creem](/compare/polar-vs-creem/) and [Polar vs Paddle](/compare/polar-vs-paddle/).
