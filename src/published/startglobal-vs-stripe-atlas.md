@@ -1,7 +1,7 @@
 ---
 order: 307
 idea: 307
-status: ready
+status: published
 path: "compare/startglobal-vs-stripe-atlas"
 title: "StartGlobal vs Stripe Atlas (2026): Cost, LLC vs C-Corp & Stripe Access"
 h1: "StartGlobal vs Stripe Atlas for non-US founders"
