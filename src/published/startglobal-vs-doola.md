@@ -1,6 +1,6 @@
 ---
 order: 308
-status: ready
+status: published
 path: "compare/startglobal-vs-doola"
 title: "StartGlobal vs doola for Non-US Founders (2026): Pricing, EIN & 2-Year Cost"
 h1: "StartGlobal vs doola for non-US founders"
