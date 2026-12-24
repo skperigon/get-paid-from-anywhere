@@ -143,6 +143,7 @@ Country eligibility is a separate gate from product fit. Seller-country detail f
 
 ## See also
 
+- [Open a US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/)
 - [Paddle alternatives](/guides/paddle-alternatives/)
 - [Moving off Lemon Squeezy: alternatives](/guides/lemon-squeezy-alternatives/)
 - [Lemon Squeezy supported countries (closed to new sellers)](/guides/lemon-squeezy-supported-countries/)

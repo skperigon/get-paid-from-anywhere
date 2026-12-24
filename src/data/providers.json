@@ -3263,26 +3263,26 @@
         "value": "No",
         "note": "Formation service.",
         "source": "https://www.doola.com/pricing/",
-        "checkedOn": "2026-10-22"
+        "checkedOn": "2026-12-23"
       },
       "facts": [
         {
           "label": "Starter plan",
           "value": "$297 per year plus state fees. Includes LLC or C Corp formation, EIN, operating agreement, registered agent service and a US business address.",
           "source": "https://help.doola.com/what-is-doola-starter-plan-",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-23"
         },
         {
           "label": "Other plans",
           "value": "Tax and Compliance $1,999 per year. Business-in-a-Box $2,999 per year or $329 per month. Pulse bookkeeping $300 per year after a 30-day trial.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-23"
         },
         {
           "label": "Non-US founders",
           "value": "doola says you do not need to be a US citizen and that it serves 175+ countries.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-23"
         }
       ],
       "sellerCountries": {}
@@ -3474,71 +3474,99 @@
         "value": "No",
         "note": "Formation service.",
         "source": "https://startglobal.co/pricing/",
-        "checkedOn": "2026-12-16"
+        "checkedOn": "2026-12-23"
       },
       "facts": [
         {
           "label": "LLC formation",
           "value": "$399 one-time, with all state and government fees included. Includes a name check, state filing, the first year of registered agent service and help opening a US business bank account.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-23"
         },
         {
           "label": "Registered agent after year one",
           "value": "$99 per year.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-23"
         },
         {
           "label": "Ongoing compliance",
           "value": "Pay as you go: state annual report $299 per year, bookkeeping priced by transaction volume, federal tax filing priced by revenue. Or Managed LLC at $149 per month, which covers registered agent, annual reports, bookkeeping and federal tax filing. Formation is billed separately.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-23"
         },
         {
           "label": "Delaware C Corp",
           "value": "$599 one-time, with Delaware filing and government fees included. Includes the first year of registered agent service, bylaws, the initial board consent, founder stock agreements and the 83(b) election.",
           "source": "https://startglobal.co/corp/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-23"
         },
         {
           "label": "States",
           "value": "Any of the 50 states for an LLC. StartGlobal's LLC page says the process takes 1-3 business days.",
           "source": "https://startglobal.co/llc-formation/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-23"
         },
         {
           "label": "EIN",
           "value": "Not stated. The pricing and LLC formation pages do not list an EIN as part of the $399 formation (unknown).",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-23"
         },
         {
           "label": "US business address",
           "value": "Sold separately. US Mailing Address is $9.99 per month or $99 per year with 10 scanned mails a year, extra mail $2.99 each, or $299 per year for unlimited mail.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-23"
         },
         {
           "label": "Bank account help",
           "value": "Included with formation. StartGlobal says it guides you to remote providers such as Mercury, Wise, Bluevine or Lili, depending on where you live.",
           "source": "https://startglobal.co/llc-formation/business-bank-account/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-23"
         },
         {
           "label": "Non-US founders",
           "value": "StartGlobal says you do not need US citizenship, residency, an SSN or a visa, and that it serves founders from 150+ countries.",
           "source": "https://startglobal.co/llc-formation/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-23"
         },
         {
           "label": "Excluded countries",
           "value": "Its terms bar anyone located in, organized under the laws of, or resident in a country under comprehensive OFAC sanctions, and anyone on an OFAC sanctions list. The terms do not name the countries.",
           "source": "https://startglobal.co/terms/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-23"
         }
       ],
-      "sellerCountries": {}
+      "sellerCountries": {},
+      "seo": {
+        "title": "StartGlobal Review & Pricing (2026): US LLC & C-Corp for Non-US Founders",
+        "h1": "StartGlobal: US LLC and Delaware C-Corp formation for non-US founders",
+        "description": "StartGlobal forms a US LLC in any of the 50 states for $399 one-time (state fees included) or a Delaware C-Corp for $599. Verified pricing, ongoing compliance, EIN status, banking help and country rules. Checked 2026-12-23.",
+        "lede": "StartGlobal forms a US LLC in any of the 50 states for $399 one-time with state filing fees and year-one registered agent included, or a Delaware C-Corp for $599 with founding legal documents and cap table. Non-US founders do not need US citizenship, residency, an SSN or a visa, though StartGlobal's pricing page does not state whether an EIN is included (confirm before paying) and bank or Stripe approval still depends on where you live.",
+        "faqs": [
+          {
+            "q": "How much does StartGlobal cost for a US LLC?",
+            "a": "StartGlobal charges $399 one-time for LLC formation in any of the 50 US states, with state filing fees and the first year of registered agent service included. After year one, registered agent renewal is $99 per year. Optional ongoing compliance is pay-as-you-go (state annual report $299/year, bookkeeping by transaction volume, federal tax filing by revenue) or Managed LLC at $149 per month. Checked 2026-12-23."
+          },
+          {
+            "q": "Can non-US residents form a US LLC with StartGlobal?",
+            "a": "Yes. StartGlobal states on its LLC formation page that you do not need US citizenship, residency, an SSN or a visa, and that it serves founders in 150+ countries. Its terms exclude anyone located in, organized under the laws of, or resident in a country under comprehensive OFAC sanctions, or on an OFAC sanctions list. Checked 2026-12-23."
+          },
+          {
+            "q": "Does StartGlobal include an EIN with LLC formation?",
+            "a": "Not stated. As of 2026-12-23, StartGlobal's pricing and LLC formation pages do not list an IRS EIN as part of the $399 package, so we mark EIN inclusion as unknown. Confirm with StartGlobal before paying if you need EIN filing bundled."
+          },
+          {
+            "q": "Does StartGlobal guarantee a US business bank account?",
+            "a": "No. StartGlobal includes guided bank setup toward remote providers such as Mercury, Wise, Bluevine or Lili depending on where you live, but each bank or fintech runs its own country-of-residence, address and risk checks. Forming an LLC does not override a bank's prohibited-country list. Checked 2026-12-23."
+          },
+          {
+            "q": "How does StartGlobal compare to Stripe Atlas and doola?",
+            "a": "For an LLC, StartGlobal is $399 one-time with state fees included plus $99/year registered agent after year one, and supports all 50 states. Stripe Atlas is $500 one-time plus $100/year after year one for Delaware only and explicitly includes an EIN. doola Starter is $297/year plus state fees and explicitly includes an EIN and a US mailing address. Checked 2026-12-23."
+          }
+        ]
+      }
     },
     {
       "slug": "relay",

@@ -74,3 +74,7 @@ Formation services we track: [doola](/provider/doola/), [Firstbase](/provider/fi
 - Planning a US company: Mercury does not rule out Egyptian residents on its list.
 
 Compare with [Nigeria](/country/nigeria/), [Kenya](/country/kenya/) and [Israel](/country/israel/), or browse [all providers](/providers/).
+
+## See also
+
+- [Open a US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/)

@@ -85,3 +85,7 @@ Formation services we track: [doola](/provider/doola/), [Firstbase](/provider/fi
 - Need Stripe itself: that requires a business in a country Stripe supports, such as a US company. Weigh the extra filing work first.
 
 Compare with [Egypt](/country/egypt/) and [Nigeria](/country/nigeria/), or browse [all providers](/providers/).
+
+## See also
+
+- [Open a US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/)

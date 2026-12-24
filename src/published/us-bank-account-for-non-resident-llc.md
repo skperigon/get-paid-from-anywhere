@@ -3,10 +3,10 @@ order: 22
 idea: 27
 status: published
 path: "guides/us-bank-account-for-non-resident-llc"
-title: "US Bank Account for a Non-Resident LLC (2026): Mercury, Wise, Airwallex & Relay"
-h1: "US bank account for a non-resident LLC"
-description: "Mercury, Wise Business, Airwallex and Relay each have different rules for a US LLC owned by founders living outside the US. What each provider's own eligibility pages say, with sources and a date."
-checkedOn: "2026-12-20"
+title: "Open a US Bank Account for a Non-Resident LLC (2026): Mercury, Wise, Airwallex & Relay"
+h1: "Open a US bank account for a non-resident LLC"
+description: "Non-US founders can open a US business account for a Wyoming, Delaware or New Mexico LLC with Mercury, Wise Business, Airwallex or Relay if their country of residence and address pass each provider's rules. Verified eligibility, fees and country bans. Checked 2026-12-23."
+checkedOn: "2026-12-23"
 sources:
   - "https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account"
   - "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries"
@@ -21,23 +21,27 @@ sources:
   - "https://help.airwallex.com/hc/en-gb/articles/4419267227417-Documents-required-for-companies-in-the-US"
   - "https://help.airwallex.com/hc/en-gb/articles/900001757026-Eligibility-to-open-an-account"
   - "https://relayfi.com/faqs/"
+  - "https://relayfi.com/pricing/"
   - "https://relayfi.com/hc/en-us/articles/10239600121748-Prohibited-Countries/"
   - "https://relayfi.com/hc/en-us/articles/38049251551636-Required-Documents-and-Organization-Details-to-Open-a-Relay-Account-by-Entity-Type/"
   - "https://support.relayfi.com/hc/en-us/articles/38050807932436-How-to-Open-a-Relay-Business-Account"
+  - "https://startglobal.co/pricing/"
 faqs:
   - q: "Can a non-US resident open a US business bank account for a US LLC?"
-    a: "Sometimes. Mercury, Airwallex and Relay all say they support US-registered companies with non-US founders, subject to country lists, address rules and application review. Wise Business can give US companies USD account details in eligible cases, but Wise is a money services business, not a bank. Approval is never guaranteed. Checked on 2026-12-20."
-  - q: "Does forming a Wyoming or Delaware LLC guarantee Mercury approval?"
-    a: "No. Mercury requires a US-formed company, but it also blocks founders who live in countries on its prohibited list. The state of formation does not remove a residence ban. Mercury also rejects registered agent, P.O. box and UPS Store addresses as the principal place of business."
+    a: "Yes, in eligible countries. Mercury, Airwallex and Relay all support US-registered LLCs with non-US founders if the owners' countries of residence, business address and industry pass each provider's review. Wise Business also offers USD receiving details for eligible businesses, though Wise is a money services business rather than a bank. Approval is never guaranteed. Checked 2026-12-23."
+  - q: "Can I open a US bank account for a New Mexico, Wyoming or Delaware LLC as a non-resident?"
+    a: "Yes, if your country of residence and operating address pass the provider's checks. Mercury, Airwallex, Wise Business and Relay do not restrict US LLCs to a single formation state, so a New Mexico, Wyoming or Delaware LLC follows the same rules. However, forming in any state does not override a country-of-residence ban or let you use a registered agent address where a physical operating address is required. Checked 2026-12-23."
+  - q: "Do I need a US LLC to get a USD business account?"
+    a: "Not always. If you have a company registered outside the US and only want USD receiving details, Wise Business, Payoneer and Airwallex (in its supported registration countries) can provide USD accounts without a US LLC. Mercury and Relay require a US-formed company. Checked 2026-12-23."
   - q: "Which of Mercury, Wise, Airwallex and Relay is a real bank?"
-    a: "None of Mercury, Wise or Airwallex is an FDIC-insured bank on its own. Mercury says banking services are provided through Choice Financial Group and Column N.A., Members FDIC. Relay's [pricing page](https://relayfi.com/pricing/) (checked 2026-12-20) lists Starter at $0/month (1.26% APY on savings), Grow at $30/month (1.99% APY) and Scale at $90/month discounted ($120 list, 3.42% APY). Relay says deposits are available through Thread Bank, Member FDIC. Wise says it is a money services business."
+    a: "None of them is an FDIC-insured bank on its own. Mercury provides banking through Choice Financial Group and Column N.A., Members FDIC, with a $0/month base plan. Relay provides deposits through Thread Bank, Member FDIC, with Starter at $0/month, Grow at $30/month and Scale at $90/month discounted ($120 list). Wise is a money services business, and Airwallex is a fintech business account and payments provider. Checked 2026-12-23."
   - q: "I live in Pakistan, Nigeria, Bangladesh or Nepal. Which options are out?"
-    a: "Mercury lists all four as prohibited by residence. Relay lists Pakistan and Nigeria on its prohibited countries page (citizenship or residency). Wise lists Pakistan, Nigeria and Bangladesh among places where USD account details are unavailable by address. Airwallex can onboard a US-registered company, but no owner or UBO may live in a restricted country or territory on Airwallex's list. Confirm each list before you apply."
+    a: "Mercury lists all four as prohibited by residence. Relay lists Pakistan and Nigeria on its prohibited countries page (citizenship or residency). Wise lists Pakistan, Nigeria and Bangladesh among places where USD account details are unavailable by address. Airwallex can onboard a US-registered company only if no owner or UBO lives in a restricted country on Airwallex's list. Confirm each list on the day you apply. Checked 2026-12-23."
 ---
 
-A US LLC does not automatically come with a US bank account. Mercury, Wise Business, Airwallex and Relay each publish their own rules for non-resident owners. Facts below come from those pages, checked on 2026-12-20. Eligibility changes, and applying does not guarantee approval, so verify with the provider before you rely on any option.
+Yes, a non-US resident can open a US business account for a Wyoming, Delaware or New Mexico LLC remotely through Mercury, Airwallex, Wise Business or Relay, provided your country of residence and operating address pass that provider's checks. None of these providers guarantees approval, and forming a US LLC does not bypass a country-of-residence ban.
 
-This page is about business accounts for a US-registered company. It is not tax, legal or immigration advice. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.
+If you do not want to form a US LLC and just want USD receiving details for a company registered in your home country, read [USD account for a non-US company](/guides/usd-account-for-non-us-company/) first. If you still need to form a non-resident US LLC before applying, compare [StartGlobal](/provider/startglobal/) and [Stripe Atlas](/compare/startglobal-vs-stripe-atlas/) or see [US LLC for Stripe](/guides/us-llc-for-stripe/).
 
 ## What usually decides eligibility
 
@@ -51,7 +55,7 @@ Registered agent addresses, P.O. boxes and virtual mailboxes are commonly reject
 
 ## Options compared
 
-| Provider (checked 2026-12-20) | What it is | US LLC with non-resident owners? | Country gate | Address notes |
+| Provider (checked 2026-12-23) | What it is | US LLC with non-resident owners? | Country gate | Address notes |
 | --- | --- | --- | --- | --- |
 | [Mercury](/provider/mercury/) | Fintech. Banking via partner banks | Yes, if eligibility and country rules pass | Founders living in listed countries are blocked (residence, not citizenship) | Principal place of business can be US or international; registered agent, P.O. box and UPS Store addresses are not accepted |
 | [Wise Business](/provider/wise-business/) | Money services business with multi-currency balances and local receiving details | Limited companies are a supported type. Wise confirms business-country support during sign-up | Wise has a list of places it does not serve. Separate rules limit who can get USD account details | Trading address must be a physical location. PO boxes, registration agencies and similar virtual addresses are not accepted |
@@ -72,13 +76,13 @@ Mercury's [eligibility page](https://support.mercury.com/hc/en-us/articles/28770
 
 Mercury's [prohibited countries page](https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries) says it cannot open accounts for founders who live in, or businesses that operate or do business in, the listed countries and regions. The rule is based on residence, not citizenship. Citizens of a listed country who currently reside elsewhere may still be eligible after review.
 
-Sanctioned entries on that page (checked 2026-12-20): Cuba, Iran, North Korea, and Russian-occupied regions of Ukraine (Crimea, Donetsk, Kherson, Luhansk, Zaporizhzhia).
+Sanctioned entries on that page (checked 2026-12-23): Cuba, Iran, North Korea, and Russian-occupied regions of Ukraine (Crimea, Donetsk, Kherson, Luhansk, Zaporizhzhia).
 
-Prohibited countries on that page (checked 2026-12-20): Afghanistan, Albania, Angola, Bangladesh, Belarus, Bhutan, Bosnia and Herzegovina, Burkina Faso, Burundi, Cambodia, Cameroon, Central African Republic, Congo (the Democratic Republic of the), Congo (the), Croatia, Eritrea, Gambia, Haiti, Indonesia, Iraq, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Maldives, Mali, Mozambique, Myanmar (Burma), Nepal, Nicaragua, Nigeria, Pakistan, Palestine (State of), Philippines, Russia, Somalia, South Sudan, Sudan, Syria, Ukraine, Uzbekistan, Vanuatu, Venezuela, Vietnam, Yemen, Zimbabwe.
+Prohibited countries on that page (checked 2026-12-23): Afghanistan, Albania, Angola, Bangladesh, Belarus, Bhutan, Bosnia and Herzegovina, Burkina Faso, Burundi, Cambodia, Cameroon, Central African Republic, Congo (the Democratic Republic of the), Congo (the), Croatia, Eritrea, Gambia, Haiti, Indonesia, Iraq, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Maldives, Mali, Mozambique, Myanmar (Burma), Nepal, Nicaragua, Nigeria, Pakistan, Palestine (State of), Philippines, Russia, Somalia, South Sudan, Sudan, Syria, Ukraine, Uzbekistan, Vanuatu, Venezuela, Vietnam, Yemen, Zimbabwe.
 
 ### Mercury status for 14 founder markets
 
-| Country | Mercury by residence (checked 2026-12-20) |
+| Country | Mercury by residence (checked 2026-12-23) |
 | --- | --- |
 | [India](/country/india/) | Not on prohibited list |
 | [Pakistan](/country/pakistan/) | Prohibited |
@@ -97,7 +101,7 @@ Prohibited countries on that page (checked 2026-12-20): Afghanistan, Albania, An
 
 Source: [Mercury prohibited countries](https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries). Passing the country check still requires a US company, a valid principal address, and application approval.
 
-Mercury's [pricing page](https://mercury.com/pricing) lists a $0 base plan, Mercury Plus at $35 per month or $29.90 a month with annual pricing (rechecked 2026-12-20), free USD ACH, domestic wires and USD international wires on the plans shown, and a 1% currency exchange fee on non-USD international wires.
+Mercury's [pricing page](https://mercury.com/pricing) lists a $0 base plan, Mercury Plus at $35 per month or $29.90 a month with annual pricing (rechecked 2026-12-23), free USD ACH, domestic wires and USD international wires on the plans shown, and a 1% currency exchange fee on non-USD international wires.
 
 ## Wise Business
 
@@ -149,7 +153,7 @@ Relay's [FAQ](https://relayfi.com/faqs/) says it supports US corporations, LLCs,
 
 Relay's own [How to open a Relay account](https://support.relayfi.com/hc/en-us/articles/38050807932436-How-to-Open-a-Relay-Business-Account) page says every beneficial owner must have a valid SSN. That conflicts with the required-documents page, which allows a passport number. Treat SSN requirements for non-US owners as unknown until Relay confirms your case.
 
-Relay's [pricing page](https://relayfi.com/pricing/) (checked 2026-12-20) lists Starter at $0/month (1.26% APY on savings), Grow at $30/month (1.99% APY) and Scale at $90/month discounted ($120 list, 3.42% APY). Relay says deposits are available through Thread Bank, Member FDIC.
+Relay's [pricing page](https://relayfi.com/pricing/) (checked 2026-12-23) lists Starter at $0/month (1.26% APY on savings), Grow at $30/month (1.99% APY) and Scale at $90/month discounted ($120 list, 3.42% APY). Relay says deposits are available through Thread Bank, Member FDIC.
 
 ## How to choose
 
@@ -170,9 +174,18 @@ If your country of residence is blocked at one provider, another provider's list
 - Expect manual review. Meeting the published rules does not guarantee approval.
 - Country lists, fees and partner banks change. Re-check the linked pages on the day you apply.
 
-Formation services tracked elsewhere on this site include [doola](/provider/doola/), [Firstbase](/provider/firstbase/), [Northwest Registered Agent](/provider/northwest-registered-agent/) and [StartGlobal](/provider/startglobal/). This page does not treat their marketing claims about bank partners as eligibility proof.
+## If you still need a US LLC first
+
+You need a formed US company and an IRS EIN before applying to Mercury, Relay, Airwallex US or Wise Business (US). Formation services tracked on this site include [StartGlobal](/provider/startglobal/) ($399 one-time all-in for any of the 50 states; [visit StartGlobal](https://startglobal.co/?via=founderpayouts), affiliate link), [doola](/provider/doola/) ($297/year plus state fees, includes EIN and US address), [Stripe Atlas](/provider/stripe-atlas/) ($500 one-time, Delaware only), [Firstbase](/provider/firstbase/) and [Northwest Registered Agent](/provider/northwest-registered-agent/). See [StartGlobal vs Stripe Atlas](/compare/startglobal-vs-stripe-atlas/) and [US LLC for Stripe](/guides/us-llc-for-stripe/) for full side-by-side details. This page does not treat any formation service's marketing claims about bank partners as eligibility proof.
+
+Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them. Verify eligibility, country lists and fees directly with each provider before you apply.
 
 ## See also
+
+- [USD account for a non-US company (no US LLC required)](/guides/usd-account-for-non-us-company/)
+- [US LLC for Stripe: what Stripe actually requires](/guides/us-llc-for-stripe/)
+- [StartGlobal vs Stripe Atlas for non-US founders](/compare/startglobal-vs-stripe-atlas/)
+- [StartGlobal provider facts](/provider/startglobal/)
 
 - [All providers compared](/providers/)
 - [Stripe Atlas alternatives for non-US founders](/guides/stripe-atlas-alternatives/)
