@@ -107,4 +107,4 @@ Your Pakistani bank may charge an incoming transfer fee. We did not verify State
 - **Want flat pricing with no non-US card surcharge:** Creem (3.9% + $0.40) or Paddle (5% + $0.50).
 - **Want payouts to Payoneer:** Paddle supports [Payoneer](/provider/payoneer/) payouts; Gumroad does not.
 
-For more detail, see [Stripe alternatives by country](/stripe-alternatives/), [how to receive international payments in Pakistan](/guides/receive-international-payments-pakistan/), the [Pakistan country page](/country/pakistan/), [Polar vs Gumroad](/compare/polar-vs-gumroad/), [Polar vs Creem](/compare/polar-vs-creem/) and [Polar vs Paddle](/compare/polar-vs-paddle/).
+For more detail, see [Stripe alternatives by country](/stripe-alternatives/), [how to receive international payments in Pakistan](/guides/receive-international-payments-pakistan/), the [Pakistan country page](/country/pakistan/), [Polar vs Gumroad](/compare/polar-vs-gumroad/), [Polar vs Creem](/compare/polar-vs-creem/) and [Polar vs Paddle](/compare/polar-vs-paddle/) and our [digital products payment guide](/sell/digital-products/).

@@ -1726,49 +1726,49 @@
           "label": "Eligibility rule",
           "value": "Individuals: country of government ID. Entities: incorporation country plus the ID country of every director and beneficial owner. Dodo says registering a company in a supported country does not by itself make you eligible.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "Grandfathered countries",
           "value": "Since March 23, 2026, merchants from Bangladesh, Egypt, Equatorial Guinea, Eritrea, Marshall Islands, Micronesia, Morocco, Nauru, Nigeria, Tuvalu and Ukraine who joined before the change are kept. New merchants from these countries are not eligible.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "What does not count",
           "value": "Dodo says tax residence, a residence permit and a local bank account are helpful but do not replace a government ID issued by a listed country. If a director or beneficial owner can only verify with an ID from an unlisted country, the account cannot be onboarded.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "Accepted countries count",
           "value": "177 countries and territories on the accepted list. Dodo says payouts are only available in listed countries and the list changes in line with FATF, OFAC, UN and EU AML/CFT directives.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "Fees",
           "value": "4% + 40 cents for US domestic cards and wallets, plus 1.5% for international cards and APMs and 0.5% for subscriptions, addons and usage-based billing. India domestic INR: 4% + 15 cents. PayPal and BNPL add 3%.",
           "source": "https://dodopayments.com/pricing",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "Other fees",
           "value": "Disputes $30. Refunds $1. USD SWIFT payouts $25.",
           "source": "https://dodopayments.com/pricing",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "Payout fees",
           "value": "Standard payouts free, with a $5 fee if the payout is under $1,000. Standard FX on non-USD settlements. USD SWIFT payouts $25.",
           "source": "https://dodopayments.com/pricing",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "Bank debits",
           "value": "ACH (US, USD) and SEPA (Eurozone, EUR) direct debit: flat 1.5%, capped at $15 or 15 euros, one-time payments only. Replaces the card fee, with no international or subscription surcharge.",
           "source": "https://dodopayments.com/pricing",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "Product rules",
@@ -1798,13 +1798,13 @@
           "label": "Recovery and dispute prevention",
           "value": "Abandoned cart recovery, subscription dunning and payment retries are free to enable, with 5% charged on recovered revenue. Visa RDR $18 per dispute, Ethoca alerts $27 per alert, dispute deflections $15 each when a dispute is deflected.",
           "source": "https://dodopayments.com/pricing",
-          "checkedOn": "2026-11-17"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "India domestic rate",
           "value": "4% + 15 cents for Indian debit and credit cards and UPI payments in INR, plus international payment fees. Dodo accepts UPI, Indian cards (Visa, Mastercard, RuPay) and Apple Pay from buyers in India.",
           "source": "https://dodopayments.com/pricing",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-24"
         }
       ],
       "sellerCountries": {
@@ -3303,33 +3303,33 @@
       "facts": [
         {
           "label": "Start plan",
-          "value": "$399 one-time list price; pricing page shows a $99 offer price plus state fee (end date unknown). Delaware or Wyoming (LLC or C-Corp), includes expedited EIN setup, banking partner access and $350K+ in deals. A registered agent and a US address are required separately.",
+          "value": "$399 one-time list price; pricing page shows a $99 offer price plus state fee (end date unknown). Delaware or Wyoming (LLC or C-Corp), includes expedited EIN setup (Form SS-4 and Form 8821, no SSN or ITIN required), banking partner access and $350K+ in deals. A registered agent and a US address are required separately.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "Registered agent (Firstbase Agent)",
           "value": "$299 per state per year. Firstbase says registered agent services are required for incorporation.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "US address (Mailroom)",
           "value": "Basic: one physical business address in a state of your choice, $35 a month or $315 a year. Premium: an address in NYC, San Francisco or Florida, $50 a month or $350 a year. Firstbase says a US address is required for incorporation.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "Compliance and tax plans",
           "value": "Firstbase One bundle is $199/month billed yearly ($2,388/year). Standalone tax filing is $899/year for a non-US owned single-member LLC (Form 5472 and Pro Forma Form 1120) or $1,799/year for a C-Corp or multi-member LLC.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "Non-US founders",
           "value": "The pricing page says Firstbase serves 190+ countries. Its restricted country list was not checked here.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-24"
         }
       ],
       "sellerCountries": {}
@@ -3481,43 +3481,43 @@
           "label": "LLC formation",
           "value": "$399 one-time, with all state and government fees included. Includes a name check, state filing, the first year of registered agent service and help opening a US business bank account.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-23"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "Registered agent after year one",
           "value": "$99 per year.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-23"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "Ongoing compliance",
           "value": "Pay as you go: state annual report $299 per year, bookkeeping priced by transaction volume, federal tax filing priced by revenue. Or Managed LLC at $149 per month, which covers registered agent, annual reports, bookkeeping and federal tax filing. Formation is billed separately.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-23"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "Delaware C Corp",
           "value": "$599 one-time, with Delaware filing and government fees included. Includes the first year of registered agent service, bylaws, the initial board consent, founder stock agreements and the 83(b) election.",
           "source": "https://startglobal.co/corp/",
-          "checkedOn": "2026-12-23"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "States",
           "value": "Any of the 50 states for an LLC. StartGlobal's LLC page says the process takes 1-3 business days.",
           "source": "https://startglobal.co/llc-formation/",
-          "checkedOn": "2026-12-23"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "EIN",
           "value": "Not stated. The pricing and LLC formation pages do not list an EIN as part of the $399 formation (unknown).",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-23"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "US business address",
           "value": "Sold separately. US Mailing Address is $9.99 per month or $99 per year with 10 scanned mails a year, extra mail $2.99 each, or $299 per year for unlimited mail.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-23"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "Bank account help",
@@ -3669,7 +3669,7 @@
         "value": "No",
         "note": "Sellfy says it is not the merchant of record and that you are the merchant of record for all your transactions. You handle tax collection and compliance yourself.",
         "source": "https://docs.sellfy.com/article/366-merchant-of-record",
-        "checkedOn": "2026-12-22"
+        "checkedOn": "2026-12-24"
       },
       "facts": [
         {
@@ -3682,13 +3682,13 @@
           "label": "Plans",
           "value": "Starter $29 a month, or $22 a month billed yearly, up to $10,000 in sales per year. Business $79 a month, or $59 a month billed yearly, up to $50,000. Premium $159 a month, or $119 a month billed yearly, up to $200,000. 14-day free trial, no card required.",
           "source": "https://sellfy.com/pricing/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "Transaction fees",
           "value": "Sellfy charges 0% transaction fees on every plan. Stripe or PayPal charge their own processing fees, which Sellfy says average 2.9% + 30 cents per transaction.",
           "source": "https://docs.sellfy.com/article/42-how-to-receive-payments-from-customers",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "Sales limits",
@@ -3698,15 +3698,15 @@
         },
         {
           "label": "Free trial",
-          "value": "You can build a store during the 14-day trial, but checkout is not enabled, so you cannot take payments until you subscribe to a paid plan.",
+          "value": "You can build a store during the 14-day trial, but checkout is not enabled, so you cannot take payments until you subscribe to a paid plan. Sellfy offers a 30-day money-back guarantee on your subscription.",
           "source": "https://docs.sellfy.com/article/42-how-to-receive-payments-from-customers",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "Payment methods",
           "value": "Stripe and PayPal only. Stripe takes credit and debit cards, Apple Pay and Google Pay. PayPal takes PayPal accounts, cards and local European methods such as iDEAL. Sellfy says it does not support extra Stripe services such as Alipay, and offers no other payment methods.",
           "source": "https://docs.sellfy.com/article/42-how-to-receive-payments-from-customers",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-24"
         },
         {
           "label": "Payouts",

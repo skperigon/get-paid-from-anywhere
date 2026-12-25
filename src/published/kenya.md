@@ -84,4 +84,4 @@ Formation services we track: [Stripe Atlas](/provider/stripe-atlas/), [doola](/p
 - **Wise:** Kenya is not on Wise's [list of places it does not serve](https://wise.com/help/articles/2978049/where-can-i-use-wise). Wise confirms business eligibility during sign-up.
 - **Payoneer:** unknown. We have not verified Payoneer's rules for Kenya on its site.
 
-Compare with [South Africa](/country/south-africa/) and [Nigeria](/country/nigeria/), or browse [all providers](/providers/).
+Compare with [South Africa](/country/south-africa/), [Nigeria](/country/nigeria/) and [Dodo Payments supported countries](/guides/dodo-payments-supported-countries/), or browse [all providers](/providers/).

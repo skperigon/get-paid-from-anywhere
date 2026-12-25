@@ -144,4 +144,6 @@ Approval is up to each provider. Confirm your country and product with them befo
 - [Polar vs Stripe](/compare/polar-vs-stripe/)
 - [Paddle alternatives](/guides/paddle-alternatives/)
 - [Lemon Squeezy alternatives (closing Mar 2027)](/guides/lemon-squeezy-alternatives/)
+- [Selling digital products (MoR vs store builders)](/sell/digital-products/)
+- [Dodo Payments supported countries](/guides/dodo-payments-supported-countries/)
 - [All providers compared](/providers/)

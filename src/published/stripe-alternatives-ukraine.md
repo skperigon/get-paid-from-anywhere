@@ -51,7 +51,7 @@ Payout costs come on top of the sale fee:
 - Creem's payout fee is 7 EUR/USD or 1% of the payout, whichever is higher.
 - Dodo Payments decides eligibility by the country that issued the government ID you verify with, not by where the company is registered.
 
-Compare the options in more detail: [Polar vs Creem](/compare/polar-vs-creem/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/) and [Polar alternatives](/guides/polar-alternatives/).
+Compare the options in more detail: [Polar vs Creem](/compare/polar-vs-creem/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/), [Dodo Payments supported countries](/guides/dodo-payments-supported-countries/) and [Polar alternatives](/guides/polar-alternatives/).
 
 ## Route 2: a US company and a US bank account
 
