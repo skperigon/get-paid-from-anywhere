@@ -1,7 +1,7 @@
 ---
 order: 309
 idea: 309
-status: ready
+status: published
 path: "compare/startglobal-vs-firstbase"
 title: "StartGlobal vs Firstbase (2026): Real 2-Year Cost for Non-US Founders"
 h1: "StartGlobal vs Firstbase for non-US founders"
