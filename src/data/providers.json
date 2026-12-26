@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-11-08",
+  "checkedOn": "2026-12-25",
   "statusLegend": {
     "listed": "The provider's own page lists this country as supported.",
     "not-excluded": "The country is not on the provider's published list of unsupported countries.",
@@ -23,26 +23,26 @@
         "value": "No (by default)",
         "note": "Stripe's pricing page lists Managed Payments, its merchant of record service, at 3.5% per successful transaction in addition to Payments fees.",
         "source": "https://stripe.com/pricing",
-        "checkedOn": "2026-11-15"
+        "checkedOn": "2026-12-25"
       },
       "facts": [
         {
           "label": "Countries",
           "value": "51 countries listed on Stripe's global availability page. Some carry labels: India and Indonesia are marked Preview. Cote d'Ivoire, Ghana, Kenya, Nigeria and South Africa are marked Extended network.",
           "source": "https://stripe.com/global",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "India",
           "value": "Stripe says new accounts in India are invite-only. Businesses request an invite through Stripe Sales.",
           "source": "https://support.stripe.com/questions/stripe-accounts-are-invite-only-in-india",
-          "checkedOn": "2026-11-15"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Standard card fee (US pricing page)",
           "value": "2.9% + 30 cents per successful domestic card transaction",
           "source": "https://stripe.com/pricing",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Dispute fee (US pricing page)",
@@ -54,7 +54,7 @@
           "label": "Managed Payments eligibility",
           "value": "Stripe merchant of record product for digital goods: software, video games, digital media, online courses and training, and electronically supplied services. Physical goods, professional services and live in-person events are not supported. Business must be based in one of 37 supported locations: US, Canada, 31 European countries, Australia, Hong Kong, Japan or Singapore. Direct integrations only; Connect platforms and Express accounts are not supported.",
           "source": "https://docs.stripe.com/payments/managed-payments/eligibility",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Managed Payments and services",
@@ -72,25 +72,25 @@
           "label": "Managed Payments fee (US pricing page)",
           "value": "3.5% per successful Managed Payments transaction, in addition to Payments fees",
           "source": "https://stripe.com/pricing",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Billing fee (US pricing page)",
           "value": "Pay as you go: 0.7% of Billing volume. Pay monthly plans start at $620 per month on a 1-year contract",
           "source": "https://stripe.com/pricing",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Invoicing fee (US pricing page)",
           "value": "Invoicing Starter: 0.4% per paid invoice.",
           "source": "https://stripe.com/pricing",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Stripe Tax (US pricing page)",
           "value": "Basic: 0.5% per transaction where you are registered (no-code integration) or $0.50 per transaction (API integration)",
           "source": "https://stripe.com/pricing",
-          "checkedOn": "2026-11-17"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Payouts (US pricing page)",
@@ -604,6 +604,38 @@
           "source": "https://stripe.com/global",
           "checkedOn": "2026-12-15"
         }
+      },
+      "seo": {
+        "title": "Stripe Supported Countries, International Fees & Alternatives (2026)",
+        "description": "Stripe lists 51 supported countries (India and Indonesia in Preview; Kenya, Nigeria, Ghana, South Africa and Cote d'Ivoire on Extended network; Saudi Arabia and Lebanon not listed). US domestic cards cost 2.9% + 30c, international cards +1.5% (+1% FX). Checked 2026-12-25.",
+        "h1": "Stripe: supported countries, international payment fees and non-US options",
+        "lede": "Stripe lists 51 supported countries on its global availability page (including 2 in Preview and 5 on its Extended network), and lets businesses in supported countries accept international payments from buyers worldwide. US standard card fees are 2.9% + 30 cents domestic (+1.5% for international cards and +1% if currency conversion is required); founders in unsupported countries use a merchant of record or form a US LLC to qualify for a US Stripe account.",
+        "faqs": [
+          {
+            "q": "Which countries does Stripe support?",
+            "a": "On 2026-12-25, Stripe's global availability page listed 51 countries and regions. Most are standard supported markets across North America, Europe, Asia-Pacific and Latin America (US, Canada, UK, EU, Australia, New Zealand, Singapore, Hong Kong, Japan, Malaysia, Thailand, UAE, Brazil, Mexico and others). Two are marked Preview (India, where new accounts are invite-only, and Indonesia). Five are marked Extended network: Cote d'Ivoire, Ghana, Kenya, Nigeria and South Africa. Countries such as Pakistan, Bangladesh, Egypt, Saudi Arabia, Lebanon, Turkey, Vietnam and the Philippines are not listed."
+          },
+          {
+            "q": "Does Stripe work in Kenya, Saudi Arabia or Lebanon?",
+            "a": "On 2026-12-25, Kenya was listed on Stripe's global availability page with the Extended network label (not standard direct Stripe availability). Neither Saudi Arabia nor Lebanon was listed on Stripe's global availability page. Founders in unlisted countries either use a merchant of record that pays out to their country or form a US company that meets Stripe's US account requirements."
+          },
+          {
+            "q": "What are Stripe's fees for international payments?",
+            "a": "On Stripe's US pricing page (checked 2026-12-25), standard domestic card payments cost 2.9% + $0.30 per successful charge. International cards add +1.5%, and currency conversion adds +1% when required. Disputes cost $15 per dispute. Refunds return no original processing or currency conversion fees."
+          },
+          {
+            "q": "Is Stripe a merchant of record?",
+            "a": "Not by default. Standard Stripe Payments makes you the merchant of record responsible for global sales tax and VAT. Stripe also offers Managed Payments, its merchant of record product for digital goods, at 3.5% per successful transaction on top of Payments fees, for businesses based in 37 supported locations using direct integrations only (physical goods and professional services are excluded). Checked 2026-12-25."
+          },
+          {
+            "q": "How does Stripe overseas acquiring or accepting global cards work?",
+            "a": "Once your business has an approved Stripe account in one of Stripe's supported countries, Stripe says you can accept payments from customers anywhere in the world across 125+ payment methods. On the US pricing schedule, non-US cards carry a +1.5% international card fee plus +1% if currency conversion is needed. You still need a qualifying legal entity and bank account in a Stripe-supported country to open the account."
+          },
+          {
+            "q": "Can a non-US founder use a US LLC to get a Stripe account?",
+            "a": "Yes, if you meet Stripe's US account requirements: a US-registered entity, an EIN, a US business bank account, and a verifiable physical US business address (a PO box does not qualify, and a registered agent address alone is often not enough). Founders who form a US LLC often compare formation services such as StartGlobal, doola, Firstbase, Stripe Atlas and Northwest Registered Agent before applying, and check our US LLC for Stripe guide."
+          }
+        ]
       }
     },
     {
@@ -1104,19 +1136,19 @@
           "label": "Seller countries",
           "value": "118 countries and territories where Polar can pay out through Stripe Connect Express, per Polar's supported countries list. Polar's FAQ says this works in places where Stripe Payments is unavailable or invite-only, such as India and Pakistan.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Fees",
           "value": "Starter (free): 5% + 50 cents. Pro ($20/month): 3.8% + 40 cents. Growth ($100/month): 3.6% + 35 cents. Scale ($400/month): 3.4% + 30 cents. International cards (issued outside the US, including cards saved in Link) +1.5%. Calculated on total paid, tax included.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Dispute fee",
           "value": "$15 per dispute, deducted whatever the outcome.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Payout fees",
@@ -1128,13 +1160,13 @@
           "label": "Early Member rate",
           "value": "Organizations created before May 27, 2026: 4% + 40 cents, plus 0.5% on subscriptions while they stay on Early Member.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Subscription fee",
           "value": "No separate subscription fee on Starter, Pro, Growth or Scale. Early Member orgs created before May 27, 2026 pay +0.5% on subscriptions while they stay on Early Member.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Product rules",
@@ -3352,31 +3384,31 @@
           "label": "LLC formation",
           "value": "$39 plus state fees, first year of registered agent service included",
           "source": "https://www.northwestregisteredagent.com/llc",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Registered agent renewal",
           "value": "$125 per year, or $100 per state per year for five or more states",
           "source": "https://www.northwestregisteredagent.com/registered-agent",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Non-US founders",
           "value": "Northwest says you do not need to be a US citizen or set foot in the US to form an LLC.",
           "source": "https://www.northwestregisteredagent.com/llc/non-citizen",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "EIN service",
           "value": "$50 with an SSN. $200 without an SSN. Not included in the $39 formation.",
           "source": "https://www.northwestregisteredagent.com/start-a-business/ein-tax-id",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Mail forwarding",
           "value": "Commercial business address with a unique suite number. $49 per year with 15 scans, or $99 per year with 20 scans and an office lease. Registered agent service includes 10 free scans a year of non-state mail.",
           "source": "https://www.northwestregisteredagent.com/mail-forwarding",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-25"
         }
       ],
       "sellerCountries": {}
@@ -3481,61 +3513,61 @@
           "label": "LLC formation",
           "value": "$399 one-time, with all state and government fees included. Includes a name check, state filing, the first year of registered agent service and help opening a US business bank account.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Registered agent after year one",
           "value": "$99 per year.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Ongoing compliance",
           "value": "Pay as you go: state annual report $299 per year, bookkeeping priced by transaction volume, federal tax filing priced by revenue. Or Managed LLC at $149 per month, which covers registered agent, annual reports, bookkeeping and federal tax filing. Formation is billed separately.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Delaware C Corp",
           "value": "$599 one-time, with Delaware filing and government fees included. Includes the first year of registered agent service, bylaws, the initial board consent, founder stock agreements and the 83(b) election.",
           "source": "https://startglobal.co/corp/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "States",
           "value": "Any of the 50 states for an LLC. StartGlobal's LLC page says the process takes 1-3 business days.",
           "source": "https://startglobal.co/llc-formation/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "EIN",
           "value": "Not stated. The pricing and LLC formation pages do not list an EIN as part of the $399 formation (unknown).",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "US business address",
           "value": "Sold separately. US Mailing Address is $9.99 per month or $99 per year with 10 scanned mails a year, extra mail $2.99 each, or $299 per year for unlimited mail.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Bank account help",
           "value": "Included with formation. StartGlobal says it guides you to remote providers such as Mercury, Wise, Bluevine or Lili, depending on where you live.",
           "source": "https://startglobal.co/llc-formation/business-bank-account/",
-          "checkedOn": "2026-12-23"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Non-US founders",
           "value": "StartGlobal says you do not need US citizenship, residency, an SSN or a visa, and that it serves founders from 150+ countries.",
           "source": "https://startglobal.co/llc-formation/",
-          "checkedOn": "2026-12-23"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Excluded countries",
           "value": "Its terms bar anyone located in, organized under the laws of, or resident in a country under comprehensive OFAC sanctions, and anyone on an OFAC sanctions list. The terms do not name the countries.",
           "source": "https://startglobal.co/terms/",
-          "checkedOn": "2026-12-23"
+          "checkedOn": "2026-12-25"
         }
       ],
       "sellerCountries": {},
@@ -3682,7 +3714,7 @@
           "label": "Plans",
           "value": "Starter $29 a month, or $22 a month billed yearly, up to $10,000 in sales per year. Business $79 a month, or $59 a month billed yearly, up to $50,000. Premium $159 a month, or $119 a month billed yearly, up to $200,000. 14-day free trial, no card required.",
           "source": "https://sellfy.com/pricing/",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "Transaction fees",
@@ -3724,7 +3756,7 @@
           "label": "Seller countries",
           "value": "Sellfy says its platform is available worldwide and recommends checking that Stripe or PayPal are available in your country. If both PayPal and Stripe do not allow receiving payments in your country, Sellfy says you can only use it to offer free products. Because payments run through your own Stripe or PayPal account, Sellfy does not get around either provider's country rules.",
           "source": "https://sellfy.com/pricing/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-25"
         },
         {
           "label": "India note",

@@ -82,4 +82,5 @@ A merchant of record sells to your customer for you and pays you out, so you do 
 - [Stripe account from Bangladesh](/guides/stripe-account-from-bangladesh/)
 - [Receive international payments in Pakistan](/guides/receive-international-payments-pakistan/)
 - [Wyoming vs Delaware LLC for non-residents](/guides/wyoming-vs-delaware-llc-for-non-residents/)
+- [Stripe supported countries and fees](/provider/stripe/)
 - [StartGlobal provider page](/provider/startglobal/)

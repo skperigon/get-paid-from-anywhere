@@ -146,6 +146,7 @@ Eligibility is narrow: your business must be based in one of 37 locations (US, C
 - [Paddle alternatives compared](/guides/paddle-alternatives/)
 - [Polar alternatives compared](/guides/polar-alternatives/)
 - [Polar vs Paddle](/compare/polar-vs-paddle/)
+- [Polar vs Gumroad](/compare/polar-vs-gumroad/)
 - [Polar vs Lemon Squeezy (closing Mar 2027)](/compare/polar-vs-lemon-squeezy/)
 - [Lemon Squeezy supported countries (archived list & live alternatives)](/guides/lemon-squeezy-supported-countries/)
 - [Merchant of record for digital products](/sell/digital-products/)

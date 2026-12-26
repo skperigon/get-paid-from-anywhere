@@ -114,5 +114,6 @@ StartGlobal says it serves founders in 150+ countries without US citizenship, re
 - [US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/)
 - [Wyoming vs Delaware LLC for non-residents](/guides/wyoming-vs-delaware-llc-for-non-residents/)
 - [StartGlobal full facts and pricing](/provider/startglobal/)
+- [Stripe supported countries and fees](/provider/stripe/)
 - [Stripe Atlas full facts and pricing](/provider/stripe-atlas/)
 - [All providers compared](/providers/)

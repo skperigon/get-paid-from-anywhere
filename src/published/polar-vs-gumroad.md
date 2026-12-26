@@ -3,10 +3,10 @@ order: 28
 idea: 33
 status: published
 path: "compare/polar-vs-gumroad"
-title: "Polar vs Gumroad: fees, payouts, countries and rules (checked 2026-11-16)"
-h1: "Polar vs Gumroad"
-description: "Polar and Gumroad are both merchants of record. How their fees, payouts, seller countries and product rules compare, with a source and a checked date for every fact."
-checkedOn: "2026-11-16"
+title: "Polar vs Gumroad (2026): Fees, Payouts, Countries & Sellfy Option"
+h1: "Polar vs Gumroad: fees, payouts and countries"
+description: "Polar charges 5% + 50 cents (+1.5% non-US cards) on its free Starter plan; Gumroad charges 10% + 50 cents plus 2.9% + 30 cents card processing (or 30% via Discover). Both are merchants of record. Checked 2026-12-25."
+checkedOn: "2026-12-25"
 sources:
   - "https://polar.sh/docs/merchant-of-record/fees"
   - "https://polar.sh/docs/merchant-of-record/supported-countries"
@@ -18,61 +18,66 @@ sources:
   - "https://gumroad.com/help/article/155-things-you-cant-sell-on-gumroad"
   - "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
   - "https://gumroad.com/help/article/330-stripe-connect"
+  - "https://sellfy.com/pricing/"
 faqs:
   - q: "Is Polar cheaper than Gumroad?"
-    a: "On the published rates, yes. On 2026-11-16, Polar's free Starter plan listed 5% + 50 cents, plus 1.5% for non-US cards. Gumroad listed 10% + 50 cents for direct sales, and its fees page says card processing of 2.9% + 30 cents comes on top. Sales through Gumroad's Discover marketplace cost a flat 30%."
+    a: "Yes on direct sales. On 2026-12-25, Polar's free Starter plan listed 5% + 50 cents (+1.5% for non-US cards), with paid plans down to 3.4% + 30 cents. Gumroad listed 10% + 50 cents for direct sales, plus 2.9% + 30 cents for card processing (dropping to 5% + 50 cents plus processing only after $20,000 in paid sales in a calendar month). Gumroad Discover marketplace sales cost a flat 30%."
   - q: "Are Polar and Gumroad both merchants of record?"
-    a: "Yes. Polar says it is the merchant of record and takes on the liability for international sales taxes. Gumroad says it has been the merchant of record for all sales since January 1, 2025 and handles sales tax collection and remittance worldwide."
-  - q: "Can I sell an AI app on Gumroad?"
-    a: "Gumroad's list of things not allowed includes AI services: selling access to AI tools, chatbots, image or content generation services, or subscriptions to AI services fulfilled outside of Gumroad. Polar accepts software and SaaS, and lists AI content generation tools among products that need closer review."
+    a: "Yes. Polar acts as the merchant of record and takes on international sales tax and VAT liability. Gumroad says it has been the merchant of record for all sales since January 1, 2025 and handles sales tax collection and remittance worldwide. Checked 2026-12-25."
+  - q: "Can I sell an AI app on Gumroad or Polar?"
+    a: "Gumroad's prohibited list bars AI services: selling access to AI tools, chatbots, image or content generation services, or subscriptions to AI services fulfilled outside of Gumroad. Polar serves software and SaaS companies and lists AI content generation tools among products that need closer review. Checked 2026-12-25."
   - q: "Which countries can get paid by Gumroad but not by Polar?"
-    a: "On 2026-11-16, Morocco and Gibraltar were on Gumroad's bank payout list but not on Polar's payout list. Gumroad also offers PayPal payouts where it does not support bank payouts, if PayPal lets accounts in that country receive money."
+    a: "On 2026-12-25, Morocco and Gibraltar were on Gumroad's bank payout list but not on Polar's Stripe Connect Express payout list. Gumroad also offers PayPal payouts where it does not support bank payouts, provided PayPal lets accounts in that country receive money. Brazil is not on Polar's list, while Gumroad still allows new Stripe connections for Brazilian creators."
+  - q: "When is a flat-fee store builder like Sellfy cheaper than Gumroad or Polar?"
+    a: "If you can connect Stripe or PayPal and handle your own sales tax, a flat monthly plan with 0% platform transaction fees beats Gumroad once you sell a few hundred dollars a month. On 2026-12-25, Sellfy Starter cost $22/month billed yearly ($29/month monthly) for up to $10,000/year in sales with 0% Sellfy transaction fees (Stripe or PayPal processing still applies). Sellfy is not a merchant of record."
 ---
 
-Polar and Gumroad are both merchants of record: they sell to your customer, collect and remit sales tax and VAT, and pay you out. Polar says it serves software companies. Gumroad is aimed at creators selling digital products, courses and memberships, and also runs a marketplace called Discover. They differ on fees, how you get paid, which countries they pay out to and what you can sell. Facts below come from each provider's own pages, checked on 2026-11-16.
+Polar is cheaper than Gumroad on every direct sale: Polar's free Starter plan charges 5% + 50 cents (+1.5% on non-US cards), while Gumroad charges 10% + 50 cents plus 2.9% + 30 cents card processing (or 30% flat through Discover). Both act as merchants of record and remit global sales tax, so pick Polar for software, SaaS or lower fees, pick Gumroad for its Discover marketplace or unsupported-by-Polar countries like Morocco, or use a flat-fee store builder like [Sellfy](/provider/sellfy/) if you have Stripe or PayPal and want 0% platform fees.
+
+Every fact below comes from each provider's own site, checked on 2026-12-25.
 
 ## Fees compared
 
-| Fee (checked 2026-11-16) | [Polar](/provider/polar/) | [Gumroad](https://gumroad.com/pricing) |
+| Fee (checked 2026-12-25) | [Polar](/provider/polar/) | [Gumroad](https://gumroad.com/pricing) |
 | --- | --- | --- |
-| Base rate | 5% + 50 cents on the free Starter plan | 10% + 50 cents for sales through your profile or direct links |
-| Card processing | Included in the rate | Not included: 2.9% + 30 cents on top, per Gumroad's fees page |
-| Marketplace sales | No marketplace | 30% flat for Discover marketplace sales, processing included |
-| Monthly fee | None on Starter. Pro $20, Growth $100 or Scale $400 a month lower the rate to as little as 3.4% + 30 cents | None |
-| Volume discount | Paid plans, above | After $20,000 in paid sales in a calendar month, new direct sales that month are 5% + 50 cents. Resets on the 1st |
+| Merchant of record | Yes | Yes (since Jan 1, 2025) |
+| Base rate | 5% + 50 cents on free Starter plan | 10% + 50 cents on profile or direct links |
+| Card processing | Included in the rate | Extra: 2.9% + 30 cents per Gumroad's fees page |
+| Marketplace sales | No marketplace | 30% flat via Discover (processing included) |
+| Monthly fee | $0 on Starter; Pro $20/mo (3.8% + 40c), Growth $100/mo (3.6% + 35c), Scale $400/mo (3.4% + 30c) | $0 |
+| Volume discount | Paid plans (Pro breaks even at ~$1,379/mo) | After $20,000 in paid sales in a calendar month, new direct sales drop to 5% + 50 cents (+ processing); resets on the 1st |
 | International cards | +1.5% for non-US cards | None listed |
 | Subscriptions | No extra fee on Starter or paid plans | None listed |
-| Refunds | Original transaction fees are not returned | Gumroad's own fee is returned. The payment processing part is kept |
-| Disputes | $15 per dispute, regardless of outcome | Gumroad returns its platform fee. You cover the refunded amount and processing fees. We did not find a fixed dispute fee amount, so it is unknown |
+| Refunds | Original transaction fees are not returned | Gumroad's fee is returned; processing fee is kept |
+| Disputes | $15 per dispute, regardless of outcome | Platform fee returned; you cover refunded amount and processing fees; fixed dispute fee unknown |
 
 Sources: [Polar fees](https://polar.sh/docs/merchant-of-record/fees), [Gumroad pricing](https://gumroad.com/pricing), [Gumroad's fees](https://gumroad.com/help/article/66-gumroads-fees) and [Gumroad chargebacks](https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks).
 
-### A worked example
+### Monthly cost comparison (30-dollar digital product, US cards, before tax)
 
-Our own arithmetic on the published rates, for a $30 card sale, before tax:
+Our own arithmetic on published rates checked 2026-12-25, assuming $30 sales paid by US card (Polar Starter 5% + 50c; Gumroad direct 10% + 50c plus 2.9% + 30c card processing; [Sellfy](https://sellfy.com?via=founderpayouts) [affiliate] Starter at $22/mo billed yearly plus standard Stripe US card processing of 2.9% + 30c, not a merchant of record):
 
-- Polar Starter, US card: 5% of $30 plus 50 cents = $2.00. With a non-US card, add 1.5% (45 cents) = $2.45.
-- Gumroad direct sale: 10% of $30 plus 50 cents = $3.50, plus card processing of 2.9% plus 30 cents = $1.17. Total $4.67.
-- Gumroad direct sale after $20,000 in sales that month: $2.00 plus $1.17 processing = $3.17.
-- Gumroad Discover sale: 30% of $30 = $9.00.
+| Monthly sales ($30 orders) | Polar Starter (MoR) | Gumroad Direct (MoR) | Sellfy Starter [affiliate] + Stripe (not MoR) |
+| --- | --- | --- | --- |
+| $300 (10 sales) | $20.00 | $46.70 | $33.70 ($22 plan + $11.70 Stripe) |
+| $1,000 (33 sales) | $66.50 | $155.40 | $60.90 ($22 plan + $38.90 Stripe) |
+| $3,000 (100 sales) | $190.00 (Pro plan: $174.00) | $467.00 | $176.00 (Business $59/mo + $117.00 Stripe) |
 
-Polar's own example applies its fees to the total transaction value, including VAT. Payout costs, covered next, come on top.
+Notes on the table: Polar's own example calculates fees on the tax-inclusive total and adds +1.5% on non-US cards, plus Stripe payout fees. Sellfy Starter caps annual sales at $10,000/year ($22/mo yearly, $29/mo monthly), so $3,000/month requires Business ($59/mo yearly, up to $50,000/year). Sellfy is not a merchant of record, so you handle your own sales tax and VAT. See our full [Sellfy vs Gumroad](/compare/sellfy-vs-gumroad/) breakdown.
 
 ## How you get paid
 
-- **Polar:** payouts go through Stripe Connect Express. Polar says it adds no markup and passes on Stripe's payout fees: 0.25% + 25 cents per payout, a cross-border transfer fee of 0% to 1.25% depending on the payout account's country, and $2 on a payout when there was no other payout in the previous 30 days. You withdraw manually and choose when.
-- **Gumroad:** you get paid to a local bank account in your local currency where Gumroad supports it, and by PayPal in USD where it does not. PayPal payouts have a 2% payout fee. Gumroad does not pay out to Payoneer, Wise, check or wire transfer. The minimum payout is $100, higher in some countries. You can choose daily (US only, with conditions), weekly, monthly or quarterly payouts, and on the weekly, monthly and quarterly schedules each sale is held at least 7 days. US creators can take instant payouts for a 3% fee. The page lists no fee for standard bank payouts.
+- **Polar:** payouts run through Stripe Connect Express. Polar adds no markup and passes on Stripe's payout fees (0.25% + 25 cents per payout, plus cross-border fees where applicable). You withdraw manually when you choose.
+- **Gumroad:** pays to a local bank account in local currency where supported, or by PayPal in USD where bank payouts are not supported (PayPal payouts carry a 2% fee). Gumroad does not pay out to Payoneer, Wise, check or wire transfer. Minimum payout is $100 (higher in some countries), with weekly, monthly or quarterly schedules holding each sale at least 7 days (daily payouts are US-only with conditions; US instant payouts cost 3%). New direct Stripe connections are closed except for creators in Brazil.
 
-Sources: [Polar fees](https://polar.sh/docs/merchant-of-record/fees) and [Getting paid by Gumroad](https://gumroad.com/help/article/13-getting-paid).
-
-Gumroad says new connections of your own Stripe account are no longer supported, except for creators in Brazil ([Gumroad Stripe Connect](https://gumroad.com/help/article/330-stripe-connect)).
+Sources: [Polar fees](https://polar.sh/docs/merchant-of-record/fees), [Getting paid by Gumroad](https://gumroad.com/help/article/13-getting-paid) and [Gumroad Stripe Connect](https://gumroad.com/help/article/330-stripe-connect).
 
 ## Who can get paid
 
-- **Polar** publishes a [payout country list](https://polar.sh/docs/merchant-of-record/supported-countries) based on Stripe Connect Express. Polar says Stripe Payments does not need to be available in your country.
-- **Gumroad** publishes a [bank payout country list](https://gumroad.com/help/article/13-getting-paid) and pays by PayPal elsewhere. Gumroad says PayPal does not let accounts in some countries receive money, and where it also has no bank payouts, such as Zambia, Syria, Russia and Iraq, it has no way to pay you unless your PayPal account is registered elsewhere.
+- **Polar** pays out to individuals and businesses in countries supported by Stripe Connect Express for Polar; Stripe Payments does not need to be available in your country.
+- **Gumroad** pays by local bank deposit in listed countries and by PayPal elsewhere. Where neither bank deposits nor PayPal receiving work (such as Zambia, Syria, Russia and Iraq), Gumroad says it cannot pay you out.
 
-### Country differences (checked 2026-11-16)
+### Country differences (checked 2026-12-25)
 
 | Country | Polar payouts | Gumroad payouts |
 | --- | --- | --- |
@@ -81,26 +86,36 @@ Gumroad says new connections of your own Stripe account are no longer supported,
 | [Indonesia](/country/indonesia/), [Philippines](/country/philippines/), [Israel](/country/israel/) | Listed | Bank payouts listed |
 | [UAE](/country/uae/) | Listed | Bank payouts listed for business accounts |
 | [Morocco](/country/morocco/), Gibraltar | Not listed | Bank payouts listed |
-| [Brazil](/country/brazil/) | Not listed | Not on the bank list. Gumroad still allows new Stripe connections for creators in Brazil |
-| [Nepal](/country/nepal/) | Not listed | Not on the bank list. PayPal payouts depend on PayPal, unknown |
+| [Brazil](/country/brazil/) | Not listed | Not on bank list; new Stripe connections still allowed for Brazilian creators |
+| [Nepal](/country/nepal/) | Not listed | Not on bank list; PayPal depends on PayPal rules, unknown |
 
-Apart from Morocco, Gibraltar and naming differences, the two lists matched when we compared them on 2026-11-16. Morocco was on Polar's payout list when we checked on 2026-10-30 and was gone from 2026-11-14.
+Sources: [Polar supported countries](https://polar.sh/docs/merchant-of-record/supported-countries) and [Getting paid by Gumroad](https://gumroad.com/help/article/13-getting-paid).
 
 ## What you can sell
 
-- **Polar** says it serves software companies, including B2B SaaS, consumer software and games, and is not designed for businesses whose main offering is human services or physical goods. Its acceptable use policy (effective October 1, 2026) lists products that need closer review, including eBooks, AI content generation tools and chatbot generators.
-- **Gumroad** says you can sell digital products, e-books, courses, tutorials and memberships. Its list of things not allowed includes reselling products you did not create, AI services fulfilled outside Gumroad, web hosting, event tickets, physical products and services fulfilled outside Gumroad.
+- **Polar** is built for software, SaaS, subscriptions and digital products. Its Acceptable Use Policy (effective Oct 1, 2026) prohibits illegal goods, copyright infringement and high-risk categories; AI content generation tools can require closer review.
+- **Gumroad** focuses on e-books, courses, templates, digital downloads and memberships. Its prohibited list explicitly bars physical products, event tickets, web hosting, reselling PLR/MRR or third-party products, and AI services (selling access to AI tools, chatbots, image or content generation services, or subscriptions to AI services fulfilled outside Gumroad).
 
-Sources: [Polar acceptable use](https://polar.sh/legal/acceptable-use-policy), [Gumroad pricing](https://gumroad.com/pricing) and [things not allowed on Gumroad](https://gumroad.com/help/article/155-things-you-cant-sell-on-gumroad). Gumroad's [sales tax page](https://gumroad.com/help/article/121-sales-tax-on-gumroad) covers how it handles VAT.
+Sources: [Polar acceptable use](https://polar.sh/legal/acceptable-use-policy), [Gumroad pricing](https://gumroad.com/pricing), [things not allowed on Gumroad](https://gumroad.com/help/article/155-things-you-cant-sell-on-gumroad) and [sales tax on Gumroad](https://gumroad.com/help/article/121-sales-tax-on-gumroad).
 
 ## Which to pick
 
-- Selling software, SaaS or an AI app: Polar. Gumroad does not allow AI services fulfilled outside Gumroad.
-- Selling templates, e-books or courses and want lower fees: Polar's published rate is lower, if your product passes its review.
-- Want buyers to find you in a marketplace: Gumroad's Discover, at 30% per sale.
-- Seller in Morocco: Gumroad, since Morocco is not on Polar's payout list.
-- Seller in Brazil: neither payout list includes Brazil. Gumroad allows new Stripe connections for Brazilian creators.
+- **Software, SaaS or an AI app:** [Polar](/provider/polar/). Gumroad bans AI services fulfilled outside Gumroad.
+- **Digital downloads or courses and want a merchant of record with lower fees:** Polar's 5% + 50 cents Starter rate is less than half of Gumroad's direct fee plus card processing.
+- **Built-in buyer discovery:** Gumroad's Discover marketplace (30% flat).
+- **Selling e-books, templates or downloads with Stripe or PayPal and want 0% platform fees:** compare [Sellfy](https://sellfy.com?via=founderpayouts) [affiliate] (from $22/mo billed yearly, not a merchant of record) in our [Sellfy vs Gumroad](/compare/sellfy-vs-gumroad/) guide.
+- **Seller in Morocco:** Gumroad, since Morocco is not on Polar's payout list.
+- **Seller in Brazil:** neither payout list includes Brazil; Gumroad still allows new Stripe connections for Brazilian creators.
 
-If you can receive money with Stripe or PayPal and sell enough each month, a store builder with a flat monthly plan can cost less than Gumroad's percentage. See [Sellfy vs Gumroad](/compare/sellfy-vs-gumroad/).
+Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them. Fees, country lists and product rules change, so verify current terms directly with the provider before signing up.
 
-See also [Polar vs Paddle](/compare/polar-vs-paddle/), [Polar vs Lemon Squeezy (closed to new sellers)](/compare/polar-vs-lemon-squeezy/), [selling digital products](/sell/digital-products/) [Gumroad payment methods and alternatives in Pakistan](/guides/gumroad-alternatives-pakistan/) and [all providers](/providers/).
+## See also
+
+- [Stripe alternatives by country](/stripe-alternatives/)
+- [Sellfy vs Gumroad](/compare/sellfy-vs-gumroad/)
+- [Sellfy full facts and pricing](/provider/sellfy/)
+- [Polar vs Paddle](/compare/polar-vs-paddle/)
+- [Polar vs Lemon Squeezy (closed to new sellers)](/compare/polar-vs-lemon-squeezy/)
+- [Selling digital products worldwide](/sell/digital-products/)
+- [Gumroad alternatives in Pakistan](/guides/gumroad-alternatives-pakistan/)
+- [All providers compared](/providers/)
