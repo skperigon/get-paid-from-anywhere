@@ -1,7 +1,7 @@
 ---
 order: 310
 idea: 310
-status: ready
+status: published
 path: "compare/startglobal-vs-northwest"
 title: "StartGlobal vs Northwest Registered Agent (2026): Non-US LLC Cost"
 h1: "StartGlobal vs Northwest Registered Agent for non-US founders"
