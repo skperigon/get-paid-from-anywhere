@@ -1,7 +1,7 @@
 ---
 order: 311
 idea: 311
-status: ready
+status: published
 path: "compare/startglobal-vs-bizee"
 title: "StartGlobal vs Bizee (2026): US LLC Cost for Non-US Founders"
 h1: "StartGlobal vs Bizee for non-US founders"
