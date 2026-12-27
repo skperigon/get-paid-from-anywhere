@@ -649,44 +649,44 @@
         "value": "No",
         "note": "Atlas is a company formation service, not a payment provider.",
         "source": "https://stripe.com/atlas",
-        "checkedOn": "2026-10-22"
+        "checkedOn": "2026-12-26"
       },
       "facts": [
         {
           "label": "Setup fee",
           "value": "$500 one-time. Stripe says this includes Delaware filing fees, next-day incorporation, IRS EIN filing, Cooley-designed documents, founder equity issuance, 83(b) election filing and the first year of registered agent service.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Registered agent after year one",
           "value": "$100 per year after the first year.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "State",
           "value": "Delaware only, as an LLC or a C corporation (including C-Corp subsidiaries).",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Banking and perks",
           "value": "Companies can open a Stripe Treasury bank account ($0 minimums, $0 monthly fees), accept Stripe payments and fundraise on SAFEs before the EIN arrives. Includes $2.5K in Stripe credits, $200K+ in partner perks, and a $500 deposit if a Stripe Treasury account is opened within 7 days of incorporating.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Non-US founders",
-          "value": "Stripe says founders from anywhere in the world can apply without US citizenship, residency, a US address or an SSN. Its terms exclude founders and business activity in Cuba, Iran, North Korea, Syria and the Crimean region of Ukraine.",
-          "source": "https://stripe.com/legal/atlas",
-          "checkedOn": "2026-12-22"
+          "value": "Stripe says founders from anywhere in the world can use Atlas to form a US company in Delaware, without being a US citizen or resident, and without a US address or Social Security number. Stripe notes that US contact and tax information can speed up tax ID processing and may be required for some banking and Stripe services.",
+          "source": "https://stripe.com/atlas",
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "EIN timing",
           "value": "One to two business days with a US Social Security number, US company address and US phone number. Without all three, it can take several weeks.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-26"
         }
       ],
       "sellerCountries": {
@@ -716,6 +716,34 @@
           "note": "Founder country eligibility was not verified.",
           "source": "https://stripe.com/atlas"
         }
+      },
+      "seo": {
+        "title": "Stripe Atlas Pricing (2026): $500 Cost, Countries & Non-US Founders",
+        "description": "Stripe Atlas costs $500 one-time, including Delaware filing fees and the first year of registered agent service, then $100 a year. It forms Delaware C corporations and LLCs, and Stripe says founders from anywhere can use it without a US address or SSN. Checked 2026-12-26.",
+        "h1": "Stripe Atlas pricing, supported countries and what is included",
+        "lede": "Stripe Atlas costs $500 one-time, including Delaware filing fees and your first year of registered agent service, and registered agent service costs $100 per year after that. Stripe says founders from anywhere in the world can use Atlas to form a Delaware C corporation or LLC without a US address or Social Security number. Checked on stripe.com on 2026-12-26.",
+        "faqs": [
+          {
+            "q": "How much does Stripe Atlas cost?",
+            "a": "Stripe Atlas costs $500, including Delaware filing fees and your first year of registered agent service. After the first year, registered agent service costs $100 per year. Delaware C corporations separately pay an annual report fee and franchise tax, and Delaware LLCs pay an annual tax. Checked on 2026-12-26."
+          },
+          {
+            "q": "Which countries does Stripe Atlas support?",
+            "a": "Stripe says founders from anywhere in the world can use Atlas to form a US company in Delaware, and you do not need to be a US citizen or resident, or have a US address or Social Security number, to incorporate. Stripe notes that US contact and tax information can speed up tax ID processing and may be required for some banking and Stripe services. Checked on 2026-12-26."
+          },
+          {
+            "q": "How long does the Stripe Atlas EIN take?",
+            "a": "Stripe says your company tax ID typically arrives in one to two business days if you provide a US Social Security number, US company address and US phone number. Without all three, it can take several weeks. Most companies are incorporated within one business day. Checked on 2026-12-26."
+          },
+          {
+            "q": "What does Stripe Atlas include?",
+            "a": "Stripe lists Delaware filing fees, incorporation, the company tax ID, legal documents designed with Cooley, founder equity issuance, 83(b) election filing and the first year of registered agent service. It also lists $2.5K in Stripe product credits, more than $200K in partner offers, and a $500 deposit when you open a Stripe Treasury bank account within 7 days of incorporating. Checked on 2026-12-26."
+          },
+          {
+            "q": "Does Stripe Atlas come with a bank account?",
+            "a": "Not automatically. Stripe says that after incorporating, you can open a Stripe Treasury bank account with no minimums or monthly fees, even before receiving your tax ID (EIN). Checked on 2026-12-26."
+          }
+        ]
       }
     },
     {
@@ -729,80 +757,80 @@
         "value": "Yes",
         "note": "",
         "source": "https://www.paddle.com/pricing",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-26"
       },
       "facts": [
         {
           "label": "Seller countries",
           "value": "Sellers from anywhere except a published list of 28 unsupported countries and regions, including Afghanistan, Belarus, Burma (Myanmar), Cuba, Iran, Iraq, Mali, North Korea, Russia, Syria, Venezuela, Yemen, Zimbabwe and five regions of Ukraine.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Fee",
           "value": "5% + 50 cents per checkout transaction, no monthly fees, migration fees or hidden extras. Custom pricing for high-volume or low-value transactions and for products under $10.",
           "source": "https://www.paddle.com/pricing",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Product type",
           "value": "Paddle says it works with software businesses.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Payouts",
           "value": "Monthly. Balances over your threshold (minimum $100) convert on the 1st and are sent by the 15th, by wire transfer or Payoneer. No on-demand withdrawals.",
           "source": "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Payout fees",
           "value": "No Paddle fee beyond the sales fee. A wire in a currency different from your bank country goes by SWIFT for $15 (or 15 euros or pounds). Up to 1.5% conversion margin if paid out in a currency other than your balance currency.",
           "source": "https://www.paddle.com/help/manage/get-paid/is-there-a-fee-taken-for-payouts",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Product rules",
           "value": "Built for software companies, including B2B SaaS, consumer software and games. Prohibits physical products, human services unrelated to software, and a long list of forbidden categories on the AUP page (last updated 13 April 2026 on that page).",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Services",
           "value": "Human services not related to a software offering are prohibited, for example pure consulting or advisory services, legal advice, coaching, IT services and access to a community of experts. Technical support services are a restricted category.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Digital products",
           "value": "Paddle's digital products page and developer docs describe selling e-books, courses, software licenses, plugins, audio and music files, and other downloadable files. A help article on taxable categories includes eBooks and Digital Goods (examples: online video tutorials, digital artwork, posters or graphics). Templates are not named on those pages.",
           "source": "https://www.paddle.com/solutions/sell-digital-products",
-          "checkedOn": "2026-11-07"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Subscription surcharge",
           "value": "None listed on the pricing page. Subscriptions are included in the all-inclusive checkout fee description.",
           "source": "https://www.paddle.com/pricing",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Payout fee by country",
           "value": "Paddle says a $15 SWIFT fee may apply for certain countries, and its payout fee page says a wire in a currency that differs from your bank country's currency goes by SWIFT for $15. Its pages do not say whether it pays out in PKR, so whether the fee applies to a Pakistani bank is unknown.",
           "source": "https://www.paddle.com/help/manage/get-paid/is-there-a-fee-taken-for-payouts",
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "AI products",
           "value": "No general ban on AI software. Content generation prohibitions: face swaps, deepfake images or videos, voice impersonations, content using a person's likeness without explicit consent, automated decision-making or categorization of people. Human-like faces is a restricted category.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "License keys",
           "value": "Paddle's migration guide says product delivery and license key generation are not handled by Paddle in Paddle Billing, and recommends building this yourself on transaction.completed webhooks. Paddle's Mac trial and licensing SDK help page says it applies only to Paddle Classic.",
           "source": "https://developer.paddle.com/migrate/plan",
-          "checkedOn": "2026-11-13"
+          "checkedOn": "2026-12-26"
         }
       ],
       "sellerCountries": {
@@ -810,124 +838,128 @@
           "status": "not-excluded",
           "note": "India is not on Paddle's unsupported list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-26"
         },
         "pakistan": {
           "status": "not-excluded",
           "note": "Pakistan is not on Paddle's unsupported list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-26"
         },
         "nigeria": {
           "status": "not-excluded",
           "note": "Nigeria is not on Paddle's unsupported list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-26"
         },
         "bangladesh": {
           "status": "not-excluded",
           "note": "Bangladesh is not on Paddle's unsupported list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-11-29"
+          "checkedOn": "2026-12-26"
         },
         "brazil": {
           "status": "not-excluded",
           "note": "Brazil is not on Paddle's unsupported list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-26"
         },
         "uae": {
           "status": "not-excluded",
           "note": "The UAE is not on Paddle's unsupported list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-26"
         },
         "israel": {
           "status": "not-excluded",
           "note": "Israel is not on Paddle's unsupported countries list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-26"
         },
         "morocco": {
           "status": "not-excluded",
           "note": "Morocco is not on Paddle's unsupported countries list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-26"
         },
         "kenya": {
           "status": "not-excluded",
           "note": "Kenya is not on Paddle's unsupported countries list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-26"
         },
         "egypt": {
           "status": "not-excluded",
           "note": "Egypt is not on Paddle's unsupported countries list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-26"
         },
         "nepal": {
           "status": "not-excluded",
           "note": "Nepal is not on Paddle's unsupported countries list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-26"
         },
         "indonesia": {
           "status": "not-excluded",
           "note": "Indonesia is not on Paddle's unsupported countries list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-26"
         },
         "philippines": {
           "status": "not-excluded",
           "note": "The Philippines is not on Paddle's unsupported countries list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-26"
         },
         "south-africa": {
           "status": "not-excluded",
           "note": "South Africa is not on Paddle's unsupported countries list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-26"
         },
         "jamaica": {
           "status": "not-excluded",
           "note": "Jamaica is not on Paddle's unsupported countries list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-26"
         },
         "serbia": {
           "status": "not-excluded",
           "note": "Serbia is not on Paddle's unsupported countries list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-26"
         }
       },
       "seo": {
-        "title": "Paddle Fees, Payouts & Supported Countries (Dec 2026)",
-        "description": "Paddle charges 5% + 50 cents per sale with no subscription or international card surcharge, pays out monthly by the 15th ($100 min), and supports software sellers outside 28 restricted countries. Checked Dec 18, 2026.",
-        "h1": "Paddle: fees, payouts, subscriptions and supported countries",
-        "lede": "Paddle is a merchant of record for software, SaaS and apps, including recurring subscriptions. It charges a flat 5% + 50 cents per checkout transaction with no monthly fee or international card surcharge, pays out once a month by the 15th ($100 minimum, wire or Payoneer), and accepts software sellers anywhere except 28 unsupported countries and regions. Checked on Paddle's pricing, payout and help pages on 2026-12-18.",
+        "title": "Paddle Fees, Payouts & Supported Countries for Software (2026)",
+        "description": "Paddle charges 5% + 50 cents per checkout, including recurring subscriptions, with no monthly fee. It pays out monthly by the 15th ($100 minimum) and accepts software sellers anywhere except 28 unsupported countries and regions. Checked 2026-12-26.",
+        "h1": "Paddle fees, payouts, subscriptions and supported countries",
+        "lede": "Paddle charges 5% + 50 cents per checkout transaction, including recurring subscriptions, with no monthly fee, and pays software sellers once a month by the 15th ($100 minimum, by wire transfer or Payoneer). It works with software businesses anywhere except 28 unsupported countries and regions. Checked on Paddle's pricing, payout and help pages on 2026-12-26.",
         "faqs": [
           {
             "q": "Does Paddle support recurring subscriptions?",
-            "a": "Yes. Paddle's pricing page includes recurring subscriptions in its 5% + 50 cents per checkout transaction fee, with no monthly fee, migration fee or separate subscription surcharge listed. Checked on 2026-12-18."
+            "a": "Yes. Paddle's pricing page lists subscriptions as part of its platform and charges 5% + 50 cents per checkout transaction, with no monthly fees, migration fees or hidden extras, and no separate subscription surcharge listed. Checked on 2026-12-26."
           },
           {
             "q": "What are Paddle's fees and payout fees?",
-            "a": "Paddle charges 5% + 50 cents per checkout transaction with no monthly fee and no international card surcharge listed. Payouts in your bank's local currency (such as USD to a US bank via ACH, EUR to a Eurozone bank via SEPA, GBP to a UK bank, CAD to Canada or AUD to Australia) have no Paddle payout fee. International wires in another currency go via SWIFT with a $/€/£15 fee, and Payoneer payouts are subject to Payoneer's fees. Checked on 2026-12-18."
+            "a": "Paddle charges 5% + 50 cents per checkout transaction with no monthly fee. Custom pricing applies to high-volume or low-value transactions. Paddle says payouts where the payout currency matches your bank country's currency, such as USD to a US bank or EUR to a Eurozone bank, are typically free of charge. A wire in a different currency goes by SWIFT for $15 (or 15 euros or pounds), a payout in a currency other than your balance currency can carry a conversion margin of up to 1.5%, and Payoneer payouts are subject to Payoneer's fees. Checked on 2026-12-26."
           },
           {
-            "q": "Which countries does Paddle support?",
-            "a": "Paddle says it works with software businesses anywhere in the world except 28 unsupported countries and regions, including Afghanistan, Belarus, Burma (Myanmar), Central African Republic, Cuba, DR Congo, Haiti, Iran, Iraq, Libya, Mali, Nicaragua, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, Venezuela, Yemen, Zimbabwe and five regions of Ukraine. Checked on 2026-12-18."
+            "q": "Which countries can I sell software in with Paddle?",
+            "a": "Paddle says it works with software businesses anywhere in the world except 28 unsupported countries and regions: Afghanistan, Antarctica, Belarus, Burma (Myanmar), Central African Republic, Cuba, Crimea, Democratic Republic of Congo, Donetsk, Haiti, Iran, Iraq, Kherson, Libya, Luhansk, Mali, Netherlands Antilles, Nicaragua, North Korea, Russia, Somalia, South Sudan, Sudan, Syria, Venezuela, Yemen, Zaporizhzhia and Zimbabwe. Paddle also blocks purchases by buyers in specific unsupported regions. Checked on 2026-12-26."
           },
           {
             "q": "When and how does Paddle pay out?",
-            "a": "Once a month. On the 1st of the month, any balance above your payout threshold (minimum $100) converts to a payout, and Paddle sends it by the 15th via wire transfer or Payoneer. Sellers cannot withdraw on demand. Checked on 2026-12-18."
+            "a": "Once a month. On the 1st of the month, any balance over your payout threshold (minimum $100) converts to a payout, and Paddle sends it by the 15th by wire transfer or Payoneer. It can take up to 3 working days to arrive. Sellers cannot withdraw on demand. Checked on 2026-12-26."
           },
           {
             "q": "What can you sell on Paddle?",
-            "a": "Paddle says it is built for software companies, including B2B SaaS, consumer software and games. It says it is not a fit if your primary offering is human services (such as consulting, support or design) or physical goods. Checked on 2026-12-18."
+            "a": "Paddle says it is built for software companies, including B2B SaaS, consumer software and games, and its digital products page describes selling e-books, courses, audio and music files. It says it is not a good fit if your primary offering is human services or physical goods, and it prohibits digital marketplaces that let other sellers sell. Checked on 2026-12-26."
+          },
+          {
+            "q": "Does Paddle generate license keys or deliver products?",
+            "a": "Not in Paddle Billing. Paddle's migration guide says product delivery and license key generation are not handled by Paddle in Paddle Billing, and recommends building this yourself, for example on transaction webhooks. Checked on 2026-12-26."
           }
         ]
       }
@@ -3295,26 +3327,26 @@
         "value": "No",
         "note": "Formation service.",
         "source": "https://www.doola.com/pricing/",
-        "checkedOn": "2026-12-23"
+        "checkedOn": "2026-12-26"
       },
       "facts": [
         {
           "label": "Starter plan",
           "value": "$297 per year plus state fees. Includes LLC or C Corp formation, EIN, operating agreement, registered agent service and a US business address.",
           "source": "https://help.doola.com/what-is-doola-starter-plan-",
-          "checkedOn": "2026-12-23"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Other plans",
           "value": "Tax and Compliance $1,999 per year. Business-in-a-Box $2,999 per year or $329 per month. Pulse bookkeeping $300 per year after a 30-day trial.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-23"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Non-US founders",
           "value": "doola says you do not need to be a US citizen and that it serves 175+ countries.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-23"
+          "checkedOn": "2026-12-26"
         }
       ],
       "sellerCountries": {}
@@ -3465,32 +3497,32 @@
         "value": "No",
         "note": "Formation service.",
         "source": "https://www.bizee.com/llc",
-        "checkedOn": "2026-12-03"
+        "checkedOn": "2026-12-26"
       },
       "facts": [
         {
           "label": "Formation packages",
-          "value": "Basic $0 plus state fee, Standard $199 plus state fee, Premium $299 plus state fee. Each is a one-time payment. Each package is eligible for one free year of registered agent service.",
+          "value": "Basic $0 plus state fees and charges, Standard $199 plus state fees and charges, Premium $299 plus state fees and charges. Registered agent is included for the first year, then $149 per year. Virtual address is included for the first month, then $29 per month. Standard adds an EIN, an operating agreement and lifetime compliance alerts. Premium adds expedited filing and business contracts. Expedited filing starts at $50 depending on the state.",
           "source": "https://www.bizee.com/llc",
-          "checkedOn": "2026-12-03"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Registered agent renewal",
           "value": "Standalone registered agent service is $149 a year. When you form a business through Bizee, the first year is included and the service renews at $149 a year at the current rate.",
           "source": "https://bizee.com/business-management/registered-agent",
-          "checkedOn": "2026-12-03"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "EIN service",
           "value": "Bizee offers an EIN / tax ID filing service at $70.",
           "source": "https://bizee.com/ein",
-          "checkedOn": "2026-12-03"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Non-US founders",
           "value": "Bizee says a non-US resident can own a US LLC alone or with other members, and so can a foreign company. You do not need an SSN or ITIN to get the LLC's EIN: on Form SS-4 the responsible party enters \"foreign\" on line 7b if they do not have and cannot get an SSN or ITIN. Bizee also says it can get the EIN for you.",
           "source": "https://bizee.com/llc-guides/can-non-us-residents-be-llc-members",
-          "checkedOn": "2026-12-03"
+          "checkedOn": "2026-12-26"
         }
       ],
       "sellerCountries": {}
@@ -3506,68 +3538,68 @@
         "value": "No",
         "note": "Formation service.",
         "source": "https://startglobal.co/pricing/",
-        "checkedOn": "2026-12-23"
+        "checkedOn": "2026-12-26"
       },
       "facts": [
         {
           "label": "LLC formation",
           "value": "$399 one-time, with all state and government fees included. Includes a name check, state filing, the first year of registered agent service and help opening a US business bank account.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Registered agent after year one",
           "value": "$99 per year.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Ongoing compliance",
           "value": "Pay as you go: state annual report $299 per year, bookkeeping priced by transaction volume, federal tax filing priced by revenue. Or Managed LLC at $149 per month, which covers registered agent, annual reports, bookkeeping and federal tax filing. Formation is billed separately.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Delaware C Corp",
           "value": "$599 one-time, with Delaware filing and government fees included. Includes the first year of registered agent service, bylaws, the initial board consent, founder stock agreements and the 83(b) election.",
           "source": "https://startglobal.co/corp/",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "States",
           "value": "Any of the 50 states for an LLC. StartGlobal's LLC page says the process takes 1-3 business days.",
           "source": "https://startglobal.co/llc-formation/",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "EIN",
           "value": "Not stated. The pricing and LLC formation pages do not list an EIN as part of the $399 formation (unknown).",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "US business address",
           "value": "Sold separately. US Mailing Address is $9.99 per month or $99 per year with 10 scanned mails a year, extra mail $2.99 each, or $299 per year for unlimited mail.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Bank account help",
           "value": "Included with formation. StartGlobal says it guides you to remote providers such as Mercury, Wise, Bluevine or Lili, depending on where you live.",
           "source": "https://startglobal.co/llc-formation/business-bank-account/",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Non-US founders",
           "value": "StartGlobal says you do not need US citizenship, residency, an SSN or a visa, and that it serves founders from 150+ countries.",
           "source": "https://startglobal.co/llc-formation/",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-26"
         },
         {
           "label": "Excluded countries",
           "value": "Its terms bar anyone located in, organized under the laws of, or resident in a country under comprehensive OFAC sanctions, and anyone on an OFAC sanctions list. The terms do not name the countries.",
           "source": "https://startglobal.co/terms/",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-26"
         }
       ],
       "sellerCountries": {},

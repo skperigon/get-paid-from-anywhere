@@ -66,6 +66,8 @@ Both still have to file with a US state, and you will need a registered agent in
 - ZenBusiness Starter is $0 plus state fees and does not renew. Its registered agent is a paid add-on (the plans page lists $199 a year, and the FAQ on the same page says $99 the first year then $199). ZenBusiness says non-US citizens can form and own a US LLC without a visa.
 - Bizee Basic is $0 plus the state fee, one time, and includes the first year of registered agent service. Renewal is $149 a year. Bizee says a non-US resident can own a US LLC, and that you can get an EIN without an SSN.
 
+If you are also weighing Stripe Atlas, see [doola vs Stripe Atlas](/compare/doola-vs-stripe-atlas/) for price, EIN and US address differences.
+
 ## How to choose
 
 1. If you only need a filing and a registered agent, and you can handle the EIN yourself or pay Northwest's $200 foreign EIN fee, Northwest is the lower published price.

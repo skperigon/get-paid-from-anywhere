@@ -84,3 +84,4 @@ A merchant of record sells to your customer for you and pays you out, so you do 
 - [Wyoming vs Delaware LLC for non-residents](/guides/wyoming-vs-delaware-llc-for-non-residents/)
 - [Stripe supported countries and fees](/provider/stripe/)
 - [StartGlobal provider page](/provider/startglobal/)
+- [doola vs Stripe Atlas for non-US founders](/compare/doola-vs-stripe-atlas/)

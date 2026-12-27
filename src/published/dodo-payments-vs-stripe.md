@@ -97,4 +97,4 @@ Source: [Stripe Managed Payments eligibility](https://docs.stripe.com/payments/m
 - Selling video games or hosting: Dodo's policy excludes them. Stripe Managed Payments lists both as supported, if your business is in one of its locations.
 - Want a merchant of record and based in the US, Canada, Europe, Australia, Hong Kong, Japan or Singapore: compare Dodo with Stripe Managed Payments using the worked example above.
 
-See also [Dodo Payments vs Paddle](/compare/dodo-payments-vs-paddle/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/), [Polar vs Stripe](/compare/polar-vs-stripe/), [Dodo Payments supported countries](/guides/dodo-payments-supported-countries/) and [all providers](/providers/).
+See also [Dodo Payments vs Paddle](/compare/dodo-payments-vs-paddle/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/), [Polar vs Stripe](/compare/polar-vs-stripe/), [Dodo Payments supported countries](/guides/dodo-payments-supported-countries/) and [all providers](/providers/). Paddle fees, payouts and supported countries are on the [Paddle provider page](/provider/paddle/).
