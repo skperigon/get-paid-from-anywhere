@@ -1,7 +1,7 @@
 ---
 order: 312
 idea: 312
-status: ready
+status: published
 path: "compare/stripe-atlas-vs-firstbase"
 title: "Stripe Atlas vs Firstbase (2026): Cost for Non-US Founders"
 h1: "Stripe Atlas vs Firstbase for non-US founders"
