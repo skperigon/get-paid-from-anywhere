@@ -147,3 +147,4 @@ Approval is up to each provider. Confirm your country and product with them befo
 - [Selling digital products (MoR vs store builders)](/sell/digital-products/)
 - [Dodo Payments supported countries](/guides/dodo-payments-supported-countries/)
 - [All providers compared](/providers/)
+- [Lemon Squeezy supported countries and live alternatives by country](/guides/lemon-squeezy-supported-countries/)

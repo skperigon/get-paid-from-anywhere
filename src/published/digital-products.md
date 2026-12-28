@@ -112,3 +112,4 @@ If you sell ebooks, templates, presets or digital downloads and already have a w
 - [Polar vs Gumroad](/compare/polar-vs-gumroad/)
 - [Merchant of record for SaaS](/sell/saas/)
 - [Lemon Squeezy alternatives](/guides/lemon-squeezy-alternatives/)
+- [Lemon Squeezy supported countries and live alternatives by country](/guides/lemon-squeezy-supported-countries/)

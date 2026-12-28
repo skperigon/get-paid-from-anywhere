@@ -149,3 +149,4 @@ Approval is up to each provider. Confirm your country, fees and product rules wi
 - [Creem vs Dodo Payments](/compare/creem-vs-dodo-payments/)
 - [Moving off Lemon Squeezy: alternatives](/guides/lemon-squeezy-alternatives/)
 - [All providers compared](/providers/)
+- [Lemon Squeezy supported countries and live alternatives by country](/guides/lemon-squeezy-supported-countries/)

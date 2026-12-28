@@ -3456,32 +3456,32 @@
         "value": "No",
         "note": "Formation service.",
         "source": "https://www.zenbusiness.com/pricing-formation-plans/",
-        "checkedOn": "2026-12-03"
+        "checkedOn": "2026-12-27"
       },
       "facts": [
         {
           "label": "Starter package",
           "value": "$0 plus state fees, one time, and does not renew. Includes name search, articles filing, dashboard access, a 100% accuracy guarantee, a free first year of Worry-Free Compliance (then $199 a year if you keep it), lifetime support and Velo AI guidance. Processing is 7-10 business days, with a $79 option to upgrade to 1-day processing.",
           "source": "https://www.zenbusiness.com/pricing-formation-plans/",
-          "checkedOn": "2026-12-03"
+          "checkedOn": "2026-12-27"
         },
         {
           "label": "Pro and Premium packages",
           "value": "Pro is $199 plus state fees, then renews at $199 a year. It includes everything in Starter plus 1-day processing, an operating agreement template, an EIN, the logo builder kit and a business insurance quote. Premium is $299 plus state fees, then renews at $299 a year, and adds a domain with privacy, business email, the business documents library, Advanced Compliance Protection and a business advisor consultation.",
           "source": "https://www.zenbusiness.com/pricing-formation-plans/",
-          "checkedOn": "2026-12-03"
+          "checkedOn": "2026-12-27"
         },
         {
           "label": "Registered agent and EIN add-ons",
           "value": "The comparison table lists registered agent service at $199 a year on every package. The same page's FAQ says the first year is $99, then $199 a year, and that registered agent service and the $149 EIN and business documents bundle are billed after the LLC is approved, not at checkout. A standalone EIN is listed at $99.",
           "source": "https://www.zenbusiness.com/pricing-formation-plans/",
-          "checkedOn": "2026-12-03"
+          "checkedOn": "2026-12-27"
         },
         {
           "label": "Non-US founders",
           "value": "ZenBusiness says non-US citizens can form and own a US LLC, including foreign individuals and companies, and that you do not need a visa or a particular immigration status to form or own one.",
           "source": "https://www.zenbusiness.com/llc-for-non-us-residents/",
-          "checkedOn": "2026-12-03"
+          "checkedOn": "2026-12-27"
         }
       ],
       "sellerCountries": {}
