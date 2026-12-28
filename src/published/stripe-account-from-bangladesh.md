@@ -26,7 +26,7 @@ faqs:
   - q: "Can I open a Stripe account from Bangladesh?"
     a: "Not as a business based in Bangladesh. Bangladesh was not on Stripe's global availability list on 2026-11-29. Stripe says businesses outside its list can use Stripe Treasury with stablecoins, but that payments are not supported yet."
   - q: "Can I use Stripe Atlas from Bangladesh?"
-    a: "Stripe says founders from anywhere in the world can use Atlas to form a Delaware company. The Atlas terms name Cuba, Iran, North Korea, Syria and the Crimean region of Ukraine as prohibited jurisdictions. Bangladesh is not named. Stripe still reviews the company before it can take payments, and Atlas costs $500."
+    a: "Stripe says founders from anywhere in the world can use Atlas to form a Delaware company. Stripe still reviews the company before it can take payments, and Atlas costs $500."
   - q: "Which merchants of record accept sellers from Bangladesh?"
     a: "On 2026-11-29 Polar listed Bangladesh for payouts and Bangladesh was not on Paddle's unsupported list. Dodo Payments keeps existing Bangladeshi merchants but does not accept new ones. Lemon Squeezy closed to new sellers on 2026-11-16."
   - q: "Can a Bangladeshi founder with a US LLC open a Mercury account?"
@@ -50,7 +50,7 @@ This page is not tax, legal or banking advice. Some provider links on this site 
 Stripe's global page offers two things to businesses outside its list:
 
 1. **Stripe Treasury with stablecoins**, which Stripe says is accessible from the USA and 100+ other countries. The same page says payments are not supported yet, so it does not let you take card payments.
-2. **Stripe Atlas**, which forms a US company. Stripe says founders [from anywhere in the world](https://stripe.com/atlas) can use Atlas to form a Delaware company, without being a US citizen or resident, and without a US address or Social Security number. The [Atlas terms](https://stripe.com/legal/atlas) (last updated July 22, 2025) name Cuba, Iran, North Korea, Syria and the Crimean region of Ukraine as prohibited jurisdictions. Bangladesh is not named.
+2. **Stripe Atlas**, which forms a US company. Stripe says founders [from anywhere in the world](https://stripe.com/atlas) can use Atlas to form a Delaware company, without being a US citizen or resident, and without a US address or Social Security number.
 
 Atlas facts from Stripe's page, checked 2026-11-29:
 

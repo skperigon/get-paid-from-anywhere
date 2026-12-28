@@ -67,7 +67,7 @@ Sources: [Stripe Atlas](https://stripe.com/atlas), [doola pricing](https://www.d
 - First year of registered agent service ($100/year after year one)
 - Ability to open a Stripe Treasury bank account ($0 minimums, $0 monthly fees), accept Stripe payments and fundraise on SAFEs before the EIN arrives, plus $2.5K in Stripe credits, $200K+ in partner perks, and a $500 deposit if you open a Stripe Treasury account within 7 days of incorporating
 
-Non-US founders can apply from almost anywhere without US citizenship, residency, a US address or an SSN. The [Stripe Atlas terms](https://stripe.com/legal/atlas) exclude Cuba, Iran, North Korea, Syria and the Crimean region of Ukraine. Atlas fits startups raising VC in Delaware. If you want a Wyoming LLC, a US mailing address, or lower multi-year compliance fees, compare the options below.
+Non-US founders can apply from almost anywhere without US citizenship, residency, a US address or an SSN. Atlas fits startups raising VC in Delaware. If you want a Wyoming LLC, a US mailing address, or lower multi-year compliance fees, compare the options below.
 
 ## Northwest Registered Agent
 

@@ -45,7 +45,7 @@ Every fact below comes from StartGlobal's and Stripe Atlas's own pages, checked 
 | Bank account setup | Guided remote setup for Mercury, Wise, Bluevine or Lili depending on country | Stripe Treasury business account ($0 minimums, $0/mo; $500 deposit if opened within 7 days) |
 | Ongoing compliance | Pay-as-you-go (RA $99/yr, annual report $299/yr, bookkeeping & federal tax by volume/revenue) or Managed LLC $149/mo | Reminders, templates and equity tools; annual reports, Delaware taxes and federal tax filings are separate |
 | Startup equity & perks | C-Corp includes bylaws, board consent, founder stock agreements, 83(b) tracking, cap table, option pool & YC post-money SAFEs | Cooley-designed docs, founder equity, automatic 83(b) filing, SAFEs, $2.5K Stripe credits & $200K+ partner perks |
-| Non-US eligibility | 150+ countries; bars users in or resident in countries under comprehensive OFAC sanctions | Apply from almost anywhere; terms exclude Cuba, Iran, North Korea, Syria & Crimea |
+| Non-US eligibility | 150+ countries; bars users in or resident in countries under comprehensive OFAC sanctions | Apply from almost anywhere |
 
 Sources: [StartGlobal pricing](https://startglobal.co/pricing/), [StartGlobal LLC formation](https://startglobal.co/llc-formation/), [StartGlobal C Corp](https://startglobal.co/corp/), [StartGlobal banking](https://startglobal.co/llc-formation/business-bank-account/), [StartGlobal terms](https://startglobal.co/terms/), [Stripe Atlas](https://stripe.com/atlas) and [Stripe Atlas terms](https://stripe.com/legal/atlas).
 
