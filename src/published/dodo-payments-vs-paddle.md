@@ -58,7 +58,7 @@ So Dodo's lower base rate wins on domestic US sales, and Paddle's flat rate wins
 
 ## How you get paid
 
-- **Dodo Payments:** standard payouts are free, with a $5 fee on payouts under $1,000. Standard FX applies to non-USD settlements. USD payouts by SWIFT cost $25.
+- **Dodo Payments:** standard payouts are free, with a $5 fee on payouts under $1,000. Standard FX applies to non-USD settlements. USD payouts by SWIFT are listed as applicable bank charges (checked 2026-12-28).
 - **Paddle:** payouts run once a month. Your balance converts to a payout on the 1st if it is over your threshold (minimum $100), and Paddle sends it by the 15th. You cannot withdraw on demand. You can be paid by wire transfer or Payoneer. Paddle adds no payout fee of its own, but a wire in a currency different from your bank's country goes by SWIFT for a $15 fee (or 15 euros or pounds), and Paddle may add a conversion margin of up to 1.5% if you take a payout in a currency other than your balance currency. Payoneer fees are yours.
 
 Sources: [Paddle payout schedule](https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid) and [Paddle payout fees](https://www.paddle.com/help/manage/get-paid/is-there-a-fee-taken-for-payouts).

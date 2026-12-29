@@ -57,7 +57,7 @@ Polar's own example on its fees page applies the fees to the total transaction v
 ## How you get paid
 
 - **Polar:** payouts go through Stripe Connect Express. Polar passes on Stripe's payout fees without a markup: 0.25% + 25 cents per payout, a cross-border transfer fee of 0% to 1.25% depending on the payout account's country (0.25% for euro countries and the UK), and $2 on a payout when you had no other payout in the previous 30 days ([Polar payouts](https://polar.sh/docs/features/finance/payouts)). Payouts are manual withdrawals, so you choose when to take one. For organizations created on or after May 12, 2026, new transactions are held for 7 days before they count toward your available balance.
-- **Dodo Payments:** payouts are free, with a $5 fee on payouts under $1,000. USD payouts by SWIFT cost $25.
+- **Dodo Payments:** payouts are free, with a $5 fee on payouts under $1,000. USD payouts by SWIFT are listed as applicable bank charges (checked 2026-12-28).
 
 Polar also says it may refund a purchase itself up to 60 days after it was made, to head off a likely dispute.
 
@@ -101,3 +101,5 @@ If your product is in a closer review category, read the full policy before you 
 - Selling games or virtual goods: Dodo prohibits them. Check Polar's policy before applying.
 
 See also [Polar vs Lemon Squeezy (closed to new sellers)](/compare/polar-vs-lemon-squeezy/) and [all providers](/providers/).
+
+To compare both with Paddle, see [Paddle alternatives by fees, payouts and countries](/guides/paddle-alternatives/).

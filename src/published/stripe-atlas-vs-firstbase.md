@@ -75,3 +75,5 @@ If the $99 Firstbase offer is not available, add $300 to the Firstbase columns, 
 - [US LLC for Stripe: what non-residents need](/guides/us-llc-for-stripe/)
 - [Wyoming vs Delaware LLC for non-residents](/guides/wyoming-vs-delaware-llc-for-non-residents/)
 - [doola vs Stripe Atlas](/compare/doola-vs-stripe-atlas/)
+
+For another formation option, see [doola pricing and plans](/provider/doola/).

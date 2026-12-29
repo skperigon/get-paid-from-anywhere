@@ -81,7 +81,7 @@ Subscriptions change the picture for Dodo Payments (+0.5%) and Polar Early Membe
 | --- | --- |
 | Polar | You start withdrawals yourself. Polar says it will pay out for you if a balance sits unwithdrawn for several months. Stripe payout fees are passed on. |
 | Paddle | Once a month. On the 1st, a balance over your payout threshold (minimum $100) becomes a payout, sent between the 2nd and the 15th. You cannot withdraw on demand ([source](https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid)). |
-| Dodo Payments | Its pricing page lists standard payouts as free, and its FAQ says a $5 fee applies to payouts under $1,000. USD SWIFT payouts for non-US businesses cost $25. A payout schedule was not stated on that page. |
+| Dodo Payments | Its pricing page lists standard payouts as free, and its FAQ says a $5 fee applies to payouts under $1,000. USD SWIFT payouts for non-US businesses are listed as applicable bank charges (checked 2026-12-28). A payout schedule was not stated on that page. |
 | Creem | On the 1st and 15th of each month, to a bank account or a USDC wallet. Bank transfer payout fee: 7 EUR/USD or 1% of the payout, whichever is higher ([source](https://docs.creem.io/merchant-of-record/supported-countries)). |
 | Gumroad | To a local bank account in your local currency only, minimum $100. Where bank payouts are not supported, it pays through PayPal in USD with a 2% fee. On weekly, monthly and quarterly schedules each sale is held at least 7 days ([source](https://gumroad.com/help/article/13-getting-paid)). |
 

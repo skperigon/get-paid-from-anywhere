@@ -59,9 +59,9 @@ Creem's single rate is lower once international or subscription surcharges appea
 ## How you get paid
 
 - **Creem:** the payout fee is 7 EUR/USD or 1% of the payout, whichever is higher, and is available in all 143 supported countries and territories, per its [supported countries](https://docs.creem.io/merchant-of-record/supported-countries) and [payouts](https://docs.creem.io/merchant-of-record/finance/payouts) pages. Some countries are marked with a double asterisk, which Creem says may limit payouts to personal bank accounts or may not allow business transfers.
-- **Dodo Payments:** standard payouts are free, with a $5 fee on payouts under $1,000. Standard FX applies to non-USD settlements. USD payouts by SWIFT cost $25, per its [pricing page](https://dodopayments.com/pricing).
+- **Dodo Payments:** standard payouts are free, with a $5 fee on payouts under $1,000. Standard FX applies to non-USD settlements. USD payouts by SWIFT are listed as applicable bank charges (checked 2026-12-28), per its [pricing page](https://dodopayments.com/pricing).
 
-On a $200 payout, Creem's minimum $7 (or 7 EUR) fee is larger than Dodo's free standard payout. On a $2,000 payout, Creem's 1% fee is $20, while Dodo's standard payout stays free (a USD SWIFT payout would be $25).
+On a $200 payout, Creem's minimum $7 (or 7 EUR) fee is larger than Dodo's free standard payout. On a $2,000 payout, Creem's 1% fee is $20, while Dodo's standard payout stays free (Dodo lists USD SWIFT payouts as applicable bank charges, checked 2026-12-28).
 
 ## Who can sign up
 
@@ -101,3 +101,5 @@ If you sell services, start with [merchant of record for freelancers](/sell/free
 4. For Creem, put the product on your own domain before you apply.
 
 This page is information, not legal, tax or financial advice.
+
+To compare both with Paddle, see [Paddle alternatives by fees, payouts and countries](/guides/paddle-alternatives/).

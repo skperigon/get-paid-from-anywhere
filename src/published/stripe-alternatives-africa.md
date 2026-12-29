@@ -82,7 +82,7 @@ A merchant of record sells to your customer, collects and remits sales tax and V
 
 - **Polar:** passes on Stripe's payout fees: 0.25% + 25 cents per payout, a cross-border transfer fee of 0% to 1.25% depending on the payout account's country, and $2 on a payout when there was no other payout in the previous 30 days. You start withdrawals yourself.
 - **Paddle:** pays monthly once your balance passes your threshold (minimum $100), by wire transfer or Payoneer, and sends payouts by the 15th. Paddle says a $15 SWIFT fee may apply for certain countries. We did not find which countries on its pages, so whether it applies to these five is unknown.
-- **Dodo Payments:** standard payouts are free, with a $5 fee on payouts under $1,000. USD SWIFT payouts to non-US businesses cost $25.
+- **Dodo Payments:** standard payouts are free, with a $5 fee on payouts under $1,000. USD SWIFT payouts to non-US businesses are listed as applicable bank charges (checked 2026-12-28).
 - **Creem:** pays out on the 1st and 15th of each month. Bank transfer payouts cost 7 EUR/USD or 1% of the payout, whichever is higher.
 
 Your bank may charge to receive an international wire, so ask it before you choose.

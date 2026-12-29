@@ -47,7 +47,7 @@ No. Nepal is not on Stripe's [global availability page](https://stripe.com/globa
 | [Polar](/provider/polar/) | Not listed | Nepal is not on Polar's [payout country list](https://polar.sh/docs/merchant-of-record/supported-countries). |
 | Creem | Listed | Nepal is on Creem's [supported countries list](https://docs.creem.io/merchant-of-record/supported-countries). Creem marks it with a double asterisk, which it says means its bank transfer partner may restrict payouts, for example to personal bank accounts only. Creem charges 3.9% + 40 cents per sale, per its [pricing page](https://www.creem.io/pricing). |
 
-Fees: [Dodo](https://dodopayments.com/pricing) charges 4% + 40 cents for US cards, plus 1.5% for international cards and 0.5% for subscriptions, and $25 for USD SWIFT payouts. [Paddle](https://www.paddle.com/pricing) charges 5% + 50 cents per checkout transaction. Read our [Dodo Payments supported countries guide](/guides/dodo-payments-supported-countries/) for how Dodo checks eligibility.
+Fees: [Dodo](https://dodopayments.com/pricing) charges 4% + 40 cents for US cards, plus 1.5% for international cards and 0.5% for subscriptions, and applicable bank charges for USD SWIFT payouts (checked 2026-12-28). [Paddle](https://www.paddle.com/pricing) charges 5% + 50 cents per checkout transaction. Read our [Dodo Payments supported countries guide](/guides/dodo-payments-supported-countries/) for how Dodo checks eligibility.
 
 ## The US LLC route
 

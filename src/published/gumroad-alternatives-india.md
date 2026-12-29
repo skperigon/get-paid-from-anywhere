@@ -79,7 +79,7 @@ As a rough guide, here is our arithmetic on the published base rates for one $20
 
 - **Gumroad:** bank payout in INR for India-based accounts that already have one. New India-based accounts are paid through PayPal, in USD, with a 2% PayPal payout fee. The standard minimum is $100, and on weekly, monthly or quarterly schedules a sale is held at least 7 days.
 - **Polar:** Polar passes on Stripe's [payout fees](https://polar.sh/docs/features/finance/payouts): 0.25% + 25 cents per payout, a cross-border transfer fee of 0% to 1.25% depending on the payout account's country, and $2 on a payout when there was no other payout in the previous 30 days. You start withdrawals yourself.
-- **Dodo Payments:** regular payouts are free, with a $5 fee on payouts under $1,000. Dodo lists $25 for USD SWIFT payouts to non-US businesses.
+- **Dodo Payments:** regular payouts are free, with a $5 fee on payouts under $1,000. Dodo lists applicable bank charges for USD SWIFT payouts to non-US businesses (checked 2026-12-28).
 - **Creem:** pays out on the 1st and 15th of each month, to a bank account or a USDC wallet. Its supported countries page lists a local bank payout fee of 7 EUR/USD or 1% of the payout, whichever is higher.
 - **Paddle:** pays monthly once your balance passes your threshold (minimum $100), by wire transfer or Payoneer, and sends payouts by the 15th. A wire in a currency that differs from your bank's country goes by SWIFT for $15. Payoneer payouts carry Payoneer's own fees.
 

@@ -57,8 +57,27 @@ const description = seo.description || `${p.name} facts for founders outside the
       <p><small>What each answer means is on <a href={u('/methodology/')}>How we pick</a>.</small></p>
     </>
   )}
+  {seo.comparison && (<>
+    <h2>{seo.comparison.title}</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Checked {fmtDate(seo.comparison.checkedOn)}</th>{seo.comparison.columns.map((c) => (<th>{c.path ? <a href={u(c.path)}>{c.name}</a> : c.name}</th>))}</tr></thead>
+      <tbody>{seo.comparison.rows.map((r) => (<tr><td><strong>{r[0]}</strong></td>{r.slice(1).map((cell) => (<td>{cell}</td>))}</tr>))}</tbody>
+    </table></div>
+    <p><small>{seo.comparison.note} Checked {fmtDate(seo.comparison.checkedOn)}. Sources: {seo.comparison.sources.map((s, i) => (<>{i > 0 ? ', ' : ''}<a href={s.url} rel="nofollow noopener" target="_blank">{s.name}</a></>))}</small></p>
+    {seo.comparison.affiliate && (() => {
+      const a = data.providers.find((o) => o.slug === 'startglobal');
+      return a ? (<p>{seo.comparison.affiliate.before}<a href={outHref(a)} rel={outRel(a)} target="_blank">{seo.comparison.affiliate.name}{isAffiliate(a) ? ' (affiliate link)' : ''}</a>{seo.comparison.affiliate.after}</p>) : null;
+    })()}
+  </>)}
+
   {seo.faqs && seo.faqs.length > 0 && (<><h2>Common questions</h2>{seo.faqs.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}</>)}
   <div class="note"><strong>Verify with the provider.</strong> Fees and eligibility change. Check {p.name}'s own site before you sign up.</div>
+
+  {seo.links && (<>
+    <p>Some provider links on this site are affiliate links. They are marked, and the <a href={u('/affiliate-disclosure/')}>affiliate disclosure</a> lists them.</p>
+    <h2>Related guides</h2>
+    <ul>{seo.links.map((l) => (<li><a href={u(l.path)}>{l.name}</a></li>))}</ul>
+  </>)}
 
   {guides.length > 0 && (<>
     <h2>Guides that cover {p.name}</h2>

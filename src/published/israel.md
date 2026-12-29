@@ -49,7 +49,7 @@ A merchant of record sells to your customer, handles sales tax and VAT, and pays
 | --- | --- | --- | --- |
 | [Paddle](/provider/paddle/) | Not on unsupported list | 5% + 50 cents | No monthly fee. Works with software businesses |
 | [Polar](/provider/polar/) | Listed for payouts | 5% + 50 cents (free Starter plan) | Plus 1.5% for cards issued outside the US. Paid plans from $20 a month lower the rate |
-| [Dodo Payments](/provider/dodo-payments/) | Listed | 4% + 40 cents (US cards) | Plus 1.5% for international cards and 0.5% for subscriptions. $25 for USD SWIFT payouts |
+| [Dodo Payments](/provider/dodo-payments/) | Listed | 4% + 40 cents (US cards) | Plus 1.5% for international cards and 0.5% for subscriptions. applicable bank charges for USD SWIFT payouts (checked 2026-12-28) |
 | Creem ([Polar vs Creem](/compare/polar-vs-creem/)) | Listed | 3.9% + 40 cents | No international card fees, per its pricing page. Payout fee 7 EUR/USD or 1%, whichever is higher |
 | [Lemon Squeezy](/provider/lemon-squeezy/) | Closed to new sellers | Not applicable | Closed new sign-ups on Nov 16, 2026 |
 

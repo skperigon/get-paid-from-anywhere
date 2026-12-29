@@ -80,7 +80,7 @@ From Dodo's [pricing page](https://dodopayments.com/pricing), checked 2026-12-24
 - **India domestic INR (local cards and UPI):** 4% + 15 cents
 - **ACH and SEPA Direct Debit:** flat 1.5%, capped at $15 (ACH) and 15 EUR (SEPA), replacing the card fee with no international or subscription surcharge
 - **PayPal and buy now, pay later:** +3%
-- **Disputes, refunds and payouts:** $30 per dispute, $1 per refund, $25 for USD SWIFT payouts; standard payouts free, with a $5 fee on payouts under $1,000
+- **Disputes, refunds and payouts:** $30 per dispute, $1 per refund, applicable bank charges for USD SWIFT payouts (checked 2026-12-28); standard payouts free, with a $5 fee on payouts under $1,000
 
 ## If Dodo does not accept your country
 
@@ -91,3 +91,5 @@ From Dodo's [pricing page](https://dodopayments.com/pricing), checked 2026-12-24
 - **Browse all countries:** See the [Stripe alternatives](/stripe-alternatives/) hub. Note that [Lemon Squeezy has closed to new sellers](/guides/lemon-squeezy-supported-countries/).
 
 This page is not legal, tax or financial advice. Verify current eligibility and fees with the provider before applying. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.
+
+If Dodo Payments or Paddle does not fit your country, see [Paddle alternatives by fees, payouts and countries](/guides/paddle-alternatives/).

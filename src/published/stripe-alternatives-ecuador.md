@@ -51,7 +51,7 @@ Payout costs come on top of the sale fee:
 
 - Polar passes on Stripe's payout fees ([Polar payouts](https://polar.sh/docs/features/finance/payouts)): 0.25% + $0.25 per payout, plus a cross-border transfer fee of 0% to 1.25% that depends on the payout account's country.
 - Creem's payout fee is 7 EUR/USD or 1% of the payout, whichever is higher.
-- Dodo Payments decides eligibility by the country that issued the government ID you verify with, not by where the company is registered. Standard payouts are free, with a $5 fee on payouts under $1,000, and USD SWIFT payouts cost $25, per its pricing page.
+- Dodo Payments decides eligibility by the country that issued the government ID you verify with, not by where the company is registered. Standard payouts are free, with a $5 fee on payouts under $1,000, and its pricing page lists USD SWIFT payouts as applicable bank charges (checked 2026-12-28).
 
 Compare the options in more detail: [Polar vs Creem](/compare/polar-vs-creem/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/) and [Polar alternatives](/guides/polar-alternatives/). The [Stripe alternatives](/stripe-alternatives/) hub lists every country guide. Nearby guides: [Stripe alternatives for Colombia](/guides/stripe-alternatives-colombia/) and [Stripe alternatives for Argentina](/guides/stripe-alternatives-argentina/).
 

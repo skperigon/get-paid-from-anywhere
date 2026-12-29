@@ -52,7 +52,7 @@ A merchant of record sells to your customer in its own name, collects and pays s
 Payout costs come on top of the sale fee:
 
 - Polar passes on Stripe's payout fees ([Polar payouts](https://polar.sh/docs/features/finance/payouts)): 0.25% + $0.25 per payout, plus a cross-border transfer fee of 0% to 1.25% that depends on the payout account's country, and a $2 fee on a payout when you had no other payout in the previous 30 days.
-- Dodo Payments decides eligibility by the country that issued the government ID you verify with, not by where the company is registered. Standard payouts are free, with a $5 fee on payouts under $1,000, and USD SWIFT payouts cost $25, per its pricing page.
+- Dodo Payments decides eligibility by the country that issued the government ID you verify with, not by where the company is registered. Standard payouts are free, with a $5 fee on payouts under $1,000, and its pricing page lists USD SWIFT payouts as applicable bank charges (checked 2026-12-28).
 - Creem's payout fee is 7 EUR/USD or 1% of the payout, whichever is higher ([Creem payouts](https://docs.creem.io/merchant-of-record/finance/payouts)). Payouts run on the 1st and 15th of the month, with a 50 USD or 50 EUR minimum balance.
 
 Compare the options in more detail: [Polar vs Creem](/compare/polar-vs-creem/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/) and [Creem vs Dodo Payments](/compare/creem-vs-dodo-payments/). The [Stripe alternatives](/stripe-alternatives/) hub lists every country guide. Nearby guides: [getting paid from Kenya](/country/kenya/) and [Stripe alternatives in Africa](/guides/stripe-alternatives-africa/).

@@ -757,38 +757,38 @@
         "value": "Yes",
         "note": "",
         "source": "https://www.paddle.com/pricing",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-28"
       },
       "facts": [
         {
           "label": "Seller countries",
           "value": "Sellers from anywhere except a published list of 28 unsupported countries and regions, including Afghanistan, Belarus, Burma (Myanmar), Cuba, Iran, Iraq, Mali, North Korea, Russia, Syria, Venezuela, Yemen, Zimbabwe and five regions of Ukraine.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Fee",
           "value": "5% + 50 cents per checkout transaction, no monthly fees, migration fees or hidden extras. Custom pricing for high-volume or low-value transactions and for products under $10.",
           "source": "https://www.paddle.com/pricing",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Product type",
           "value": "Paddle says it works with software businesses.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Payouts",
           "value": "Monthly. Balances over your threshold (minimum $100) convert on the 1st and are sent by the 15th, by wire transfer or Payoneer. No on-demand withdrawals.",
           "source": "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Payout fees",
           "value": "No Paddle fee beyond the sales fee. A wire in a currency different from your bank country goes by SWIFT for $15 (or 15 euros or pounds). Up to 1.5% conversion margin if paid out in a currency other than your balance currency.",
           "source": "https://www.paddle.com/help/manage/get-paid/is-there-a-fee-taken-for-payouts",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Product rules",
@@ -812,7 +812,7 @@
           "label": "Subscription surcharge",
           "value": "None listed on the pricing page. Subscriptions are included in the all-inclusive checkout fee description.",
           "source": "https://www.paddle.com/pricing",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Payout fee by country",
@@ -1174,31 +1174,31 @@
           "label": "Fees",
           "value": "Starter (free): 5% + 50 cents. Pro ($20/month): 3.8% + 40 cents. Growth ($100/month): 3.6% + 35 cents. Scale ($400/month): 3.4% + 30 cents. International cards (issued outside the US, including cards saved in Link) +1.5%. Calculated on total paid, tax included.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Dispute fee",
           "value": "$15 per dispute, deducted whatever the outcome.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Payout fees",
           "value": "Stripe payout fees passed through with no markup: 0.25% + 25 cents per payout, a cross-border transfer fee of 0% to 1.25% depending on the payout account country (0.25% for euro countries and the UK), and a $2 active payout account fee when there was no other payout in the previous 30 days.",
           "source": "https://polar.sh/docs/features/finance/payouts",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Early Member rate",
           "value": "Organizations created before May 27, 2026: 4% + 40 cents, plus 0.5% on subscriptions while they stay on Early Member.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Subscription fee",
           "value": "No separate subscription fee on Starter, Pro, Growth or Scale. Early Member orgs created before May 27, 2026 pay +0.5% on subscriptions while they stay on Early Member.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Product rules",
@@ -1216,7 +1216,7 @@
           "label": "Withdrawals",
           "value": "Manual withdrawals you trigger, up to once every 24 hours. Minimum payout is $10 USD ($13 EUR, $15 GBP/CHF, up to $50 in some currencies and countries). New organizations created on or after May 12, 2026 have a 7-day settlement delay. Transfers from Stripe to your bank typically take 4 to 7 business days.",
           "source": "https://polar.sh/docs/features/finance/payouts",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "AI products",
@@ -1247,6 +1247,12 @@
           "value": "Not supported. Customers cannot pay in cryptocurrency, and Polar's acceptable use policy prohibits selling NFTs, crypto assets, trading bots, and financial or trading services.",
           "source": "https://polar.sh/legal/acceptable-use-policy",
           "checkedOn": "2026-12-17"
+        },
+        {
+          "label": "Plan changes",
+          "value": "Upgrades change the rate immediately. Downgrades change the rate at the end of the billing period. To return to the free plan, confirm Cancel subscription.",
+          "source": "https://polar.sh/docs/merchant-of-record/fees",
+          "checkedOn": "2026-12-28"
         }
       ],
       "sellerCountries": {
@@ -1783,50 +1789,50 @@
         "value": "Yes",
         "note": "",
         "source": "https://dodopayments.com/pricing",
-        "checkedOn": "2026-11-17"
+        "checkedOn": "2026-12-28"
       },
       "facts": [
         {
           "label": "Eligibility rule",
           "value": "Individuals: country of government ID. Entities: incorporation country plus the ID country of every director and beneficial owner. Dodo says registering a company in a supported country does not by itself make you eligible.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Grandfathered countries",
           "value": "Since March 23, 2026, merchants from Bangladesh, Egypt, Equatorial Guinea, Eritrea, Marshall Islands, Micronesia, Morocco, Nauru, Nigeria, Tuvalu and Ukraine who joined before the change are kept. New merchants from these countries are not eligible.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "What does not count",
           "value": "Dodo says tax residence, a residence permit and a local bank account are helpful but do not replace a government ID issued by a listed country. If a director or beneficial owner can only verify with an ID from an unlisted country, the account cannot be onboarded.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Accepted countries count",
           "value": "177 countries and territories on the accepted list. Dodo says payouts are only available in listed countries and the list changes in line with FATF, OFAC, UN and EU AML/CFT directives.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Fees",
           "value": "4% + 40 cents for US domestic cards and wallets, plus 1.5% for international cards and APMs and 0.5% for subscriptions, addons and usage-based billing. India domestic INR: 4% + 15 cents. PayPal and BNPL add 3%.",
           "source": "https://dodopayments.com/pricing",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Other fees",
-          "value": "Disputes $30. Refunds $1. USD SWIFT payouts $25.",
+          "value": "Disputes $30. Refunds $1. USD SWIFT payouts: the pricing page lists \"applicable bank charges\" and no fixed amount.",
           "source": "https://dodopayments.com/pricing",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Payout fees",
-          "value": "Standard payouts free, with a $5 fee if the payout is under $1,000. Standard FX on non-USD settlements. USD SWIFT payouts $25.",
+          "value": "Standard payouts free, with a $5 fee if the payout is under $1,000. Standard FX on non-USD settlements. USD SWIFT payouts: the pricing page lists \"applicable bank charges\" and no fixed amount.",
           "source": "https://dodopayments.com/pricing",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Bank debits",
@@ -1869,6 +1875,12 @@
           "value": "4% + 15 cents for Indian debit and credit cards and UPI payments in INR, plus international payment fees. Dodo accepts UPI, Indian cards (Visa, Mastercard, RuPay) and Apple Pay from buyers in India.",
           "source": "https://dodopayments.com/pricing",
           "checkedOn": "2026-12-24"
+        },
+        {
+          "label": "Payout schedule",
+          "value": "Twice a month by default, on the 4th and 18th. Higher-volume businesses can request weekly payouts; some higher-risk businesses may be paid monthly. Default minimum payout $100, adjustable down to $50. Funds typically arrive 3-5 business days after initiation.",
+          "source": "https://docs.dodopayments.com/features/payouts/payout-structure",
+          "checkedOn": "2026-12-28"
         }
       ],
       "sellerCountries": {
@@ -3327,29 +3339,230 @@
         "value": "No",
         "note": "Formation service.",
         "source": "https://www.doola.com/pricing/",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-28"
       },
       "facts": [
         {
           "label": "Starter plan",
-          "value": "$297 per year plus state fees. Includes LLC or C Corp formation, EIN, operating agreement, registered agent service and a US business address.",
+          "value": "$297 per year plus state fees. Includes LLC or C Corp formation, EIN, operating agreement or corporate bylaws, registered agent service and a US business address.",
           "source": "https://help.doola.com/what-is-doola-starter-plan-",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-28"
+        },
+        {
+          "label": "Bank account help",
+          "value": "Starter includes guidance to apply for a US bank account through Mercury.",
+          "source": "https://www.doola.com/pricing/",
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Other plans",
-          "value": "Tax and Compliance $1,999 per year. Business-in-a-Box $2,999 per year or $329 per month. Pulse bookkeeping $300 per year after a 30-day trial.",
+          "value": "Tax and Compliance $1,999 per year plus state fees. Business-in-a-Box $2,999 per year or $329 per month, plus state fees. Pulse bookkeeping $300 per year after a 30-day trial.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Non-US founders",
           "value": "doola says you do not need to be a US citizen and that it serves 175+ countries.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-28"
+        },
+        {
+          "label": "Formation time",
+          "value": "doola says the LLC or C Corp formation is filed in 1-2 business days.",
+          "source": "https://www.doola.com/pricing/",
+          "checkedOn": "2026-12-28"
+        },
+        {
+          "label": "Tax filing and annual reports",
+          "value": "The comparison table on doola's pricing page marks annual state report filing and business IRS tax filings as not included in Starter. Tax and Compliance includes federal and state tax filing and a 1:1 tax consultation.",
+          "source": "https://www.doola.com/pricing/",
+          "checkedOn": "2026-12-28"
+        },
+        {
+          "label": "State fees",
+          "value": "State fees vary by state and are not included in doola's plans. doola says they are paid directly to the state through doola.",
+          "source": "https://www.doola.com/pricing/",
+          "checkedOn": "2026-12-28"
+        },
+        {
+          "label": "Billing",
+          "value": "doola's pricing FAQ says all plans are billed annually. Business-in-a-Box also lists a monthly price of $329 plus state fees.",
+          "source": "https://www.doola.com/pricing/",
+          "checkedOn": "2026-12-28"
+        },
+        {
+          "label": "Documents and banking",
+          "value": "To start, doola asks for the company name, personal address, phone number and email. For a US business bank account, each founder or majority owner needs an international passport or US government identification. doola is not a bank.",
+          "source": "https://www.doola.com/pricing/",
+          "checkedOn": "2026-12-28"
+        },
+        {
+          "label": "Restricted countries",
+          "value": "unknown",
+          "source": "https://www.doola.com/pricing/",
+          "checkedOn": "2026-12-28"
         }
       ],
-      "sellerCountries": {}
+      "sellerCountries": {},
+      "seo": {
+        "title": "doola LLC Pricing (2026): $297 a Year, Payments & Alternatives",
+        "h1": "doola pricing for a US LLC: plans, payments and alternatives",
+        "description": "doola Starter costs $297 a year plus state fees and includes LLC or C Corp formation, an EIN, registered agent service and a US mailing address. Tax and Compliance costs $1,999 a year plus state fees. Checked 2026-12-28.",
+        "lede": "doola Starter costs $297 a year plus state fees to form a US LLC or C Corp, including an EIN, registered agent service and a US mailing address. Non-US founders can use doola, which says it serves 175+ countries.",
+        "comparison": {
+          "title": "doola compared with other US formation services",
+          "checkedOn": "2026-12-28",
+          "columns": [
+            {
+              "name": "doola",
+              "path": null
+            },
+            {
+              "name": "Stripe Atlas",
+              "path": "/provider/stripe-atlas/"
+            },
+            {
+              "name": "Firstbase",
+              "path": "/provider/firstbase/"
+            },
+            {
+              "name": "StartGlobal [affiliate]",
+              "path": "/provider/startglobal/"
+            }
+          ],
+          "rows": [
+            [
+              "Formation price",
+              "$297 a year plus state fees",
+              "$500 one-time, Delaware filing fees included",
+              "$399 list price; $99 offer plus state fee (offer end date unknown)",
+              "$399 one-time LLC, state fees included"
+            ],
+            [
+              "EIN",
+              "Included",
+              "Included",
+              "Expedited EIN setup included",
+              "unknown; not listed in the $399 package"
+            ],
+            [
+              "Registered agent, year 1",
+              "Included",
+              "Included",
+              "$299 per state per year",
+              "Included"
+            ],
+            [
+              "Registered agent, year 2",
+              "Included in the yearly plan",
+              "$100 a year",
+              "$299 per state per year",
+              "$99 a year"
+            ],
+            [
+              "US address",
+              "Included",
+              "No US address needed to incorporate",
+              "US address required; Mailroom Basic $315 a year",
+              "Separate: $9.99 a month or $99 a year"
+            ],
+            [
+              "Two-year cost with registered agent",
+              "$594 plus state fees",
+              "$600",
+              "$697 plus state fee, with the current offer and without Mailroom; $1,327 with Mailroom Basic",
+              "$498"
+            ],
+            [
+              "Tax filing",
+              "Tax and Compliance plan: $1,999 a year plus state fees",
+              "You file applicable federal and state taxes",
+              "$899 a year for a non-US owned single-member LLC",
+              "Priced by revenue, or Managed LLC at $149 a month"
+            ]
+          ],
+          "note": "The two-year row is our calculation for formation and registered agent only. It excludes state taxes, annual reports and tax filing. doola and Firstbase also charge state fees.",
+          "sources": [
+            {
+              "name": "doola pricing",
+              "url": "https://www.doola.com/pricing/"
+            },
+            {
+              "name": "doola Starter plan",
+              "url": "https://help.doola.com/what-is-doola-starter-plan-"
+            },
+            {
+              "name": "Stripe Atlas",
+              "url": "https://stripe.com/atlas"
+            },
+            {
+              "name": "Firstbase pricing",
+              "url": "https://www.firstbase.io/pricing"
+            },
+            {
+              "name": "StartGlobal pricing",
+              "url": "https://startglobal.co/pricing/"
+            },
+            {
+              "name": "StartGlobal LLC formation",
+              "url": "https://startglobal.co/llc-formation/"
+            }
+          ],
+          "affiliate": {
+            "before": "If you want one upfront LLC price with state fees included, compare ",
+            "name": "StartGlobal",
+            "after": ", which forms LLCs in any US state. Confirm with StartGlobal whether an EIN is included before paying."
+          }
+        },
+        "links": [
+          {
+            "name": "StartGlobal vs doola",
+            "path": "/compare/startglobal-vs-doola/"
+          },
+          {
+            "name": "doola vs Stripe Atlas",
+            "path": "/compare/doola-vs-stripe-atlas/"
+          },
+          {
+            "name": "US LLC for Stripe",
+            "path": "/guides/us-llc-for-stripe/"
+          },
+          {
+            "name": "StartGlobal provider page",
+            "path": "/provider/startglobal/"
+          },
+          {
+            "name": "Stripe alternatives hub",
+            "path": "/stripe-alternatives/"
+          }
+        ],
+        "faqs": [
+          {
+            "q": "How much is doola LLC pricing?",
+            "a": "doola Starter is $297 a year plus state fees. It includes LLC or C Corp formation, an EIN, registered agent service and a US mailing address. Two years of Starter cost $594 plus state fees. Checked 2026-12-28."
+          },
+          {
+            "q": "How does doola payment work?",
+            "a": "doola's pricing FAQ says all plans are billed annually. Business-in-a-Box also shows a monthly price of $329 plus state fees. State fees are separate and are paid directly to the state through doola. Checked 2026-12-28."
+          },
+          {
+            "q": "Does doola Starter include tax filing?",
+            "a": "No. doola's pricing table marks business IRS tax filings and annual state report filing as not included in Starter. Tax and Compliance adds federal and state tax filing for $1,999 a year plus state fees. Checked 2026-12-28."
+          },
+          {
+            "q": "Stripe Atlas vs doola: which costs less?",
+            "a": "doola Starter is $297 a year plus state fees, or $594 over two years plus state fees. Stripe Atlas is $500 one-time including Delaware filing fees, then $100 a year for registered agent service, so $600 over two years. Which costs less depends on the state fee. Atlas forms Delaware companies only. Checked 2026-12-28."
+          },
+          {
+            "q": "Can non-US residents use doola?",
+            "a": "doola says you do not need to be a US citizen and that it serves 175+ countries. The pricing page does not list restricted countries, so that list is unknown. Checked 2026-12-28."
+          },
+          {
+            "q": "Does doola open a US bank account?",
+            "a": "No. doola says it is a business formation, bookkeeping and tax compliance company, not a bank. Starter includes guidance to apply for a US bank account through Mercury. Checked 2026-12-28."
+          }
+        ]
+      }
     },
     {
       "slug": "firstbase",
@@ -3362,38 +3575,38 @@
         "value": "No",
         "note": "Formation service.",
         "source": "https://www.firstbase.io/pricing",
-        "checkedOn": "2026-10-22"
+        "checkedOn": "2026-12-28"
       },
       "facts": [
         {
           "label": "Start plan",
           "value": "$399 one-time list price; pricing page shows a $99 offer price plus state fee (end date unknown). Delaware or Wyoming (LLC or C-Corp), includes expedited EIN setup (Form SS-4 and Form 8821, no SSN or ITIN required), banking partner access and $350K+ in deals. A registered agent and a US address are required separately.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Registered agent (Firstbase Agent)",
           "value": "$299 per state per year. Firstbase says registered agent services are required for incorporation.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "US address (Mailroom)",
           "value": "Basic: one physical business address in a state of your choice, $35 a month or $315 a year. Premium: an address in NYC, San Francisco or Florida, $50 a month or $350 a year. Firstbase says a US address is required for incorporation.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Compliance and tax plans",
           "value": "Firstbase One bundle is $199/month billed yearly ($2,388/year). Standalone tax filing is $899/year for a non-US owned single-member LLC (Form 5472 and Pro Forma Form 1120) or $1,799/year for a C-Corp or multi-member LLC.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Non-US founders",
           "value": "The pricing page says Firstbase serves 190+ countries. Its restricted country list was not checked here.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-28"
         }
       ],
       "sellerCountries": {}
@@ -3538,26 +3751,26 @@
         "value": "No",
         "note": "Formation service.",
         "source": "https://startglobal.co/pricing/",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-28"
       },
       "facts": [
         {
           "label": "LLC formation",
           "value": "$399 one-time, with all state and government fees included. Includes a name check, state filing, the first year of registered agent service and help opening a US business bank account.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Registered agent after year one",
           "value": "$99 per year.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Ongoing compliance",
           "value": "Pay as you go: state annual report $299 per year, bookkeeping priced by transaction volume, federal tax filing priced by revenue. Or Managed LLC at $149 per month, which covers registered agent, annual reports, bookkeeping and federal tax filing. Formation is billed separately.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Delaware C Corp",
@@ -3569,37 +3782,37 @@
           "label": "States",
           "value": "Any of the 50 states for an LLC. StartGlobal's LLC page says the process takes 1-3 business days.",
           "source": "https://startglobal.co/llc-formation/",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "EIN",
           "value": "Not stated. The pricing and LLC formation pages do not list an EIN as part of the $399 formation (unknown).",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "US business address",
           "value": "Sold separately. US Mailing Address is $9.99 per month or $99 per year with 10 scanned mails a year, extra mail $2.99 each, or $299 per year for unlimited mail.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Bank account help",
           "value": "Included with formation. StartGlobal says it guides you to remote providers such as Mercury, Wise, Bluevine or Lili, depending on where you live.",
           "source": "https://startglobal.co/llc-formation/business-bank-account/",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Non-US founders",
           "value": "StartGlobal says you do not need US citizenship, residency, an SSN or a visa, and that it serves founders from 150+ countries.",
           "source": "https://startglobal.co/llc-formation/",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-28"
         },
         {
           "label": "Excluded countries",
           "value": "Its terms bar anyone located in, organized under the laws of, or resident in a country under comprehensive OFAC sanctions, and anyone on an OFAC sanctions list. The terms do not name the countries.",
           "source": "https://startglobal.co/terms/",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-28"
         }
       ],
       "sellerCountries": {},

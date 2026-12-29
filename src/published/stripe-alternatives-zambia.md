@@ -54,7 +54,7 @@ A merchant of record sells to your customer in its own name, collects and pays s
 
 Payout costs come on top of the sale fee:
 
-- Dodo Payments decides eligibility by the country that issued the government ID you verify with, not by where the company is registered ([Dodo accepted countries](https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories)). Standard payouts are free, with a $5 fee on payouts under $1,000, and USD SWIFT payouts cost $25 ([Dodo pricing](https://dodopayments.com/pricing)).
+- Dodo Payments decides eligibility by the country that issued the government ID you verify with, not by where the company is registered ([Dodo accepted countries](https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories)). Standard payouts are free, with a $5 fee on payouts under $1,000, and USD SWIFT payouts, checked 2026-12-28, are listed by Dodo as applicable bank charges ([Dodo pricing](https://dodopayments.com/pricing)).
 - Creem's payout fee is 7 EUR/USD or 1% of the payout, whichever is higher ([Creem payouts](https://docs.creem.io/merchant-of-record/finance/payouts)). Payouts run on the 1st and 15th of the month, with a 50 USD or 50 EUR minimum balance.
 
 Compare the options in more detail: [Polar vs Creem](/compare/polar-vs-creem/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/) and [Creem vs Dodo Payments](/compare/creem-vs-dodo-payments/). The [Stripe alternatives](/stripe-alternatives/) hub lists every country guide. Nearby guides: [Stripe alternatives for Tanzania](/guides/stripe-alternatives-tanzania/) and [Stripe alternatives for Mozambique](/guides/stripe-alternatives-mozambique/).

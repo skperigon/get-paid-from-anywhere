@@ -54,7 +54,7 @@ Payout costs, covered next, come on top.
 
 ## How you get paid
 
-- **Dodo Payments:** standard payouts are free, with a $5 fee if the payout is under $1,000. Standard foreign exchange rates apply on non-USD settlements. USD SWIFT payouts for non-US businesses cost $25. Dodo says payouts only go to the countries on its accepted list.
+- **Dodo Payments:** standard payouts are free, with a $5 fee if the payout is under $1,000. Standard foreign exchange rates apply on non-USD settlements. USD SWIFT payouts for non-US businesses are listed as applicable bank charges (checked 2026-12-28). Dodo says payouts only go to the countries on its accepted list.
 - **Stripe:** you get paid to your own bank account on a rolling, weekly or monthly schedule, and Stripe says payouts on its standard schedule are free. Instant Payouts cost 1.5% of the payout, minimum 50 cents.
 
 Sources: [Dodo pricing](https://dodopayments.com/pricing), [Dodo accepted countries](https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories) and [Stripe pricing](https://stripe.com/pricing).

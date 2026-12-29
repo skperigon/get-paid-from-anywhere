@@ -71,7 +71,7 @@ If you already sell through Lemon Squeezy from Jamaica, plan a move before March
 ## How you get paid
 
 - **Polar:** Polar passes on Stripe's payout fees without markup: 0.25% + 25 cents per payout, a cross-border transfer fee of 0% to 1.25% depending on the payout account's country, and $2 on a payout when there was no other payout in the previous 30 days. You start withdrawals yourself.
-- **Dodo Payments:** standard payouts are free, with a $5 fee on payouts under $1,000. Dodo lists $25 for USD SWIFT payouts to non-US businesses.
+- **Dodo Payments:** standard payouts are free, with a $5 fee on payouts under $1,000. Dodo lists applicable bank charges for USD SWIFT payouts to non-US businesses (checked 2026-12-28).
 - **Paddle:** pays monthly once your balance passes your threshold (minimum $100), by wire transfer or Payoneer, and sends payouts by the 15th. A wire in a currency that differs from your bank's country goes by SWIFT for $15. Payoneer payouts carry Payoneer's own fees.
 
 We did not find a Jamaica-specific payout fee on any of these pages. Your bank may charge to receive an international wire, so ask it before you choose.
