@@ -1,7 +1,7 @@
 ---
 order: 313
 idea: 313
-status: ready
+status: published
 path: "compare/doola-vs-firstbase"
 title: "doola vs Firstbase for Non-US Founders (2026): LLC Cost Compared"
 h1: "doola vs Firstbase for non-US founders"
