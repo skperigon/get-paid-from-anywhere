@@ -127,3 +127,5 @@ Forming a US company creates US federal and state tax filing duties and does not
 - [US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/)
 - [Paddle alternatives](/guides/paddle-alternatives/)
 - [Dodo Payments supported countries](/guides/dodo-payments-supported-countries/)
+
+For a similar case in South Asia, see [whether Stripe is available in Bangladesh](/guides/stripe-account-from-bangladesh/).

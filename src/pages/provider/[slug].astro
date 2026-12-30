@@ -70,6 +70,15 @@ const description = seo.description || `${p.name} facts for founders outside the
     })()}
   </>)}
 
+  {seo.countryList && (<>
+    <h2>{seo.countryList.title}</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Region</th><th>Countries and territories</th></tr></thead>
+      <tbody>{seo.countryList.groups.map((g) => (<tr><td><strong>{g.region}</strong></td><td>{g.countries}</td></tr>))}</tbody>
+    </table></div>
+    <p><small>Checked {fmtDate(seo.countryList.checkedOn)}. Source: <a href={seo.countryList.source} rel="nofollow noopener" target="_blank">{p.name} supported countries</a></small></p>
+  </>)}
+
   {seo.faqs && seo.faqs.length > 0 && (<><h2>Common questions</h2>{seo.faqs.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}</>)}
   <div class="note"><strong>Verify with the provider.</strong> Fees and eligibility change. Check {p.name}'s own site before you sign up.</div>
 

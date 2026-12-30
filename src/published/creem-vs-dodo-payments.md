@@ -103,3 +103,5 @@ If you sell services, start with [merchant of record for freelancers](/sell/free
 This page is information, not legal, tax or financial advice.
 
 To compare both with Paddle, see [Paddle alternatives by fees, payouts and countries](/guides/paddle-alternatives/).
+
+Another merchant of record to compare is [Polar, with its fees and supported payout countries](/provider/polar/).

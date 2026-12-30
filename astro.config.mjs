@@ -69,7 +69,12 @@ function rehypeBaseLinks() {
         (node.children || []).forEach(visit);
         return;
       }
-      // Outbound links in markdown: not endorsements, so nofollow. Affiliate links are never written in markdown.
+      // Directly written affiliate URLs: mark as sponsored. The page text carries the label.
+      if (typeof href === 'string' && affMap.size && [...affMap.values()].includes(href)) {
+        node.properties.rel = ['sponsored', 'nofollow', 'noopener'];
+        return;
+      }
+      // Outbound links in markdown: not endorsements, so nofollow.
       if (typeof href === 'string' && /^https?:\/\//.test(href) && !href.startsWith(site)) {
         node.properties.rel = ['nofollow', 'noopener'];
       }

@@ -78,3 +78,5 @@ If you cannot receive money with Stripe or PayPal, Sellfy is not an option for p
 - [Polar vs Gumroad](/compare/polar-vs-gumroad/)
 - [Merchant of record for digital products](/sell/digital-products/)
 - [Gumroad alternatives in India](/guides/gumroad-alternatives-india/)
+
+If you want the platform to handle sales tax for you, see [Polar payments, fees and supported countries](/provider/polar/).

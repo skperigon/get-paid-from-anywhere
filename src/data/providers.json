@@ -134,7 +134,7 @@
           "status": "not-listed",
           "note": "Bangladesh is not on Stripe's global availability list.",
           "source": "https://stripe.com/global",
-          "checkedOn": "2026-11-29"
+          "checkedOn": "2026-12-29"
         },
         "brazil": {
           "status": "listed",
@@ -656,19 +656,19 @@
           "label": "Setup fee",
           "value": "$500 one-time. Stripe says this includes Delaware filing fees, next-day incorporation, IRS EIN filing, Cooley-designed documents, founder equity issuance, 83(b) election filing and the first year of registered agent service.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Registered agent after year one",
           "value": "$100 per year after the first year.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "State",
           "value": "Delaware only, as an LLC or a C corporation (including C-Corp subsidiaries).",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Banking and perks",
@@ -680,13 +680,13 @@
           "label": "Non-US founders",
           "value": "Stripe says founders from anywhere in the world can use Atlas to form a US company in Delaware, without being a US citizen or resident, and without a US address or Social Security number. Stripe notes that US contact and tax information can speed up tax ID processing and may be required for some banking and Stripe services.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "EIN timing",
           "value": "One to two business days with a US Social Security number, US company address and US phone number. Without all three, it can take several weeks.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-29"
         }
       ],
       "sellerCountries": {
@@ -856,7 +856,7 @@
           "status": "not-excluded",
           "note": "Bangladesh is not on Paddle's unsupported list.",
           "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-29"
         },
         "brazil": {
           "status": "not-excluded",
@@ -1161,98 +1161,116 @@
         "value": "Yes",
         "note": "",
         "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-29"
       },
       "facts": [
         {
           "label": "Seller countries",
           "value": "118 countries and territories where Polar can pay out through Stripe Connect Express, per Polar's supported countries list. Polar's FAQ says this works in places where Stripe Payments is unavailable or invite-only, such as India and Pakistan.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Fees",
           "value": "Starter (free): 5% + 50 cents. Pro ($20/month): 3.8% + 40 cents. Growth ($100/month): 3.6% + 35 cents. Scale ($400/month): 3.4% + 30 cents. International cards (issued outside the US, including cards saved in Link) +1.5%. Calculated on total paid, tax included.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Dispute fee",
           "value": "$15 per dispute, deducted whatever the outcome.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Payout fees",
           "value": "Stripe payout fees passed through with no markup: 0.25% + 25 cents per payout, a cross-border transfer fee of 0% to 1.25% depending on the payout account country (0.25% for euro countries and the UK), and a $2 active payout account fee when there was no other payout in the previous 30 days.",
           "source": "https://polar.sh/docs/features/finance/payouts",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Early Member rate",
-          "value": "Organizations created before May 27, 2026: 4% + 40 cents, plus 0.5% on subscriptions while they stay on Early Member.",
+          "value": "Organizations created before May 27, 2026: 4% + 40 cents, plus 0.5% on subscriptions. Upgrading to a paid plan permanently ends the Early Member rate; downgrading later returns the organization to Starter at 5% + 50 cents.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Subscription fee",
           "value": "No separate subscription fee on Starter, Pro, Growth or Scale. Early Member orgs created before May 27, 2026 pay +0.5% on subscriptions while they stay on Early Member.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Product rules",
           "value": "Accepts Software and SaaS; digital products including templates, eBooks, PDFs, code, icons, fonts, design assets, photos, videos, audio and similar assets; and premium content and access including Discord or GitHub access, courses and subscription content. eBooks also appear on the restricted list that needs closer review. Not designed for primary human services or physical goods. Long prohibited and restricted lists on the acceptable use policy (effective October 1, 2026).",
           "source": "https://polar.sh/legal/acceptable-use-policy",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Services",
           "value": "Human services are a prohibited category in the acceptable use policy effective October 1, 2026. Polar says it is not designed for a company whose primary offering is human services.",
           "source": "https://polar.sh/legal/acceptable-use-policy",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Withdrawals",
           "value": "Manual withdrawals you trigger, up to once every 24 hours. Minimum payout is $10 USD ($13 EUR, $15 GBP/CHF, up to $50 in some currencies and countries). New organizations created on or after May 12, 2026 have a 7-day settlement delay. Transfers from Stripe to your bank typically take 4 to 7 business days.",
           "source": "https://polar.sh/docs/features/finance/payouts",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "AI products",
           "value": "Software and SaaS accepted. AI content generation tools (text, image, video, voice) and audio, music and chatbot generators need closer review. Adult AI-generated content, AI relationship services, face swaps, deep fakes and infringing content generation are prohibited.",
           "source": "https://polar.sh/legal/acceptable-use-policy",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "License keys",
           "value": "License key benefit with brandable prefixes, expiry for one-time purchases, automatic revocation when a subscription ends, activation limits, custom validation conditions and usage quotas. Validated through Polar's API.",
           "source": "https://polar.sh/docs/features/benefits/license-keys",
-          "checkedOn": "2026-11-12"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Company entity",
           "value": "Polar Software, Inc. (US), named as the contracting entity on Polar's acceptable use policy and merchant of record documentation.",
           "source": "https://polar.sh/legal/acceptable-use-policy",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Payment methods",
           "value": "Credit and debit cards, Apple Pay, Google Pay, Link, Amazon Pay, Cash App Pay, Alipay, WeChat Pay, and local methods (Bancontact, EPS, iDEAL/Wero, UPI, Korean cards, Kakao Pay, Naver Pay, Samsung Pay). No PayPal and no cryptocurrency payments.",
           "source": "https://polar.sh/docs/features/checkout/payment-methods",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Crypto and NFTs",
           "value": "Not supported. Customers cannot pay in cryptocurrency, and Polar's acceptable use policy prohibits selling NFTs, crypto assets, trading bots, and financial or trading services.",
           "source": "https://polar.sh/legal/acceptable-use-policy",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Plan changes",
           "value": "Upgrades change the rate immediately. Downgrades change the rate at the end of the billing period. To return to the free plan, confirm Cancel subscription.",
           "source": "https://polar.sh/docs/merchant-of-record/fees",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-29"
+        },
+        {
+          "label": "Refunds",
+          "value": "Full or partial refunds are possible. Polar does not return the original transaction fees on a refund. Polar may refund a purchase itself up to 60 days after it was made to avoid a dispute.",
+          "source": "https://polar.sh/docs/merchant-of-record/fees",
+          "checkedOn": "2026-12-29"
+        },
+        {
+          "label": "Paid plan breakeven",
+          "value": "Polar says Pro costs less than Starter above about $1,379 a month in sales, Growth above about $5,634 a month and Scale above about $19,048 a month.",
+          "source": "https://polar.sh/docs/merchant-of-record/fees",
+          "checkedOn": "2026-12-29"
+        },
+        {
+          "label": "Payout account rules",
+          "value": "Only an Admin or the Owner can withdraw, and the support email must be verified. Individual accounts can use a personal bank account; business accounts need a business bank account.",
+          "source": "https://polar.sh/docs/features/finance/payouts",
+          "checkedOn": "2026-12-29"
         }
       ],
       "sellerCountries": {
@@ -1260,520 +1278,688 @@
           "status": "listed",
           "note": "India is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-29"
         },
         "pakistan": {
           "status": "listed",
           "note": "Pakistan is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-29"
         },
         "nigeria": {
           "status": "listed",
           "note": "Nigeria is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-29"
         },
         "bangladesh": {
           "status": "listed",
           "note": "Bangladesh is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-11-29"
+          "checkedOn": "2026-12-29"
         },
         "brazil": {
           "status": "not-listed",
           "note": "Brazil is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-29"
         },
         "uae": {
           "status": "listed",
           "note": "The UAE is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-29"
         },
         "israel": {
           "status": "listed",
           "note": "Israel is on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-29"
         },
         "morocco": {
           "status": "not-listed",
           "note": "Morocco is not on Polar's supported payout list. It was listed when checked on 2026-11-02.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-29"
         },
         "kenya": {
           "status": "listed",
           "note": "Kenya is on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-29"
         },
         "egypt": {
           "status": "listed",
           "note": "Egypt is on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-29"
         },
         "indonesia": {
           "status": "listed",
           "note": "Indonesia is on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-29"
         },
         "philippines": {
           "status": "listed",
           "note": "The Philippines is on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-29"
         },
         "south-africa": {
           "status": "listed",
           "note": "South Africa is on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-29"
         },
         "nepal": {
           "status": "not-listed",
           "note": "Nepal is not on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-29"
         },
         "jamaica": {
           "status": "listed",
           "note": "Jamaica is on Polar's payout country list (Stripe Connect Express).",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-29"
         },
         "serbia": {
           "status": "listed",
           "note": "Serbia is on Polar's payout country list (Stripe Connect Express).",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2026-12-29"
         },
         "uruguay": {
           "status": "listed",
           "note": "Uruguay is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-04"
+          "checkedOn": "2026-12-29"
         },
         "armenia": {
           "status": "listed",
           "note": "Armenia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-04"
+          "checkedOn": "2026-12-29"
         },
         "uzbekistan": {
           "status": "listed",
           "note": "Uzbekistan is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-04"
+          "checkedOn": "2026-12-29"
         },
         "saudi-arabia": {
           "status": "listed",
           "note": "Saudi Arabia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-04"
+          "checkedOn": "2026-12-29"
         },
         "dominican-republic": {
           "status": "listed",
           "note": "Dominican Republic is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-04"
+          "checkedOn": "2026-12-29"
         },
         "tunisia": {
           "status": "listed",
           "note": "Tunisia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-04"
+          "checkedOn": "2026-12-29"
         },
         "paraguay": {
           "status": "listed",
           "note": "Paraguay is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-05"
+          "checkedOn": "2026-12-29"
         },
         "guatemala": {
           "status": "listed",
           "note": "Guatemala is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-05"
+          "checkedOn": "2026-12-29"
         },
         "panama": {
           "status": "listed",
           "note": "Panama is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-05"
+          "checkedOn": "2026-12-29"
         },
         "albania": {
           "status": "listed",
           "note": "Albania is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-05"
+          "checkedOn": "2026-12-29"
         },
         "bahrain": {
           "status": "listed",
           "note": "Bahrain is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-05"
+          "checkedOn": "2026-12-29"
         },
         "qatar": {
           "status": "listed",
           "note": "Qatar is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-05"
+          "checkedOn": "2026-12-29"
         },
         "oman": {
           "status": "listed",
           "note": "Oman is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2026-12-29"
         },
         "jordan": {
           "status": "listed",
           "note": "Jordan is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2026-12-29"
         },
         "georgia": {
           "status": "not-listed",
           "note": "Georgia is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2026-12-29"
         },
         "moldova": {
           "status": "listed",
           "note": "Moldova is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2026-12-29"
         },
         "el-salvador": {
           "status": "listed",
           "note": "El Salvador is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2026-12-29"
         },
         "bolivia": {
           "status": "listed",
           "note": "Bolivia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2026-12-29"
         },
         "honduras": {
           "status": "not-listed",
           "note": "Honduras is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-07"
+          "checkedOn": "2026-12-29"
         },
         "azerbaijan": {
           "status": "listed",
           "note": "Azerbaijan is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-07"
+          "checkedOn": "2026-12-29"
         },
         "mongolia": {
           "status": "listed",
           "note": "Mongolia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-07"
+          "checkedOn": "2026-12-29"
         },
         "bosnia-and-herzegovina": {
           "status": "listed",
           "note": "Bosnia and Herzegovina is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-08"
+          "checkedOn": "2026-12-29"
         },
         "north-macedonia": {
           "status": "listed",
           "note": "North Macedonia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-08"
+          "checkedOn": "2026-12-29"
         },
         "tanzania": {
           "status": "listed",
           "note": "Tanzania is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-08"
+          "checkedOn": "2026-12-29"
         },
         "rwanda": {
           "status": "listed",
           "note": "Rwanda is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-08"
+          "checkedOn": "2026-12-29"
         },
         "ethiopia": {
           "status": "listed",
           "note": "Ethiopia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-08"
+          "checkedOn": "2026-12-29"
         },
         "cambodia": {
           "status": "listed",
           "note": "Cambodia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-08"
+          "checkedOn": "2026-12-29"
         },
         "mauritius": {
           "status": "listed",
           "note": "Mauritius is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-09"
+          "checkedOn": "2026-12-29"
         },
         "botswana": {
           "status": "listed",
           "note": "Botswana is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-09"
+          "checkedOn": "2026-12-29"
         },
         "guyana": {
           "status": "listed",
           "note": "Guyana is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-09"
+          "checkedOn": "2026-12-29"
         },
         "bahamas": {
           "status": "listed",
           "note": "The Bahamas is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-09"
+          "checkedOn": "2026-12-29"
         },
         "bhutan": {
           "status": "listed",
           "note": "Bhutan is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-09"
+          "checkedOn": "2026-12-29"
         },
         "brunei": {
           "status": "listed",
           "note": "Brunei is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-09"
+          "checkedOn": "2026-12-29"
         },
         "antigua-and-barbuda": {
           "status": "listed",
           "note": "Antigua and Barbuda is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-10"
+          "checkedOn": "2026-12-29"
         },
         "saint-lucia": {
           "status": "listed",
           "note": "Saint Lucia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-10"
+          "checkedOn": "2026-12-29"
         },
         "trinidad-and-tobago": {
           "status": "listed",
           "note": "Trinidad and Tobago is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-10"
+          "checkedOn": "2026-12-29"
         },
         "taiwan": {
           "status": "listed",
           "note": "Taiwan is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-11"
+          "checkedOn": "2026-12-29"
         },
         "kuwait": {
           "status": "listed",
           "note": "Kuwait is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-11"
+          "checkedOn": "2026-12-29"
         },
         "namibia": {
           "status": "listed",
           "note": "Namibia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-11"
+          "checkedOn": "2026-12-29"
         },
         "senegal": {
           "status": "listed",
           "note": "Senegal is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-11"
+          "checkedOn": "2026-12-29"
         },
         "mozambique": {
           "status": "listed",
           "note": "Mozambique is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-11"
+          "checkedOn": "2026-12-29"
         },
         "algeria": {
           "status": "listed",
           "note": "Algeria is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-11"
+          "checkedOn": "2026-12-29"
         },
         "south-korea": {
           "status": "listed",
           "note": "South Korea is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-12"
+          "checkedOn": "2026-12-29"
         },
         "iceland": {
           "status": "listed",
           "note": "Iceland is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-12"
+          "checkedOn": "2026-12-29"
         },
         "macao": {
           "status": "listed",
           "note": "Macao is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-12"
+          "checkedOn": "2026-12-29"
         },
         "laos": {
           "status": "listed",
           "note": "Laos is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-12"
+          "checkedOn": "2026-12-29"
         },
         "benin": {
           "status": "listed",
           "note": "Benin is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-12"
+          "checkedOn": "2026-12-29"
         },
         "madagascar": {
           "status": "listed",
           "note": "Madagascar is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-12"
+          "checkedOn": "2026-12-29"
         },
         "angola": {
           "status": "listed",
           "note": "Angola is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-29"
         },
         "gabon": {
           "status": "listed",
           "note": "Gabon is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-29"
         },
         "gambia": {
           "status": "listed",
           "note": "Gambia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-29"
         },
         "niger": {
           "status": "listed",
           "note": "Niger is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-29"
         },
         "zambia": {
           "status": "not-listed",
           "note": "Zambia is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-29"
         },
         "montenegro": {
           "status": "not-listed",
           "note": "Montenegro is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-29"
         },
         "uganda": {
           "status": "not-listed",
           "note": "Uganda is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2026-12-29"
         },
         "kyrgyzstan": {
           "status": "not-listed",
           "note": "Kyrgyzstan is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2026-12-29"
         },
         "maldives": {
           "status": "not-listed",
           "note": "The Maldives is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2026-12-29"
         },
         "barbados": {
           "status": "not-listed",
           "note": "Barbados is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2026-12-29"
         },
         "fiji": {
           "status": "not-listed",
           "note": "Fiji is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2026-12-29"
         },
         "seychelles": {
           "status": "not-listed",
           "note": "Seychelles is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2026-12-29"
         },
         "kosovo": {
           "status": "not-listed",
           "note": "Kosovo is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2026-12-29"
         },
         "suriname": {
           "status": "not-listed",
           "note": "Suriname is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2026-12-29"
         },
         "malawi": {
           "status": "not-listed",
           "note": "Malawi is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2026-12-29"
         },
         "togo": {
           "status": "not-listed",
           "note": "Togo is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2026-12-29"
         },
         "burkina-faso": {
           "status": "not-listed",
           "note": "Burkina Faso is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2026-12-29"
         },
         "grenada": {
           "status": "not-listed",
           "note": "Grenada is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2026-12-29"
         }
       },
       "seo": {
-        "title": "Polar (polar.sh): Fees, Supported Countries & Payouts (2026)",
-        "description": "Polar (Polar Software, Inc.) is a merchant of record charging 5% + 50 cents on Starter (from 3.4% + 30c on paid plans), paying out to 118 countries via Stripe Connect Express. No crypto or PayPal. Checked Dec 17, 2026.",
-        "h1": "Polar (polar.sh): fees, payouts and supported countries",
-        "lede": "Polar (operated by Polar Software, Inc.) is a merchant of record for software, SaaS and digital products. It charges 5% + 50 cents per sale on its free Starter plan (+1.5% for non-US cards), pays out manually to 118 countries through Stripe Connect Express, and does not support crypto payments or crypto products. Checked on Polar's docs and legal pages on 2026-12-17.",
+        "title": "Polar Payments (polar.sh): Fees & 118 Supported Countries",
+        "description": "Polar payments: 5% + 50 cents per sale on the free Starter plan, with payouts to 118 countries and territories through Stripe Connect Express. See Polar.sh fees, country list and payout rules.",
+        "h1": "Polar payments (polar.sh): supported countries, fees and payouts",
+        "lede": "Polar (polar.sh) is a payment service and merchant of record for software, SaaS and digital products: it charges 5% + 50 cents per sale on its free Starter plan and pays out to 118 countries and territories through Stripe Connect Express. Customers pay Polar, and Polar collects and pays sales tax and VAT.",
+        "comparison": {
+          "title": "Polar compared with Paddle and Sellfy",
+          "checkedOn": "2026-12-29",
+          "columns": [
+            {
+              "name": "Polar",
+              "path": null
+            },
+            {
+              "name": "Paddle",
+              "path": "/provider/paddle/"
+            },
+            {
+              "name": "Sellfy [affiliate]",
+              "path": "/provider/sellfy/"
+            }
+          ],
+          "rows": [
+            [
+              "Merchant of record",
+              "Yes",
+              "Yes",
+              "No"
+            ],
+            [
+              "Base price",
+              "Starter: free, 5% + 50 cents per transaction",
+              "5% + 50 cents per checkout transaction, no monthly fee",
+              "Starter: $29 a month, or $22 a month billed yearly; 0% Sellfy transaction fee, plus payment processing"
+            ],
+            [
+              "Other transaction fees",
+              "+1.5% for cards issued outside the US",
+              "Paddle describes its pricing as all-inclusive",
+              "Stripe or PayPal processing fees"
+            ],
+            [
+              "Seller countries",
+              "118 countries and territories listed",
+              "Software businesses anywhere except 28 listed unsupported countries and regions",
+              "Needs a Stripe or PayPal account"
+            ],
+            [
+              "Payouts",
+              "Manual, minimum $10 USD",
+              "Monthly by wire transfer or Payoneer, minimum $100",
+              "Directly to your Stripe or PayPal account"
+            ],
+            [
+              "Sales tax and VAT",
+              "Handled by Polar",
+              "Handled by Paddle",
+              "Handled by the seller"
+            ]
+          ],
+          "note": "Sellfy Starter covers up to $10,000 in sales per year.",
+          "sources": [
+            {
+              "name": "Polar fees",
+              "url": "https://polar.sh/docs/merchant-of-record/fees"
+            },
+            {
+              "name": "Polar supported countries",
+              "url": "https://polar.sh/docs/merchant-of-record/supported-countries"
+            },
+            {
+              "name": "Polar payouts",
+              "url": "https://polar.sh/docs/features/finance/payouts"
+            },
+            {
+              "name": "Paddle pricing",
+              "url": "https://www.paddle.com/pricing"
+            },
+            {
+              "name": "Paddle countries",
+              "url": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle"
+            },
+            {
+              "name": "Paddle payouts",
+              "url": "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid"
+            },
+            {
+              "name": "Sellfy pricing",
+              "url": "https://sellfy.com/pricing/"
+            },
+            {
+              "name": "Sellfy payments",
+              "url": "https://docs.sellfy.com/article/42-how-to-receive-payments-from-customers"
+            },
+            {
+              "name": "Sellfy merchant of record",
+              "url": "https://docs.sellfy.com/article/366-merchant-of-record"
+            }
+          ]
+        },
+        "countryList": {
+          "title": "Full list of Polar.sh supported payout countries",
+          "checkedOn": "2026-12-29",
+          "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+          "groups": [
+            {
+              "region": "Europe",
+              "countries": "Albania, Armenia, Austria, Azerbaijan, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Turkey, United Kingdom"
+            },
+            {
+              "region": "North America",
+              "countries": "Canada, Mexico, United States"
+            },
+            {
+              "region": "Central America and the Caribbean",
+              "countries": "Antigua and Barbuda, Bahamas, Costa Rica, Dominican Republic, El Salvador, Guatemala, Jamaica, Panama, Saint Lucia, Trinidad and Tobago"
+            },
+            {
+              "region": "South America",
+              "countries": "Argentina, Bolivia, Chile, Colombia, Ecuador, Guyana, Paraguay, Peru, Uruguay"
+            },
+            {
+              "region": "Asia and Pacific",
+              "countries": "Australia, Bangladesh, Bhutan, Brunei, Cambodia, Hong Kong, India, Indonesia, Japan, Kazakhstan, Laos, Macao, Malaysia, Mongolia, New Zealand, Pakistan, Philippines, Singapore, South Korea, Sri Lanka, Taiwan, Thailand, Uzbekistan, Vietnam"
+            },
+            {
+              "region": "Middle East",
+              "countries": "Bahrain, Israel, Jordan, Kuwait, Oman, Qatar, Saudi Arabia, United Arab Emirates"
+            },
+            {
+              "region": "Africa",
+              "countries": "Algeria, Angola, Benin, Botswana, Côte d’Ivoire (Ivory Coast), Egypt, Ethiopia, Gabon, Gambia, Ghana, Kenya, Madagascar, Mauritius, Mozambique, Namibia, Niger, Nigeria, Rwanda, Senegal, South Africa, Tanzania, Tunisia"
+            }
+          ]
+        },
         "faqs": [
           {
+            "q": "What is Polar payments?",
+            "a": "Polar (polar.sh) is a merchant of record run by Polar Software, Inc. It sells software, SaaS and digital products to your customers, handles sales tax and VAT, and pays your earnings to a bank account through Stripe Connect Express. Checked 2026-12-29."
+          },
+          {
+            "q": "Which countries does Polar.sh support?",
+            "a": "Polar lists 118 countries and territories for payouts, including India, Pakistan, Bangladesh, Nigeria, Egypt and Kenya. Stripe Payments does not need to be available in your country. Customers can buy from anywhere except Cuba, Iran, North Korea, Russia and Syria. Checked 2026-12-29."
+          },
+          {
+            "q": "Can I use Polar as an individual?",
+            "a": "Yes, if Stripe Connect Express supports individuals in your country. Polar's supported countries page explains how to check this on Stripe's verification requirements page. Individuals can withdraw to a personal bank account. Checked 2026-12-29."
+          },
+          {
             "q": "What are Polar's fees?",
-            "a": "On the free Starter plan, Polar charges 5% + 50 cents per transaction. Paid plans lower the rate: Pro is $20/month (3.8% + 40 cents), Growth is $100/month (3.6% + 35 cents) and Scale is $400/month (3.4% + 30 cents). Cards issued outside the US add 1.5%. There is no separate subscription fee on current plans, disputes cost $15, and Stripe payout fees are passed through with no markup. Checked on 2026-12-17."
-          },
-          {
-            "q": "Is Polar.sh legit, and what is Polar Software, Inc.?",
-            "a": "Polar (polar.sh) is operated by Polar Software, Inc., a US company that acts as Merchant of Record for software and digital product sales, handles global sales tax and VAT, and pays sellers through Stripe Connect Express. Because Polar takes on payment and tax liability, it reviews accounts and products against its Acceptable Use Policy and can hold payouts while an organization is under review. Checked on 2026-12-17."
-          },
-          {
-            "q": "Which countries does Polar support for payouts?",
-            "a": "Polar lists 118 countries and territories across Europe, the Americas, Asia-Pacific, the Middle East and Africa for payouts via Stripe Connect Express, including India, Pakistan, Nigeria, Egypt and Kenya where regular Stripe Payments is unavailable or invite-only. Customers can buy from anywhere except Cuba, Iran, North Korea, Russia and Syria. Checked on 2026-12-17."
+            "a": "Starter is free and charges 5% + 50 cents per transaction. Pro costs $20 a month (3.8% + 40 cents), Growth $100 a month (3.6% + 35 cents) and Scale $400 a month (3.4% + 30 cents). Cards issued outside the US add 1.5%, and each dispute costs $15. Checked 2026-12-29."
           },
           {
             "q": "How and when does Polar pay out?",
-            "a": "Payouts are manual withdrawals you trigger from the dashboard, up to once every 24 hours, to a connected Stripe Connect Express bank account. Organizations created on or after May 12, 2026 have a 7-day settlement delay before funds become available. The minimum payout is $10 USD (higher in some currencies and countries), Stripe payout fees are passed through (0.25% + 25 cents, 0% to 1.25% cross-border fee, and $2 if you had no payout in the prior 30 days), and bank arrival typically takes 4 to 7 business days. Checked on 2026-12-17."
+            "a": "You withdraw manually, up to once every 24 hours. The minimum is $10 USD and higher in some currencies and countries. Organizations created on or after May 12, 2026 wait 7 days by default before new transactions become available. Stripe then takes typically 4 to 7 business days to pay your bank. Payout fees are 0.25% + 25 cents, plus 0% to 1.25% for cross-border transfers, and $2 if you had no other payout in the previous 30 days. Checked 2026-12-29."
           },
           {
-            "q": "Does Polar support crypto payments or crypto products?",
-            "a": "No. Polar's supported checkout methods are cards, Apple Pay, Google Pay, Link, Amazon Pay, Cash App Pay, Alipay, WeChat Pay and listed local methods; cryptocurrency is not supported. Polar's Acceptable Use Policy also prohibits selling NFTs, crypto assets, trading bots and financial or trading services. Checked on 2026-12-17."
+            "q": "Is Polar.sh legit, and what is Polar Software, Inc.?",
+            "a": "Polar (polar.sh) is operated by Polar Software, Inc., which acts as merchant of record for software and digital product sales. Polar reviews accounts and products against its Acceptable Use Policy and can hold payouts while an organization is under review. Checked 2026-12-29."
+          },
+          {
+            "q": "Does Polar support crypto or PayPal?",
+            "a": "No. Polar's supported payment methods are cards, wallets such as Apple Pay and Google Pay, and several local methods. Polar says PayPal is its most requested added payment method and that there is no timeline for it. Polar also prohibits selling NFTs and crypto assets. Checked 2026-12-29."
+          }
+        ],
+        "links": [
+          {
+            "path": "/stripe-alternatives/",
+            "name": "Stripe alternatives for founders outside supported countries"
+          },
+          {
+            "path": "/compare/polar-vs-paddle/",
+            "name": "Polar vs Paddle"
+          },
+          {
+            "path": "/guides/polar-alternatives/",
+            "name": "Polar alternatives"
+          },
+          {
+            "path": "/guides/stripe-account-from-bangladesh/",
+            "name": "Is Stripe available in Bangladesh?"
+          },
+          {
+            "path": "/provider/sellfy/",
+            "name": "Sellfy: store builder for sellers who already use Stripe or PayPal"
+          },
+          {
+            "path": "/guides/us-llc-for-stripe/",
+            "name": "US LLC for Stripe: what non-residents need"
+          },
+          {
+            "path": "/provider/startglobal/",
+            "name": "StartGlobal: US company formation for non-US founders"
           }
         ]
       }
@@ -1906,7 +2092,7 @@
           "status": "grandfathered-only",
           "note": "Existing merchants from before March 23, 2026 are kept. New Bangladeshi merchants are not eligible.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-29"
         },
         "brazil": {
           "status": "listed",
@@ -2560,7 +2746,7 @@
           "status": "not-excluded",
           "note": "Bangladesh is not on Wise's unsupported list. Wise confirms business support during sign-up.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-11-29"
+          "checkedOn": "2026-12-29"
         },
         "brazil": {
           "status": "conditional",
@@ -2890,7 +3076,7 @@
           "status": "not-listed",
           "note": "Bangladesh is not on Airwallex's eligible list. A US-registered company is eligible.",
           "source": "https://help.airwallex.com/hc/en-gb/articles/4408591334937-Eligible-Countries-and-Territories",
-          "checkedOn": "2026-11-29"
+          "checkedOn": "2026-12-29"
         },
         "brazil": {
           "status": "listed",
@@ -3352,7 +3538,7 @@
           "label": "Bank account help",
           "value": "Starter includes guidance to apply for a US bank account through Mercury.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Other plans",
@@ -3364,7 +3550,7 @@
           "label": "Non-US founders",
           "value": "doola says you do not need to be a US citizen and that it serves 175+ countries.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Formation time",
@@ -3629,31 +3815,43 @@
           "label": "LLC formation",
           "value": "$39 plus state fees, first year of registered agent service included",
           "source": "https://www.northwestregisteredagent.com/llc",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Registered agent renewal",
           "value": "$125 per year, or $100 per state per year for five or more states",
           "source": "https://www.northwestregisteredagent.com/registered-agent",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Non-US founders",
           "value": "Northwest says you do not need to be a US citizen or set foot in the US to form an LLC.",
           "source": "https://www.northwestregisteredagent.com/llc/non-citizen",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "EIN service",
           "value": "$50 with an SSN. $200 without an SSN. Not included in the $39 formation.",
           "source": "https://www.northwestregisteredagent.com/start-a-business/ein-tax-id",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Mail forwarding",
           "value": "Commercial business address with a unique suite number. $49 per year with 15 scans, or $99 per year with 20 scans and an office lease. Registered agent service includes 10 free scans a year of non-state mail.",
           "source": "https://www.northwestregisteredagent.com/mail-forwarding",
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-29"
+        },
+        {
+          "label": "Registered agent coverage",
+          "value": "Northwest says it has offices in all 50 US states, Washington DC and Puerto Rico.",
+          "source": "https://www.northwestregisteredagent.com/llc",
+          "checkedOn": "2026-12-29"
+        },
+        {
+          "label": "Other formation inclusions",
+          "value": "The LLC formation service includes a business address, mail scanning, domain name, website, email address and phone number.",
+          "source": "https://www.northwestregisteredagent.com/llc",
+          "checkedOn": "2026-12-29"
         }
       ],
       "sellerCountries": {}
@@ -3758,19 +3956,19 @@
           "label": "LLC formation",
           "value": "$399 one-time, with all state and government fees included. Includes a name check, state filing, the first year of registered agent service and help opening a US business bank account.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Registered agent after year one",
           "value": "$99 per year.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Ongoing compliance",
           "value": "Pay as you go: state annual report $299 per year, bookkeeping priced by transaction volume, federal tax filing priced by revenue. Or Managed LLC at $149 per month, which covers registered agent, annual reports, bookkeeping and federal tax filing. Formation is billed separately.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Delaware C Corp",
@@ -3782,37 +3980,43 @@
           "label": "States",
           "value": "Any of the 50 states for an LLC. StartGlobal's LLC page says the process takes 1-3 business days.",
           "source": "https://startglobal.co/llc-formation/",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "EIN",
           "value": "Not stated. The pricing and LLC formation pages do not list an EIN as part of the $399 formation (unknown).",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "US business address",
           "value": "Sold separately. US Mailing Address is $9.99 per month or $99 per year with 10 scanned mails a year, extra mail $2.99 each, or $299 per year for unlimited mail.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Bank account help",
           "value": "Included with formation. StartGlobal says it guides you to remote providers such as Mercury, Wise, Bluevine or Lili, depending on where you live.",
           "source": "https://startglobal.co/llc-formation/business-bank-account/",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Non-US founders",
           "value": "StartGlobal says you do not need US citizenship, residency, an SSN or a visa, and that it serves founders from 150+ countries.",
           "source": "https://startglobal.co/llc-formation/",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-29"
         },
         {
           "label": "Excluded countries",
           "value": "Its terms bar anyone located in, organized under the laws of, or resident in a country under comprehensive OFAC sanctions, and anyone on an OFAC sanctions list. The terms do not name the countries.",
           "source": "https://startglobal.co/terms/",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-29"
+        },
+        {
+          "label": "Founder requirements",
+          "value": "StartGlobal says all you need to form an LLC is a valid ID and basic business information, and that no US visit is required.",
+          "source": "https://startglobal.co/llc-formation/",
+          "checkedOn": "2026-12-29"
         }
       ],
       "sellerCountries": {},
@@ -3925,7 +4129,7 @@
           "status": "not-excluded",
           "note": "Bangladesh is not on Relay's prohibited countries list. Relay still requires a US-registered business with US operating presence and a physical US address for beneficial owners.",
           "source": "https://relayfi.com/hc/en-us/articles/10239600121748-Prohibited-Countries/",
-          "checkedOn": "2026-11-29"
+          "checkedOn": "2026-12-29"
         },
         "brazil": {
           "status": "not-excluded",

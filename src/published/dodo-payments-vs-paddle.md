@@ -104,3 +104,5 @@ If your product is near any of these lines, read the full policy before you appl
 - Payout timing: Paddle pays out once a month. Dodo's pricing page does not state a payout schedule (checked 2026-12-06), so ask Dodo how often it pays out if timing matters.
 
 See also [Paddle alternatives compared](/guides/paddle-alternatives/), [Polar vs Dodo Payments](/compare/polar-vs-dodo-payments/), [Polar vs Lemon Squeezy (closed to new sellers)](/compare/polar-vs-lemon-squeezy/) and [all providers](/providers/).
+
+For a third merchant of record, see [Polar payments, fees and supported countries](/provider/polar/).

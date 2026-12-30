@@ -65,3 +65,5 @@ Stripe's global page says you can incorporate a US company from anywhere with St
 4. If none does, or you sell services, plan the US company route and price it.
 
 This page is information, not legal, tax or financial advice. See all the options on the [Stripe alternatives](/stripe-alternatives/) hub.
+
+For a neighboring country, see [Stripe in Bangladesh: US company costs and alternatives](/guides/stripe-account-from-bangladesh/).
