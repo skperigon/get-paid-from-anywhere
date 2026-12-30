@@ -1,7 +1,7 @@
 ---
 order: 314
 idea: 314
-status: ready
+status: published
 path: "compare/firstbase-vs-northwest-registered-agent"
 title: "Firstbase vs Northwest Registered Agent (2026): Non-US LLC Cost"
 h1: "Firstbase vs Northwest Registered Agent for non-US founders"
