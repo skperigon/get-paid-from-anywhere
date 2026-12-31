@@ -62,6 +62,8 @@ Our calculation from prices checked 2026-12-28. It excludes state fees where the
 
 Firstbase says registered agent services and a US address are required for incorporation. The calculation assumes the same published yearly prices in year 2.
 
+If you are also considering forming a Delaware company with Stripe, compare doola and Firstbase with other [Stripe Atlas alternatives](/guides/stripe-atlas-alternatives/), including their two-year service costs.
+
 ## Which one to pick
 
 - **doola:** the entry plan includes the registered agent, EIN and US mailing address, and you pay one yearly provider fee plus state fees.

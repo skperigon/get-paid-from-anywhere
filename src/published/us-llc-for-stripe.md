@@ -78,6 +78,8 @@ A merchant of record sells to your customer for you and pays you out, so you do 
 
 ## See also
 
+- [Wise Business fees and requirements](/provider/wise-business/) for US and Canadian accounts
+
 - [Stripe Atlas alternatives](/guides/stripe-atlas-alternatives/)
 - [Stripe account from Bangladesh](/guides/stripe-account-from-bangladesh/)
 - [Receive international payments in Pakistan](/guides/receive-international-payments-pakistan/)

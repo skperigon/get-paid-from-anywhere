@@ -88,6 +88,10 @@ Morocco was on Polar's payout list when we checked on 2026-10-30 and was gone on
 
 Source: [Stripe Managed Payments eligibility](https://docs.stripe.com/payments/managed-payments/eligibility). Polar's product rules are covered in [Polar vs Paddle](/compare/polar-vs-paddle/).
 
+## If you need a US company
+
+If you live where Stripe is unavailable and are considering a US company, see [Stripe Atlas alternatives](/guides/stripe-atlas-alternatives/) for formation prices and what each service includes for non-US founders.
+
 ## Which to pick
 
 - Seller in a country Stripe does not list, such as Pakistan, Bangladesh or Egypt: Polar, if your country is on its payout list.

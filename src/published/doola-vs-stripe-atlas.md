@@ -72,6 +72,6 @@ Stripe says Delaware C corporations pay an annual report fee and franchise tax, 
 
 ## After you form the company
 
-A US company still needs a bank account and a way to take payments. See [US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/) and [Wyoming vs Delaware LLC for non-residents](/guides/wyoming-vs-delaware-llc-for-non-residents/). If you only sell software or digital products, a merchant of record may mean you do not need a US company at all. See [Stripe alternatives](/stripe-alternatives/).
+A US company still needs a bank account and a way to take payments. For one option to receive international payments, see [Wise Business fees and requirements](/provider/wise-business/). See [US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/) and [Wyoming vs Delaware LLC for non-residents](/guides/wyoming-vs-delaware-llc-for-non-residents/). If you only sell software or digital products, a merchant of record may mean you do not need a US company at all. See [Stripe alternatives](/stripe-alternatives/).
 
 This page is not legal, tax or immigration advice. Verify current prices with the provider before you pay. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.

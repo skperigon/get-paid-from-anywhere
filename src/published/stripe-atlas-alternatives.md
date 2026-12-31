@@ -1,24 +1,24 @@
 ---
 order: 24
 idea: 29
-status: published
+status: "published"
 path: "guides/stripe-atlas-alternatives"
-title: "Stripe Atlas Alternatives (2026): Cost, LLC vs C-Corp & Non-US Options"
-h1: "Stripe Atlas alternatives for non-US founders"
-description: "Stripe Atlas costs $500 one-time ($100/yr registered agent after year 1) and forms Delaware LLCs or C-Corps only. Compare Northwest ($39 + state fees), Firstbase ($99 offer / $399 list + required add-ons), doola ($297/yr + state fees), Clemta ($349/yr + state fees) and StartGlobal ($399 all-in LLC, any state), checked 2026-12-22."
-checkedOn: "2026-12-22"
+title: "Stripe Atlas Alternatives (2026): doola, Firstbase and Costs Compared"
+h1: "Stripe Atlas alternatives: doola, Firstbase and other options for non-US founders"
+description: "Stripe Atlas alternatives include Northwest ($39 + state fees), Firstbase, doola, Clemta and StartGlobal ($399 with state fees). Stripe Atlas costs $500 and forms Delaware companies only. Checked 2026-12-30."
+checkedOn: "2026-12-30"
 sources:
   - "https://stripe.com/atlas"
   - "https://stripe.com/legal/atlas"
   - "https://www.doola.com/pricing/"
   - "https://help.doola.com/what-is-doola-starter-plan-"
   - "https://www.firstbase.io/pricing"
-  - "https://www.firstbase.io/registered-agent-service"
+  - "https://www.firstbase.io/"
   - "https://www.northwestregisteredagent.com/llc"
   - "https://www.northwestregisteredagent.com/registered-agent"
   - "https://www.northwestregisteredagent.com/llc/non-citizen"
   - "https://www.northwestregisteredagent.com/start-a-business/ein-tax-id"
-  - "https://www.northwestregisteredagent.com/mail-forwarding"
+  - "https://www.northwestregisteredagent.com/business-address/mail-forwarding"
   - "https://www.clemta.com/pricing"
   - "https://startglobal.co/pricing/"
   - "https://startglobal.co/llc-formation/"
@@ -26,94 +26,116 @@ sources:
   - "https://startglobal.co/llc-formation/business-bank-account/"
   - "https://startglobal.co/terms/"
 faqs:
-  - q: "How much does Stripe Atlas cost?"
-    a: "Stripe Atlas costs $500 one-time, including Delaware state filing fees, next-day incorporation, IRS EIN filing, Cooley-designed legal documents, founder equity issuance, 83(b) election filing and the first year of registered agent service. After year one, the registered agent costs $100 per year. Delaware annual report fees, franchise tax (for C-Corps) or annual LLC tax, and federal/state tax filings are separate. Checked 2026-12-22."
   - q: "doola vs Stripe Atlas: which is better for a non-US founder?"
-    a: "Stripe Atlas costs $500 one-time (Delaware fees included) plus $100/year for registered agent after year one, and is built for Delaware C-Corps or Delaware LLCs that want Stripe Treasury, SAFEs and Cooley-designed startup documents. doola Starter costs $297/year plus state fees (billed annually), includes EIN, registered agent and a virtual US business address, and supports LLCs or C-Corps. Over two years, Stripe Atlas's service fees are $600 (Delaware fees included), while doola Starter is $594 plus state fees, though doola includes a virtual US mailing address that Atlas does not. Checked 2026-12-22."
+    a: "doola Starter costs $297 a year plus state fees and includes the EIN, registered agent and a US mailing address. Stripe Atlas costs $500 one-time, including Delaware filing fees and the EIN, then $100 a year for the registered agent, and forms Delaware companies only. Over two years the service fees are $594 plus state fees for doola and $600 for Stripe Atlas. Checked 2026-12-30."
   - q: "Stripe Atlas vs Firstbase: how do their costs compare?"
-    a: "Firstbase Start advertises a $99 offer price ($399 list) plus state fee for a Delaware or Wyoming company with expedited EIN setup, but Firstbase requires both a registered agent ($299/state/year) and a US address (Mailroom from $35/month or $315/year) for incorporation. That puts Firstbase's first-year minimum above $700 plus state fees when using Firstbase for all three, compared with Stripe Atlas at $500 all-in for year one ($100/year registered agent after, no US mailing address included). Firstbase supports Wyoming as well as Delaware, whereas Atlas is Delaware only. Checked 2026-12-22."
-  - q: "Should a non-US founder form an LLC or a Delaware C-Corp?"
-    a: "A Delaware C-Corp is the standard structure if you plan to raise venture capital, issue employee stock options or raise on SAFEs. Many bootstrapped or solo non-US founders pick a single-member LLC (often in Wyoming or Delaware) for simpler governance and lower state fees in Wyoming, though a foreign-owned single-member LLC still has US IRS filing duties such as Form 5472. Ask a qualified tax professional before choosing."
+    a: "Firstbase Start shows a $99 offer price ($399 list) plus the state fee, and forms companies in Delaware or Wyoming. Firstbase requires a registered agent ($299 per state per year) and a US address (Mailroom from $315 a year). Using all three Firstbase services costs $713 plus state fees in year one, against $500 for Stripe Atlas, which includes Delaware filing fees. Checked 2026-12-30."
+  - q: "How much does Stripe Atlas cost?"
+    a: "Stripe Atlas costs $500, including Delaware filing fees, next-day incorporation, EIN filing, legal documents designed with Cooley, founder equity issuance, 83(b) election filing and the first year of registered agent service. The registered agent costs $100 a year after that. Delaware annual taxes and federal and state tax filings are separate. Checked 2026-12-30."
   - q: "What is the cheapest Stripe Atlas alternative?"
-    a: "On the providers' own pages checked 2026-12-22, Northwest Registered Agent has the lowest published formation fee at $39 plus state fees, including the first year of registered agent service ($125/year after). However, Northwest charges $200 extra for an EIN if you do not have a US SSN (or you can apply to the IRS yourself for free). StartGlobal ($399 one-time with state fees and year-one registered agent included) and doola Starter ($297/year plus state fees, EIN and US address included) have lower all-in year-one service prices than Stripe Atlas ($500) depending on state fees and whether you need EIN and mail services."
+    a: "Northwest Registered Agent has the lowest upfront formation fee among the providers here: $39 plus state fees, with the first year of registered agent service included. Northwest charges $200 to get an EIN if you do not have an SSN. The IRS itself does not charge for an EIN. Checked 2026-12-30."
+  - q: "Which Stripe Atlas alternative includes a US mailing address?"
+    a: "doola Starter includes a virtual US mailing and business address. Clemta includes a business address with three mail scans a year. Northwest, Firstbase and StartGlobal sell mailing addresses as separate services or add-ons. Stripe Atlas's listed inclusions do not include a mailing address. Checked 2026-12-30."
+  - q: "Can a non-US founder use Stripe Atlas or its alternatives?"
+    a: "Yes. Stripe says founders from anywhere in the world can use Atlas without US citizenship, residency, a US address or a Social Security number. Northwest, doola and StartGlobal also say non-US founders can form a company with them. Banks and Stripe still make their own approval decisions. Checked 2026-12-30."
 ---
 
-**Stripe Atlas costs $500 one-time ($100/year after year one) and forms Delaware LLCs or Delaware C-Corps only**, so non-US founders looking for a lower upfront cost, a Wyoming LLC, or an included US mailing address usually compare **Northwest Registered Agent, Firstbase, doola, Clemta and StartGlobal**. Every price and feature below comes from each provider's own pages, checked on 2026-12-22.
+Stripe Atlas alternatives for non-US founders include Northwest Registered Agent, Firstbase, doola, Clemta and StartGlobal, with upfront formation prices from $39 plus state fees to $399 with state fees included. Stripe Atlas costs $500 one-time and forms only Delaware LLCs and Delaware C corporations.
 
-Prices change and promotional offers end, so verify with the provider before you pay. This page is not legal or tax advice. State fees and state taxes are extra unless noted below. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.
+All prices below are from each provider's own website, checked on 2026-12-30. Some provider links on this site are affiliate links. They are marked, and the [affiliate disclosure](/affiliate-disclosure/) lists them.
 
-## Stripe Atlas alternatives compared (checked 2026-12-22)
+## Stripe Atlas alternatives compared (checked 2026-12-30)
 
-Ordered strictly by published upfront formation price, lowest to highest.
+Ordered by published upfront formation price, lowest to highest. Some prices exclude state fees, so the order does not always match the total you pay.
 
-| Provider (checked 2026-12-22) | Formation price | Registered agent | EIN | Entities & states | US business address |
+| Provider (checked 2026-12-30) | Formation price | Registered agent | EIN | Entities and states | US mailing address |
 | --- | --- | --- | --- | --- | --- |
-| [Northwest Registered Agent](/provider/northwest-registered-agent/) | $39 + state fees | Year 1 included, then $125/yr ($100/state for 5+) | Not included ($50 with SSN, $200 without) | LLC or Corp; all 50 states, DC & PR | Commercial address mail forwarding from $49/yr (15 scans) or $99/yr (20 scans + lease); RA includes 10 free non-state scans/yr |
-| [Firstbase](/provider/firstbase/) | $99 offer ($399 list) + state fee | Required: $299/state/yr (Firstbase Agent) | Included (expedited) | LLC or C-Corp; Delaware or Wyoming | Required: Mailroom Basic $35/mo ($315/yr) or Premium $50/mo ($350/yr) |
-| [doola](/provider/doola/) | Starter $297/yr + state fees | Included in Starter | Included | LLC or C-Corp; states not listed on pricing page (unknown) | Included (virtual US mailing/business address) |
-| Clemta | Essentials $349/yr + state fee | Included in Essentials | Included | LLC or Corp; states not listed on pricing page (unknown) | Included (3 mail scans/yr) |
-| [StartGlobal](/provider/startglobal/) | $399 one-time LLC (state fees included); $599 Delaware C-Corp | Year 1 included, then $99/yr | Not stated on pricing or LLC pages (unknown; confirm first) | LLC in all 50 states; C-Corp in Delaware | Sold separately: $9.99/mo or $99/yr (10 scans) or $299/yr unlimited |
-| [Stripe Atlas](/provider/stripe-atlas/) | $500 one-time (Delaware fees included) | Year 1 included, then $100/yr | Included | Delaware C-Corp (incl. subsidiary) or Delaware LLC only | Not included (registered agent address is not a mail-forwarding address) |
+| [Northwest Registered Agent](/provider/northwest-registered-agent/) | $39 + state fees | Year 1 included, then $125/yr | Extra: $50 with SSN, $200 without | LLC; Northwest has registered agent offices in all 50 states, DC and Puerto Rico | From $49/yr |
+| [Firstbase](/provider/firstbase/) | $99 offer ($399 list) + state fee | Required, $299/state/yr | Included | LLC or C-Corp in Delaware or Wyoming | Required; from $315/yr |
+| [doola](/provider/doola/) | $297/yr + state fees | Included | Included | LLC or C-Corp; formation states unknown | Included |
+| Clemta | $349/yr + state fee | Included | Included | Company formation; entity types and states unknown | Included, 3 scans/yr |
+| [StartGlobal](/provider/startglobal/) | $399 one-time, state fees included | Year 1 included, then $99/yr | Not stated (unknown) | LLC in any state; $599 Delaware C-Corp | From $9.99/mo |
+| [Stripe Atlas](/provider/stripe-atlas/) | $500 one-time, Delaware filing fees included | Year 1 included, then $100/yr | Included | Delaware LLC or C-Corp only | Not listed as included |
 
-Sources: [Stripe Atlas](https://stripe.com/atlas), [doola pricing](https://www.doola.com/pricing/), [doola Starter](https://help.doola.com/what-is-doola-starter-plan-), [Firstbase pricing](https://www.firstbase.io/pricing), [Firstbase Agent](https://www.firstbase.io/registered-agent-service), [Northwest LLC](https://www.northwestregisteredagent.com/llc), [Northwest registered agent](https://www.northwestregisteredagent.com/registered-agent), [Northwest EIN](https://www.northwestregisteredagent.com/start-a-business/ein-tax-id), [Northwest mail forwarding](https://www.northwestregisteredagent.com/mail-forwarding), [Clemta pricing](https://www.clemta.com/pricing), [StartGlobal pricing](https://startglobal.co/pricing/) and [StartGlobal C Corp](https://startglobal.co/corp/).
+## Two-year service cost for an LLC
 
-## Stripe Atlas: what the $500 actually covers
+Our calculation uses current prices, assumes prices stay the same and keeps each provider's registered agent service for year two. It excludes annual state taxes and tax filing.
 
-[Stripe Atlas](/provider/stripe-atlas/) forms a Delaware C corporation (including subsidiaries) or a Delaware LLC. On 2026-12-22, Stripe's Atlas page lists the $500 one-time fee as including:
+| Provider (checked 2026-12-30) | Two-year calculation | Two-year service cost |
+| --- | --- | --- |
+| Northwest Registered Agent | $39 + $125 registered agent | $164 + state fees and EIN |
+| Northwest Registered Agent with EIN service for a founder without an SSN | $39 + $200 + $125 | $364 + state fees |
+| Firstbase | $99 + 2 x ($299 registered agent + $315 Mailroom Basic) | $1,327 + state fees |
+| doola Starter | 2 x $297 | $594 + state fees |
+| Clemta Essentials | 2 x $349 | $698 + state fees |
+| StartGlobal | $399 + $99 registered agent | $498; EIN unknown |
+| Stripe Atlas | $500 + $100 registered agent | $600 |
 
-- Delaware state filing and government fees with next-day incorporation
-- Company tax ID (EIN) filing with the IRS (1 to 2 business days with a US SSN, US company address and US phone; several weeks without all three)
-- Cooley-designed formation documents, board/officer appointments, founder equity issuance and automatic 83(b) election filing
-- First year of registered agent service ($100/year after year one)
-- Ability to open a Stripe Treasury bank account ($0 minimums, $0 monthly fees), accept Stripe payments and fundraise on SAFEs before the EIN arrives, plus $2.5K in Stripe credits, $200K+ in partner perks, and a $500 deposit if you open a Stripe Treasury account within 7 days of incorporating
+## Stripe Atlas: what the $500 covers
 
-Non-US founders can apply from almost anywhere without US citizenship, residency, a US address or an SSN. Atlas fits startups raising VC in Delaware. If you want a Wyoming LLC, a US mailing address, or lower multi-year compliance fees, compare the options below.
+[Stripe Atlas](/provider/stripe-atlas/) forms a Delaware C corporation (including subsidiaries) or a Delaware LLC for $500. The price includes Delaware filing fees, next-day incorporation, EIN filing, legal documents, board and officer appointments, founder equity, automatic 83(b) election filing and the first year of registered agent service.
+
+Stripe says the EIN typically arrives in one to two business days if you provide a US Social Security number, US company address and US phone number. Without all three, it can take several weeks. After incorporating, you can apply for a Stripe Treasury bank account, accept payments and fundraise on SAFEs before the EIN arrives. Stripe also lists $2.5K in Stripe product credits, more than $200K in partner offers, and $500 if you open a Stripe Treasury account within 7 days of incorporating. Under the [Atlas terms](https://stripe.com/legal/atlas), you remain responsible for corporate, tax and other filings.
+
+Stripe describes C corporations as common for startups that plan to raise venture capital or issue stock to employees, and LLCs as a better fit for businesses that want more flexibility. See [Wyoming vs Delaware LLC for non-residents](/guides/wyoming-vs-delaware-llc-for-non-residents/).
 
 ## Northwest Registered Agent
 
-[Northwest Registered Agent](/provider/northwest-registered-agent/) forms an LLC for $39 plus state fees in all 50 states, DC and Puerto Rico, with the first year of registered agent service included ($125/year after, or $100/state/year for 5+ states). Northwest says you do not need to be a US citizen or visit the US to form an LLC.
+[Northwest Registered Agent](/provider/northwest-registered-agent/) forms an LLC for $39 plus state fees. The price includes the first year of registered agent service, which renews at $125 a year, or $100 per state per year for five or more states. Northwest says a non-US citizen can form an LLC without traveling to the US.
 
-The EIN is not included in the $39 fee: Northwest charges $50 if you have a US SSN and $200 if you do not (you can also apply to the IRS yourself for free by fax or mail if you lack an SSN/ITIN). Registered agent service includes 10 free non-state mail scans per year, and commercial Mail Forwarding with a unique suite number starts at $49/year (15 scans) or $99/year (20 scans plus an office lease).
+The EIN is separate: $50 with an SSN and $200 without one. You can also apply directly to the IRS, which does not charge for an EIN. Registered agent service includes up to 10 free scans a year of ordinary business mail. Mail forwarding gives you a commercial address and a unique suite number for $49 a year (15 scans) or $99 a year (20 scans and an office lease).
 
 ## Firstbase
 
-[Firstbase](/provider/firstbase/) Start forms an LLC or C-Corp in Delaware or Wyoming with expedited EIN setup, banking partner access and $350K+ in partner deals. On 2026-12-22, the pricing page shows a $99 offer price (list price $399) plus the state fee. When the $99 offer ends is unknown.
+[Firstbase](/provider/firstbase/) Start forms an LLC or C corporation in Delaware or Wyoming. It includes expedited EIN setup, bank account setup with a banking partner and more than $350K in deals. The pricing page shows $99 and a $399 list price, plus the state fee. The same offer label also says "Formation is on us. Pay only your state fee." Confirm the price at checkout; the end date of the offer is unknown.
 
-Watch the required add-ons: Firstbase states that both a registered agent and a US address are required for incorporation. Firstbase Agent is $299/state/year, and Mailroom is $35/month ($315/year) for Basic or $50/month ($350/year) for Premium (NYC, San Francisco or Florida). For ongoing compliance, Firstbase One bundles Mailroom Premium, Registered Agent, Accounting and Tax Filing at $199/month billed yearly ($2,388/year); standalone non-US single-member LLC tax filing (Form 5472 and Pro Forma Form 1120) is $899/year, and C-Corp or multi-member LLC tax filing is $1,799/year. Firstbase says it serves 190+ countries.
+Firstbase says a registered agent and a US address are required for incorporation. Its registered agent is $299 per state per year. Mailroom Basic is $35 a month or $315 a year, and Premium is $50 a month or $350 a year. Firstbase One costs $199 a month, billed yearly at $2,388, and bundles compliance services. Standalone tax filing is $899 a year for a non-US owned single-member LLC and $1,799 a year for a C corporation or multi-member LLC. Firstbase says it serves 190+ countries. See [Stripe Atlas vs Firstbase](/compare/stripe-atlas-vs-firstbase/).
 
 ## doola
 
-[doola](/provider/doola/) Starter costs $297/year plus state fees (billed annually). It includes LLC or C-Corp formation filed in 1 to 2 business days, EIN, operating agreement, registered agent service, a virtual US mailing/business address and guidance to apply for a US bank account via Mercury. doola says no US citizenship is required and that it serves 175+ countries.
+[doola](/provider/doola/) Starter costs $297 a year plus state fees. It includes LLC or C corporation formation filed in one to two business days, an EIN, an operating agreement or corporate bylaws, registered agent service, a US mailing address and guidance for applying to a US bank account through Mercury. doola says you do not need to be a US citizen and that it serves 175+ countries.
 
-Higher annual plans add compliance and bookkeeping: Pulse bookkeeping is $300/year after a 30-day trial, Tax and Compliance is $1,999/year plus state fees (includes annual state report and IRS federal tax filing), and Business-in-a-Box is $2,999/year ($329/month) plus state fees. Because Starter renews at $297/year, compare year-two renewal costs against standalone registered agents ($99 to $125/year). For a full side-by-side, see [doola vs Stripe Atlas](/compare/doola-vs-stripe-atlas/).
+Pulse bookkeeping costs $300 a year after a 30-day trial. Tax and Compliance is $1,999 a year plus state fees and adds tax filings. Business-in-a-Box is $2,999 a year or $329 a month, plus state fees. See [doola vs Stripe Atlas](/compare/doola-vs-stripe-atlas/).
 
 ## Clemta
 
-Clemta's Essentials plan is $349/year ($29/month billed annually) plus the state fee. It includes company formation, EIN application, bank account application guidance, registered agent service, a US business address with mail forwarding (3 scans/year), operating agreement or corporate bylaws and Clemta Books. Pro ($1,068/year + state fee) adds annual state reports and federal tax filings; Premium ($2,879/year + state fee) adds monthly bookkeeping, quarterly CPA meetings and Stripe/PayPal/marketplace application support. Clemta says it serves 170+ countries. Which states it forms in is not listed on the pricing page (unknown).
+Clemta Essentials costs $349 a year plus the state fee. It includes company formation, the EIN application, bank application guidance, a registered agent, a business address with three mail scans a year, an operating agreement or bylaws and Clemta Books. Pro ($1,068 a year plus state fee) adds state reports and federal tax filings. Premium ($2,879 a year plus state fee) adds expedited services and help applying for Stripe, PayPal and marketplaces. Clemta subscriptions renew automatically unless you turn renewal off. Clemta says it serves 170+ countries.
 
 ## StartGlobal
 
-[StartGlobal](/provider/startglobal/) forms an LLC in any of the 50 states for $399 one-time, with all state and government fees included (most approved in 24 to 48 hours). The $399 price includes a name check, state filing, the first year of registered agent service ($99/year after), an operating agreement and guided setup for a remote US business bank account (Mercury, Wise, Bluevine or Lili depending on where you live).
+[StartGlobal](/provider/startglobal/) forms an LLC in any of the 50 states. Its pricing page lists $399 one-time with all state and government fees included. The package includes a name check, state filing, the first year of registered agent service ($99 a year after that) and help opening a US business bank account remotely through Mercury, Wise, Bluevine or Lili, depending on where you live. It also helps set up an operating agreement. StartGlobal says most LLCs are formed within 24 to 48 hours.
 
-For startups, StartGlobal also forms a Delaware C-Corp for $599 one-time (Delaware fees, first-year registered agent, bylaws, board consent, founder stock agreements, 83(b) tracking, cap table, option pool and Y Combinator post-money SAFEs included). Ongoing LLC compliance is either pay-as-you-go (registered agent $99/year, state annual report $299/year, bookkeeping by transaction volume, federal tax filing by revenue) or Managed LLC at $149/month (formation billed separately). A US Mailing Address is sold separately at $9.99/month or $99/year (10 scans) or $299/year (unlimited).
+StartGlobal forms a Delaware C corporation for $599 one-time, including Delaware filing fees, founding documents, cap table, option pool and SAFE documents. Optional LLC compliance is pay as you go, including $299 a year for the state annual report, or Managed LLC at $149 a month. A US mailing address is sold separately for $9.99 a month or $99 a year (10 scans a year), or $299 a year for unlimited mail.
 
-StartGlobal says it serves founders in 150+ countries without US citizenship, residency, SSN or visa, and its [terms](https://startglobal.co/terms/) bar users located in, organized under, or resident in countries under comprehensive OFAC sanctions. Whether an EIN is included in the $399 formation is not explicitly stated on the pricing or LLC pages (unknown; ask before paying). You can review plans on [StartGlobal (affiliate link)](https://startglobal.co/?via=founderpayouts).
+StartGlobal says it serves founders from 150+ countries and requires no US citizenship, residency, SSN or visa. Its [terms](https://startglobal.co/terms/) exclude users in countries under comprehensive OFAC sanctions. Two points differ between its pages: the pricing page says state fees are included, while the terms say state filing fees are separate from service fees; and the LLC page advertises a 100% refund, while the terms limit LLC formation refunds to requests made before filing. The pricing and LLC pages do not say whether an EIN is included. Confirm these points before paying.
+
+You can review plans on [StartGlobal (affiliate link)](https://startglobal.co/?via=founderpayouts) or read [StartGlobal vs Stripe Atlas](/compare/startglobal-vs-stripe-atlas/).
 
 ## Before you choose
 
-- **Pick entity and state first.** A Delaware C-Corp fits VC fundraising; many solo founders pick a Wyoming LLC for lower annual state fees. See [Wyoming vs Delaware LLC for non-residents](/guides/wyoming-vs-delaware-llc-for-non-residents/).
-- **Add up year one and year two.** Include state filing fees, year-two registered agent renewals, EIN filing if not included, US address fees and annual state/federal tax filings.
-- **Check Stripe and banking rules separately.** Forming a US company does not guarantee a Stripe account or a US bank account. See [US LLC for Stripe](/guides/us-llc-for-stripe/) and [US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/).
-- **Do not need a US company at all?** If you sell SaaS or digital products, a merchant of record handles global tax and pays you out locally without US incorporation. See [Stripe alternatives by country](/stripe-alternatives/).
+- **Choose the entity and state first.** Decide whether you need a Delaware company for investors or an LLC in another state.
+- **Add up two years.** Include state fees, registered agent renewals, the EIN, a mailing address and tax filings.
+- **Check Stripe and banking rules separately.** Forming a US company does not guarantee a Stripe account or a bank account. See [US LLC for Stripe](/guides/us-llc-for-stripe/) and [Wise Business fees and requirements](/provider/wise-business/).
+- **Consider whether you need a US company.** If you sell software or digital products, a merchant of record can accept payments and pay you without a US company, depending on your country. See [Stripe alternatives by country](/stripe-alternatives/).
+
+**Verify with the provider.** Prices change and promotional offers end, so verify with the provider before you pay. This page is not legal or tax advice.
+
+## Sources (checked 2026-12-30)
+
+- [Stripe Atlas](https://stripe.com/atlas) and [Stripe Atlas terms](https://stripe.com/legal/atlas)
+- [Northwest LLC](https://www.northwestregisteredagent.com/llc), [Northwest registered agent](https://www.northwestregisteredagent.com/registered-agent), [Northwest for non-citizens](https://www.northwestregisteredagent.com/llc/non-citizen), [Northwest EIN](https://www.northwestregisteredagent.com/start-a-business/ein-tax-id) and [Northwest mail forwarding](https://www.northwestregisteredagent.com/business-address/mail-forwarding)
+- [Firstbase pricing](https://www.firstbase.io/pricing) and [Firstbase](https://www.firstbase.io/)
+- [doola pricing](https://www.doola.com/pricing/) and [doola Starter](https://help.doola.com/what-is-doola-starter-plan-)
+- [Clemta pricing](https://www.clemta.com/pricing)
+- [StartGlobal pricing](https://startglobal.co/pricing/), [StartGlobal LLC](https://startglobal.co/llc-formation/), [StartGlobal C corporation](https://startglobal.co/corp/), [StartGlobal business bank account](https://startglobal.co/llc-formation/business-bank-account/) and [StartGlobal terms](https://startglobal.co/terms/)
 
 ## See also
 
 - [Stripe alternatives by country](/stripe-alternatives/)
 - [doola vs Stripe Atlas](/compare/doola-vs-stripe-atlas/)
+- [Stripe Atlas vs Firstbase](/compare/stripe-atlas-vs-firstbase/)
+- [doola vs Firstbase](/compare/doola-vs-firstbase/)
 - [US LLC for Stripe: what non-residents need](/guides/us-llc-for-stripe/)
-- [US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/)
-- [Wyoming vs Delaware LLC for non-residents](/guides/wyoming-vs-delaware-llc-for-non-residents/)
-- [StartGlobal full facts and pricing](/provider/startglobal/)
-- [Stripe supported countries and fees](/provider/stripe/)
-- [Stripe Atlas full facts and pricing](/provider/stripe-atlas/)
-- [All providers compared](/providers/)
+- [StartGlobal vs Stripe Atlas](/compare/startglobal-vs-stripe-atlas/)
+- [StartGlobal pricing and facts](/provider/startglobal/)
+- [Stripe Atlas pricing and facts](/provider/stripe-atlas/)

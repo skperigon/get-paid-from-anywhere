@@ -143,6 +143,8 @@ Country eligibility is a separate gate from product fit. Seller-country detail f
 
 ## See also
 
+- [Stripe Atlas alternatives](/guides/stripe-atlas-alternatives/): formation services for SaaS founders who need a US company
+
 - [Open a US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/)
 - [Paddle alternatives](/guides/paddle-alternatives/)
 - [Moving off Lemon Squeezy: alternatives](/guides/lemon-squeezy-alternatives/)

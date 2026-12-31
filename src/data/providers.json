@@ -649,44 +649,56 @@
         "value": "No",
         "note": "Atlas is a company formation service, not a payment provider.",
         "source": "https://stripe.com/atlas",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-30"
       },
       "facts": [
         {
           "label": "Setup fee",
           "value": "$500 one-time. Stripe says this includes Delaware filing fees, next-day incorporation, IRS EIN filing, Cooley-designed documents, founder equity issuance, 83(b) election filing and the first year of registered agent service.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Registered agent after year one",
           "value": "$100 per year after the first year.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "State",
           "value": "Delaware only, as an LLC or a C corporation (including C-Corp subsidiaries).",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Banking and perks",
           "value": "Companies can open a Stripe Treasury bank account ($0 minimums, $0 monthly fees), accept Stripe payments and fundraise on SAFEs before the EIN arrives. Includes $2.5K in Stripe credits, $200K+ in partner perks, and a $500 deposit if a Stripe Treasury account is opened within 7 days of incorporating.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Non-US founders",
           "value": "Stripe says founders from anywhere in the world can use Atlas to form a US company in Delaware, without being a US citizen or resident, and without a US address or Social Security number. Stripe notes that US contact and tax information can speed up tax ID processing and may be required for some banking and Stripe services.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "EIN timing",
           "value": "One to two business days with a US Social Security number, US company address and US phone number. Without all three, it can take several weeks.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "label": "Ongoing Delaware costs",
+          "value": "Delaware C corporations separately pay an annual report fee and franchise tax, and Delaware LLCs pay an annual tax. The company is also responsible for applicable federal and state tax filings.",
+          "source": "https://stripe.com/atlas",
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "label": "Incorporation time",
+          "value": "The application takes less than 10 minutes, and most companies are incorporated within one business day.",
+          "source": "https://stripe.com/atlas",
+          "checkedOn": "2026-12-30"
         }
       ],
       "sellerCountries": {
@@ -707,9 +719,9 @@
         },
         "bangladesh": {
           "status": "not-excluded",
-          "note": "Stripe says founders from anywhere in the world can use Atlas. Bangladesh is not among the prohibited jurisdictions in the Atlas terms (Cuba, Iran, North Korea, Syria, Crimea). Stripe still reviews the company before it can take payments.",
-          "source": "https://stripe.com/legal/atlas",
-          "checkedOn": "2026-11-29"
+          "note": "Stripe says founders from anywhere in the world can use Atlas. Stripe still reviews the company before it can take payments.",
+          "source": "https://stripe.com/atlas",
+          "checkedOn": "2026-12-30"
         },
         "brazil": {
           "status": "unknown",
@@ -2665,62 +2677,80 @@
         "value": "No",
         "note": "Wise is a multi-currency business account and money transfer provider, not a merchant of record.",
         "source": "https://wise.com/help/articles/2977974/can-my-business-use-wise",
-        "checkedOn": "2026-12-21"
+        "checkedOn": "2026-12-30"
       },
       "facts": [
         {
           "label": "Setup fee and monthly fee",
-          "value": "$0 monthly account fee and no minimum balance. Free to register in most regions, with a one-time fee to unlock local account details in 22 currencies: 31 USD in the US, 55 CAD in Canada, no extra charge in India, and a registration fee in Brazil. Refunded if Wise cannot verify your business.",
-          "source": "https://wise.com/help/articles/2977969/fees-for-using-wise-business",
-          "checkedOn": "2026-12-21"
+          "value": "No monthly fee and no minimum balance for US accounts; Wise's US business page says there are no subscriptions or monthly fees. Registration is free in most regions. One-time fee for account details in 22 currencies: 31 USD in the US, 55 CAD in Canada, free in India. Brazil has a registration fee. Wise refunds the account details fee if it cannot verify your business.",
+          "source": "https://wise.com/us/blog/wise-business-account-requirements-us",
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "US business pricing",
           "value": "Registration free; holding money free; one-time setup fee 31 USD for account details in 22 currencies; receiving domestic non-wire payments (including USD ACH, EUR, GBP, AUD, CAD, HUF, NZD, PHP, SGD) free; receiving USD domestic wire or SWIFT 6.11 USD each; GBP SWIFT 2.16 GBP; EUR SWIFT 2.39 EUR; sending and converting from 0.23% at the mid-market rate (volume discounts over 25,000 USD).",
           "source": "https://wise.com/us/pricing/business",
-          "checkedOn": "2026-12-21"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Canadian business pricing",
           "value": "Registration free; holding money free; one-time setup fee 55 CAD for account details in 22 currencies; domestic CAD transfers free; non-SWIFT same-currency international transfers 0.3% up to 1 CAD (waived if you hold enough balance); incoming USD wire or SWIFT 6.11 USD; sending and converting from 0.19% (volume discounts over 35,000 CAD).",
           "source": "https://wise.com/ca/pricing/business",
-          "checkedOn": "2026-12-21"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Multi-currency account details",
-          "value": "Local receiving details in 22 currencies (including USD, EUR, GBP, CAD, AUD and SGD where eligible), outbound payments to 160+ countries, multi-currency debit cards and batch transfers. Wise is a Money Services Business (MSB), not a bank; eligible US accounts can opt into Basic Interest with pass-through FDIC coverage up to $250,000 via program banks.",
+          "value": "Hold 40+ currencies and get local receiving details in 22 currencies (including USD, EUR, GBP, CAD and AUD). Send payments to suppliers in 160+ countries, use multi-currency cards and make batch payments. Wise is a Money Services Business (MSB), not a bank; eligible US customers can opt into Interest with pass-through FDIC coverage up to $250,000 via program banks.",
           "source": "https://wise.com/us/business/",
-          "checkedOn": "2026-12-21"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Unsupported countries",
           "value": "Wise does not operate in 21 countries plus 5 Ukraine regions: Afghanistan, Belarus, Burundi, Central African Republic, Chad, Congo, DR Congo, Cuba, Eritrea, Iran, Iraq, North Korea, Libya, Myanmar, Somalia, South Sudan, Russia, Sudan, Syria, Yemen, Venezuela, and Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-12-21"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "USD account details",
           "value": "Available when your address is in an eligible country. Unavailable for addresses in a published list including Bangladesh, Cameroon, Guinea-Bissau, Nevada, Nigeria, Pakistan, Serbia, Sri Lanka, Turkiye, the UAE and Ukraine (plus the 21 unsupported countries). Wise Business also cannot issue USD details if a US business has an address in Bangladesh, Cameroon, China, Nigeria or Pakistan, or if the personal profile has an address in those countries or Ukraine.",
           "source": "https://wise.com/help/articles/2810318/can-i-get-usd-account-details",
-          "checkedOn": "2026-12-21"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "USD receiving fees",
           "value": "With USD account details: free for US ACH in most countries (small fee for businesses in Canada or the Netherlands), 6.11 USD for US domestic wires and 6.11 USD for incoming USD SWIFT payments. Wise notes USD details are not a bank account.",
           "source": "https://wise.com/help/articles/2827506/how-do-i-receive-money-with-my-usd-account-details",
-          "checkedOn": "2026-12-21"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Business eligibility and restrictions",
-          "value": "Supports sole traders, freelancers, limited and public companies, most partnerships, and trusts in Australia, Canada, New Zealand and the US. Does not support crypto, tobacco, adult content, bearer-share entities, EU/EEA businesses incorporated less than 12 months ago, UK partnerships (SLPs/ELPs/NILPs) or UK/EEA trusts (new registrations), or businesses in Nevada or US territories.",
+          "value": "Supports sole traders, freelancers, limited and public companies, partnerships (with exceptions), and trusts in Australia, Canada, New Zealand and the US. Does not support crypto, tobacco, adult content, bearer-share entities, or EU/EEA businesses incorporated less than 12 months ago. New registrations are restricted for UK and EEA trusts and some UK partnerships. Wise also cannot onboard US businesses in Nevada or US territories.",
           "source": "https://wise.com/help/articles/2977974/can-my-business-use-wise",
-          "checkedOn": "2026-12-21"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "US account requirements",
           "value": "US companies provide legal name, EIN, registered address (registered agent or attorney allowed), physical trading address (PO boxes, registered agents, mail forwarding and virtual addresses are not accepted), list of UBOs (25%+ ownership) and one designated controller (SSN for US residents/citizens; photo ID for non-US owners), directors list, and website/business description. Sole proprietors need an SSN or TIN.",
           "source": "https://wise.com/us/blog/wise-business-account-requirements-us",
-          "checkedOn": "2026-12-21"
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "label": "Indian business pricing",
+          "value": "Registration is free, and getting account details to receive in 22 currencies is free.",
+          "source": "https://wise.com/in/pricing/business",
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "label": "Transfers between Wise accounts and card fees",
+          "value": "In the US, sending money to another Wise account is free, and spending with the Wise card in the same currency as your balance is free. ATM withdrawals up to 250 USD per calendar month have no Wise ATM fee; after that, each withdrawal costs 1.95 USD + 1.95%, and ATM operators may charge their own fees. Topping up external e-wallets costs 2%.",
+          "source": "https://wise.com/us/pricing/business",
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "label": "USD receiving speed",
+          "value": "ACH usually arrives within hours and up to 4 working days. Wires usually arrive within minutes and up to 1 working day. SWIFT usually takes 1 working day, sometimes up to 6 working days. Correspondent banks might add their own fees to incoming SWIFT payments.",
+          "source": "https://wise.com/help/articles/2827506/how-do-i-receive-money-with-my-usd-account-details",
+          "checkedOn": "2026-12-30"
         }
       ],
       "sellerCountries": {
@@ -2728,128 +2758,260 @@
           "status": "not-excluded",
           "note": "India is not on Wise's unsupported list. Wise confirms business support during sign-up.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-11-05"
+          "checkedOn": "2026-12-30"
         },
         "pakistan": {
           "status": "not-excluded",
-          "note": "Pakistan is not on Wise's unsupported list. Wise confirms business support during sign-up.",
+          "note": "Pakistan is not on Wise's unsupported list. Wise confirms business support during sign-up. Wise does not issue USD account details if your address is in Pakistan.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-30"
         },
         "nigeria": {
           "status": "not-excluded",
-          "note": "Nigeria is not on Wise's unsupported list. Wise confirms business support during sign-up.",
+          "note": "Nigeria is not on Wise's unsupported list. Wise confirms business support during sign-up. Wise does not issue USD account details if your address is in Nigeria.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-30"
         },
         "bangladesh": {
           "status": "not-excluded",
-          "note": "Bangladesh is not on Wise's unsupported list. Wise confirms business support during sign-up.",
+          "note": "Bangladesh is not on Wise's unsupported list. Wise confirms business support during sign-up. Wise does not issue USD account details if your address is in Bangladesh.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         "brazil": {
           "status": "conditional",
           "note": "Wise supports only some Brazilian business types: Empresario Individual/MEI, Sociedade Limitada Unipessoal and Sociedade Unipessoal de Advocacia.",
           "source": "https://wise.com/help/articles/2977974/can-my-business-use-wise",
-          "checkedOn": "2026-11-05"
+          "checkedOn": "2026-12-30"
         },
         "uae": {
           "status": "not-excluded",
-          "note": "The UAE is not on Wise's unsupported list. Wise confirms business support during sign-up.",
+          "note": "The UAE is not on Wise's unsupported list. Wise confirms business support during sign-up. Wise does not issue USD account details if your address is in the UAE.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-11-05"
+          "checkedOn": "2026-12-30"
         },
         "israel": {
           "status": "not-excluded",
           "note": "Israel is not on Wise's list of places it does not serve.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-30"
         },
         "morocco": {
           "status": "not-excluded",
           "note": "Morocco is not on Wise's list of places it does not serve.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-11-24"
+          "checkedOn": "2026-12-30"
         },
         "jamaica": {
           "status": "not-excluded",
           "note": "Jamaica is not on Wise's list of places it does not serve. Wise confirms business support for your country during sign-up.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-11-19"
+          "checkedOn": "2026-12-30"
         },
         "serbia": {
           "status": "not-excluded",
-          "note": "Serbia is not on Wise's list of places it does not serve. Wise confirms business support for your country during sign-up. Serbia is on Wise's list of addresses that cannot get USD account details (checked 2026-11-26).",
+          "note": "Serbia is not on Wise's unsupported list. Wise confirms business support during sign-up. Wise does not issue USD account details if your address is in Serbia.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-11-20"
+          "checkedOn": "2026-12-30"
         },
         "kenya": {
           "status": "not-excluded",
           "note": "Kenya is not on Wise's list of places it does not serve. Wise confirms business support during sign-up.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-30"
         },
         "south-africa": {
           "status": "not-excluded",
           "note": "South Africa is not on Wise's list of places it does not serve. Wise confirms business support during sign-up.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-30"
         },
         "egypt": {
           "status": "not-excluded",
           "note": "Egypt is not on Wise's list of places it does not serve. Wise confirms business support during sign-up.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-30"
         },
         "indonesia": {
           "status": "not-excluded",
           "note": "Indonesia is not on Wise's list of places it does not serve. Wise confirms business eligibility at sign-up.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-30"
         },
         "philippines": {
           "status": "not-excluded",
           "note": "The Philippines is not on Wise's list of places it does not serve. Wise confirms business eligibility at sign-up.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-30"
         },
         "nepal": {
           "status": "not-excluded",
           "note": "Nepal is not on Wise's list of places it does not serve. Wise confirms business eligibility at sign-up.",
           "source": "https://wise.com/help/articles/2978049/where-can-i-use-wise",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-30"
         }
       },
       "seo": {
-        "title": "Wise Business (2026): Fees, Canada Pricing, Countries & Requirements",
-        "description": "Wise Business charges $0/month with a one-time setup fee for 22-currency local account details ($31 USD in the US, CA$55 in Canada), mid-market FX from 0.19% to 0.23%, and $6.11 for USD wires/SWIFT. See supported countries and requirements, checked 2026-12-21.",
-        "h1": "Wise Business: fees, Canada pricing, supported countries and requirements",
-        "lede": "Wise Business is a multi-currency business account (a money services business, not a bank) with $0 monthly fees, local receiving details in 22 currencies after a one-time setup fee ($31 USD in the US, 55 CAD in Canada), and mid-market FX conversions starting from 0.19% to 0.23%.",
+        "title": "Wise Business Fees (2026): US $31, Canada CA$55, No Monthly Fee",
+        "description": "Wise Business has no monthly fee. Getting account details in 22 currencies costs 31 USD in the US or 55 CAD in Canada, and sending starts from 0.19% to 0.23%. See receiving fees, countries and requirements. Checked 2026-12-30.",
+        "h1": "Wise Business fees, Canadian pricing, countries and requirements",
+        "lede": "Wise Business has no monthly fee: registering is free in most countries, and a one-time fee unlocks account details in 22 currencies (31 USD in the US, 55 CAD in Canada, free in India). Sending and converting money starts from 0.23% in the US and 0.19% in Canada at the mid-market exchange rate, and receiving a USD wire or SWIFT payment costs 6.11 USD in the US.",
+        "comparison": {
+          "title": "Wise Business vs Airwallex fees",
+          "checkedOn": "2026-12-30",
+          "columns": [
+            {
+              "name": "Wise Business (US)",
+              "path": null
+            },
+            {
+              "name": "Wise Business (Canada)",
+              "path": null
+            },
+            {
+              "name": "Airwallex (US)",
+              "path": "/provider/airwallex/"
+            }
+          ],
+          "rows": [
+            [
+              "Setup fee",
+              "31 USD one-time for account details",
+              "55 CAD one-time for account details",
+              "Unknown"
+            ],
+            [
+              "Monthly fee",
+              "None",
+              "Holding money is free; Canadian monthly fee not stated (unknown)",
+              "Explore: $0 if you hold a minimum $10,000 balance, otherwise $29"
+            ],
+            [
+              "Sending and converting",
+              "From 0.23%",
+              "From 0.19%",
+              "FX: 0.5% above interbank rates for major currencies, 1.0% for others"
+            ],
+            [
+              "Receiving account details",
+              "22 currencies",
+              "22 currencies",
+              "Global Accounts collect in 20+ currencies"
+            ],
+            [
+              "Incoming USD wire or SWIFT",
+              "6.11 USD",
+              "6.11 USD",
+              "Unknown"
+            ],
+            [
+              "Volume discounts",
+              "Over 25,000 USD converted or spent",
+              "Over 35,000 CAD converted or spent",
+              "Unknown"
+            ],
+            [
+              "Availability",
+              "Wise confirms business support for your country during sign-up",
+              "Wise confirms business support for your country during sign-up",
+              "Business must be registered in one of Airwallex's listed countries or territories"
+            ]
+          ],
+          "note": "The USD pricing of Wise Business applies to US businesses and the CAD pricing to Canadian businesses. Fees depend on where your business is registered.",
+          "sources": [
+            {
+              "name": "Wise US pricing",
+              "url": "https://wise.com/us/pricing/business"
+            },
+            {
+              "name": "Wise Canada pricing",
+              "url": "https://wise.com/ca/pricing/business"
+            },
+            {
+              "name": "Wise Business",
+              "url": "https://wise.com/us/business/"
+            },
+            {
+              "name": "Airwallex US pricing",
+              "url": "https://www.airwallex.com/us/pricing"
+            },
+            {
+              "name": "Airwallex eligible countries",
+              "url": "https://help.airwallex.com/hc/en-gb/articles/4408591334937-Eligible-Countries-and-Territories"
+            }
+          ],
+          "affiliate": {
+            "before": "If you do not have a US company yet, compare formation services on our Stripe Atlas alternatives page in the related guides below, or see ",
+            "name": "StartGlobal",
+            "after": ", whose LLC formation includes help opening a US business bank account. Forming a company does not guarantee that Wise or any other bank or fintech will approve you."
+          }
+        },
         "faqs": [
           {
             "q": "What are Wise Business fees?",
-            "a": "Wise Business has $0 monthly fees and no minimum balance. Registration is free in most countries, with a one-time setup fee to unlock local account details in 22 currencies (31 USD in the US, 55 CAD in Canada, free in India). In the US, receiving domestic non-wire payments (including USD ACH, EUR, GBP, AUD and CAD) is free, incoming USD domestic wires and SWIFT payments cost 6.11 USD each, and sending or converting currencies starts from 0.23% at the mid-market exchange rate. Checked on 2026-12-21."
+            "a": "Wise Business has no monthly fee. In the US, registering is free and getting account details in 22 currencies costs 31 USD once. Holding money and receiving domestic non-wire payments are free in the US. Incoming USD wires and SWIFT payments cost 6.11 USD, GBP SWIFT 2.16 GBP and EUR SWIFT 2.39 EUR. Sending and converting start from 0.23%, with volume discounts above 25,000 USD. Checked 2026-12-30."
           },
           {
-            "q": "Is a Wise Business account available in Canada and what does it cost?",
-            "a": "Yes. Wise Business supports Canadian businesses with free registration, $0 monthly fees and a one-time 55 CAD fee for account details in 22 currencies. Domestic CAD transfers in are free, non-SWIFT same-currency international transfers carry a 0.3% fee up to 1 CAD (waived if you hold enough balance), incoming USD wire or SWIFT transfers cost 6.11 USD, and sending or converting currencies starts from 0.19% (with volume discounts over 35,000 CAD). Checked on 2026-12-21."
+            "q": "How are Wise Business conversion fees calculated?",
+            "a": "There is no single fixed percentage, because Wise says sending and converting fees vary by currency and publishes a starting rate. In the US, a conversion at the minimum 0.23% would cost 2.30 USD on 1,000 USD; the actual fee for your currency may be higher. Wise shows the fee upfront. Checked 2026-12-30."
+          },
+          {
+            "q": "Is Wise Business available in Canada and what does it cost?",
+            "a": "Yes, Wise publishes business pricing for Canada. Registration is free, and account details in 22 currencies cost 55 CAD once. Sending and converting start from 0.19%, with volume discounts above 35,000 CAD. Domestic CAD transfers received are free. Receiving same-currency international non-SWIFT transfers costs 0.3% up to 1 CAD, which Wise waives if you hold enough money in your account. Checked 2026-12-30."
+          },
+          {
+            "q": "Does Wise Business charge a monthly fee?",
+            "a": "No. Wise says there are no subscriptions or monthly fees, and its US requirements guide says there is no minimum balance. You pay for the services you use and, in most regions, a one-time fee for account details. Checked 2026-12-30."
+          },
+          {
+            "q": "What happens if Wise cannot verify my business?",
+            "a": "Wise starts verifying your business after you pay the fee for account details. If it cannot verify your business, Wise says it refunds that fee. Verification times vary by business type. Checked 2026-12-30."
           },
           {
             "q": "Which countries can use Wise Business?",
-            "a": "Wise operates in most countries worldwide and confirms business availability for your country during sign-up. It does not operate in 21 unsupported countries (Afghanistan, Belarus, Burundi, Central African Republic, Chad, Congo, DR Congo, Cuba, Eritrea, Iran, Iraq, North Korea, Libya, Myanmar, Somalia, South Sudan, Russia, Sudan, Syria, Yemen and Venezuela) plus five regions of Ukraine (Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia). Local USD account details have additional exclusions, including Bangladesh, Nigeria, Pakistan, Serbia, Sri Lanka, Turkiye, the UAE, Ukraine and Nevada. Checked on 2026-12-21."
+            "a": "Wise is available in most countries, and it tells you during sign-up whether it supports businesses in your country. It does not operate in 21 countries, including Russia, Iran, Cuba and Venezuela, or in five regions of Ukraine. Addresses in additional places, including Bangladesh, Nigeria, Pakistan, Serbia, Sri Lanka, Turkiye, the UAE and Ukraine, cannot get USD account details. Checked 2026-12-30."
           },
           {
             "q": "What are the requirements to open a Wise Business account?",
-            "a": "You need a supported entity type (sole trader, freelancer, limited or public company, eligible partnership or AU/CA/NZ/US trust) operating outside Wise's prohibited industries (such as crypto, tobacco, adult content or bearer shares). For a US company, Wise asks for your legal entity name, EIN, registered address, a physical trading address (PO boxes, registered agents and virtual mailboxes are not accepted), a website and business description, directors, and details for all 25%+ beneficial owners and one controller (SSN for US residents/citizens; government photo ID for non-US owners). Wise cannot onboard US businesses located in Nevada or US territories, or EU/EEA businesses incorporated less than 12 months ago. Checked on 2026-12-21."
+            "a": "Wise supports freelancers, sole traders, companies and most partnerships, but not businesses such as crypto, tobacco or adult content. A US company provides its legal name, EIN, registered address, a physical trading address, details of owners with 25% or more, one controller, directors and a description of the business. Non-US beneficial owners provide a photo ID. Wise does not accept PO boxes, registered agent addresses or virtual addresses as the trading address, and does not onboard businesses in Nevada or US territories. Checked 2026-12-30."
           },
           {
-            "q": "How does the Wise multi-currency business account work?",
-            "a": "Once you pay the one-time setup fee and pass verification, Wise Business gives you local receiving account details (such as routing and account numbers or IBANs) in 22 currencies so clients and platforms can pay you like a local. You can hold balances in multiple currencies, convert at the mid-market rate with a small upfront fee, spend via Wise Business debit cards, and pay suppliers in 160+ countries. Wise is a Money Services Business, not a bank. Checked on 2026-12-21."
+            "q": "How does a Wise multi-currency business account work?",
+            "a": "You can hold 40+ currencies and get receiving account details in 22 currencies after paying the one-time setup fee and passing verification. You can convert between currencies, spend with Wise cards and pay suppliers in 160+ countries. Wise is a money services business, not a bank, and its USD account details are not a bank account. Checked 2026-12-30."
           },
           {
-            "q": "Can a non-US founder get USD account details on Wise Business?",
-            "a": "Often yes, as long as neither your business address nor your personal profile is in an excluded country. Wise does not issue USD account details for addresses in about 32 restricted places, including Bangladesh, Nigeria, Pakistan, Serbia, Sri Lanka, Turkiye, the UAE and Ukraine, and blocks USD details for US companies whose business or personal profile address is in Bangladesh, Cameroon, China, Nigeria or Pakistan (or Ukraine for personal profiles). Checked on 2026-12-21."
+            "q": "Can a non-US founder open Wise Business for a US LLC?",
+            "a": "Wise allows non-US beneficial owners, who provide a photo ID instead of an SSN. The US company still needs an EIN and a physical trading address, and Wise makes its own decision. Wise will not issue USD account details if the US business or your personal profile has an address in Bangladesh, China, Nigeria, Pakistan or Cameroon, or if your personal profile is in Ukraine. Checked 2026-12-30."
+          }
+        ],
+        "links": [
+          {
+            "path": "/stripe-alternatives/",
+            "name": "Stripe alternatives for founders outside supported countries"
+          },
+          {
+            "path": "/compare/airwallex-vs-wise-business/",
+            "name": "Airwallex vs Wise Business"
+          },
+          {
+            "path": "/guides/usd-account-for-non-us-company/",
+            "name": "USD account for a non-US company"
+          },
+          {
+            "path": "/guides/us-bank-account-for-non-resident-llc/",
+            "name": "US bank account for a non-resident LLC"
+          },
+          {
+            "path": "/guides/us-llc-for-stripe/",
+            "name": "US LLC for Stripe: what non-residents need"
+          },
+          {
+            "path": "/guides/stripe-atlas-alternatives/",
+            "name": "Stripe Atlas alternatives for forming a US company"
+          },
+          {
+            "path": "/provider/startglobal/",
+            "name": "StartGlobal: US company formation for founders without a US LLC"
           }
         ]
       }
@@ -3525,38 +3687,38 @@
         "value": "No",
         "note": "Formation service.",
         "source": "https://www.doola.com/pricing/",
-        "checkedOn": "2026-12-28"
+        "checkedOn": "2026-12-30"
       },
       "facts": [
         {
           "label": "Starter plan",
           "value": "$297 per year plus state fees. Includes LLC or C Corp formation, EIN, operating agreement or corporate bylaws, registered agent service and a US business address.",
           "source": "https://help.doola.com/what-is-doola-starter-plan-",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Bank account help",
           "value": "Starter includes guidance to apply for a US bank account through Mercury.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Other plans",
           "value": "Tax and Compliance $1,999 per year plus state fees. Business-in-a-Box $2,999 per year or $329 per month, plus state fees. Pulse bookkeeping $300 per year after a 30-day trial.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Non-US founders",
           "value": "doola says you do not need to be a US citizen and that it serves 175+ countries.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Formation time",
           "value": "doola says the LLC or C Corp formation is filed in 1-2 business days.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Tax filing and annual reports",
@@ -3568,19 +3730,19 @@
           "label": "State fees",
           "value": "State fees vary by state and are not included in doola's plans. doola says they are paid directly to the state through doola.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Billing",
           "value": "doola's pricing FAQ says all plans are billed annually. Business-in-a-Box also lists a monthly price of $329 plus state fees.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Documents and banking",
           "value": "To start, doola asks for the company name, personal address, phone number and email. For a US business bank account, each founder or majority owner needs an international passport or US government identification. doola is not a bank.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Restricted countries",
@@ -3761,7 +3923,7 @@
         "value": "No",
         "note": "Formation service.",
         "source": "https://www.firstbase.io/pricing",
-        "checkedOn": "2026-12-28"
+        "checkedOn": "2026-12-30"
       },
       "facts": [
         {
@@ -3774,25 +3936,31 @@
           "label": "Registered agent (Firstbase Agent)",
           "value": "$299 per state per year. Firstbase says registered agent services are required for incorporation.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "US address (Mailroom)",
           "value": "Basic: one physical business address in a state of your choice, $35 a month or $315 a year. Premium: an address in NYC, San Francisco or Florida, $50 a month or $350 a year. Firstbase says a US address is required for incorporation.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Compliance and tax plans",
           "value": "Firstbase One bundle is $199/month billed yearly ($2,388/year). Standalone tax filing is $899/year for a non-US owned single-member LLC (Form 5472 and Pro Forma Form 1120) or $1,799/year for a C-Corp or multi-member LLC.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Non-US founders",
           "value": "The pricing page says Firstbase serves 190+ countries. Its restricted country list was not checked here.",
           "source": "https://www.firstbase.io/pricing",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "label": "Pricing offer note",
+          "value": "The Start offer label on the pricing page says: Formation is on us. Pay only your state fee. The same card displays $99 and $399. Confirm the current price at checkout.",
+          "source": "https://www.firstbase.io/pricing",
+          "checkedOn": "2026-12-30"
         }
       ],
       "sellerCountries": {}
@@ -3808,50 +3976,50 @@
         "value": "No",
         "note": "Formation service.",
         "source": "https://www.northwestregisteredagent.com/llc",
-        "checkedOn": "2026-10-22"
+        "checkedOn": "2026-12-30"
       },
       "facts": [
         {
           "label": "LLC formation",
           "value": "$39 plus state fees, first year of registered agent service included",
           "source": "https://www.northwestregisteredagent.com/llc",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Registered agent renewal",
           "value": "$125 per year, or $100 per state per year for five or more states",
           "source": "https://www.northwestregisteredagent.com/registered-agent",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Non-US founders",
           "value": "Northwest says you do not need to be a US citizen or set foot in the US to form an LLC.",
           "source": "https://www.northwestregisteredagent.com/llc/non-citizen",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "EIN service",
           "value": "$50 with an SSN. $200 without an SSN. Not included in the $39 formation.",
           "source": "https://www.northwestregisteredagent.com/start-a-business/ein-tax-id",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Mail forwarding",
           "value": "Commercial business address with a unique suite number. $49 per year with 15 scans, or $99 per year with 20 scans and an office lease. Registered agent service includes 10 free scans a year of non-state mail.",
-          "source": "https://www.northwestregisteredagent.com/mail-forwarding",
-          "checkedOn": "2026-12-29"
+          "source": "https://www.northwestregisteredagent.com/business-address/mail-forwarding",
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Registered agent coverage",
           "value": "Northwest says it has offices in all 50 US states, Washington DC and Puerto Rico.",
           "source": "https://www.northwestregisteredagent.com/llc",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Other formation inclusions",
           "value": "The LLC formation service includes a business address, mail scanning, domain name, website, email address and phone number.",
           "source": "https://www.northwestregisteredagent.com/llc",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         }
       ],
       "sellerCountries": {}
@@ -3867,7 +4035,7 @@
         "value": "No",
         "note": "Formation service.",
         "source": "https://www.zenbusiness.com/pricing-formation-plans/",
-        "checkedOn": "2026-12-27"
+        "checkedOn": "2026-12-30"
       },
       "facts": [
         {
@@ -3886,13 +4054,13 @@
           "label": "Registered agent and EIN add-ons",
           "value": "The comparison table lists registered agent service at $199 a year on every package. The same page's FAQ says the first year is $99, then $199 a year, and that registered agent service and the $149 EIN and business documents bundle are billed after the LLC is approved, not at checkout. A standalone EIN is listed at $99.",
           "source": "https://www.zenbusiness.com/pricing-formation-plans/",
-          "checkedOn": "2026-12-27"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Non-US founders",
           "value": "ZenBusiness says non-US citizens can form and own a US LLC, including foreign individuals and companies, and that you do not need a visa or a particular immigration status to form or own one.",
           "source": "https://www.zenbusiness.com/llc-for-non-us-residents/",
-          "checkedOn": "2026-12-27"
+          "checkedOn": "2026-12-30"
         }
       ],
       "sellerCountries": {}
@@ -3949,74 +4117,86 @@
         "value": "No",
         "note": "Formation service.",
         "source": "https://startglobal.co/pricing/",
-        "checkedOn": "2026-12-28"
+        "checkedOn": "2026-12-30"
       },
       "facts": [
         {
           "label": "LLC formation",
           "value": "$399 one-time, with all state and government fees included. Includes a name check, state filing, the first year of registered agent service and help opening a US business bank account.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Registered agent after year one",
           "value": "$99 per year.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Ongoing compliance",
           "value": "Pay as you go: state annual report $299 per year, bookkeeping priced by transaction volume, federal tax filing priced by revenue. Or Managed LLC at $149 per month, which covers registered agent, annual reports, bookkeeping and federal tax filing. Formation is billed separately.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Delaware C Corp",
           "value": "$599 one-time, with Delaware filing and government fees included. Includes the first year of registered agent service, bylaws, the initial board consent, founder stock agreements and the 83(b) election.",
           "source": "https://startglobal.co/corp/",
-          "checkedOn": "2026-12-26"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "States",
           "value": "Any of the 50 states for an LLC. StartGlobal's LLC page says the process takes 1-3 business days.",
           "source": "https://startglobal.co/llc-formation/",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "EIN",
           "value": "Not stated. The pricing and LLC formation pages do not list an EIN as part of the $399 formation (unknown).",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "US business address",
           "value": "Sold separately. US Mailing Address is $9.99 per month or $99 per year with 10 scanned mails a year, extra mail $2.99 each, or $299 per year for unlimited mail.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Bank account help",
           "value": "Included with formation. StartGlobal says it guides you to remote providers such as Mercury, Wise, Bluevine or Lili, depending on where you live.",
           "source": "https://startglobal.co/llc-formation/business-bank-account/",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Non-US founders",
           "value": "StartGlobal says you do not need US citizenship, residency, an SSN or a visa, and that it serves founders from 150+ countries.",
           "source": "https://startglobal.co/llc-formation/",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Excluded countries",
           "value": "Its terms bar anyone located in, organized under the laws of, or resident in a country under comprehensive OFAC sanctions, and anyone on an OFAC sanctions list. The terms do not name the countries.",
           "source": "https://startglobal.co/terms/",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
         },
         {
           "label": "Founder requirements",
           "value": "StartGlobal says all you need to form an LLC is a valid ID and basic business information, and that no US visit is required.",
           "source": "https://startglobal.co/llc-formation/",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "label": "Operating agreement",
+          "value": "After approval, StartGlobal says it helps you open a business bank account and set up your operating agreement.",
+          "source": "https://startglobal.co/llc-formation/",
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "label": "Refunds",
+          "value": "The LLC page advertises a 100% refund. The terms say an LLC formation service fee is refunded only if requested before formation documents are submitted to the state; after submission, no refund is available. The terms also describe state filing fees as separate from service fees, while the pricing page says the $399 price includes them.",
+          "source": "https://startglobal.co/terms/",
+          "checkedOn": "2026-12-30"
         }
       ],
       "sellerCountries": {},
