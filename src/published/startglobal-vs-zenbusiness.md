@@ -1,7 +1,7 @@
 ---
 order: 315
 idea: 315
-status: ready
+status: published
 path: "compare/startglobal-vs-zenbusiness"
 title: "StartGlobal vs ZenBusiness for Non-US Founders (2026): LLC Costs"
 h1: "StartGlobal vs ZenBusiness for non-US founders"
