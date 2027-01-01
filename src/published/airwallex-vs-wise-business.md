@@ -67,7 +67,7 @@ This page is information, not legal, tax or financial advice. Some provider link
 ## Where Airwallex wins
 
 - **Built-in online payment processing and billing.** Airwallex lets eligible businesses accept card payments (2.80% + $0.30 domestic US, 4.30% + $0.30 international) and 160+ local payment methods with like-for-like settlement in 20+ currencies, plus subscription and usage billing (0.50% per transaction). Wise Business does not offer a card checkout.
-- **Corporate cards, bill pay and team spend controls.** Airwallex includes unlimited multi-currency corporate cards, expense management, domestic and international bill pay, and up to 5 to 10 free Spend Users on Explore before moving to Grow ($12/user/month).
+- **Corporate cards, bill pay and team spend controls.** Airwallex includes unlimited multi-currency corporate cards, expense management, domestic and international bill pay, and up to 5 free Spend Users on Explore before moving to Grow ($12/user/month).
 - **Direct support for several high-growth non-US hubs.** Airwallex's 69 eligible jurisdictions include India (onboarded to Airwallex Singapore), Indonesia, Philippines, Vietnam, Israel, Mexico and Brazil. Note that neither Airwallex nor Wise USD details directly cover Pakistan-registered or Nigeria-registered businesses.
 - **No EU/EEA 12-month incorporation wait.** Wise Business currently blocks new registrations for businesses incorporated less than 12 months ago in the EU/EEA, while Airwallex onboards eligible EEA companies through its Netherlands and Lithuania entities without publishing a 12-month age rule.
 
@@ -125,3 +125,4 @@ Forming a US company creates annual state and federal filing obligations (such a
 - [US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/)
 - [Stripe Atlas alternatives for non-US founders](/guides/stripe-atlas-alternatives/)
 - [Stripe alternatives hub](/stripe-alternatives/)
+- [Payoneer fees and supported countries, including Pakistan](/provider/payoneer/)

@@ -89,3 +89,4 @@ Verify current pricing, state fees, EIN handling and country eligibility directl
 - [US LLC for Stripe: what Stripe actually requires](/guides/us-llc-for-stripe/)
 - [Open a US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/)
 - [Stripe alternatives hub](/stripe-alternatives/)
+- [Mercury for non-US residents: eligibility, documents and countries](/guides/mercury-for-non-us-residents/)

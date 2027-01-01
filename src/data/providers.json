@@ -3025,83 +3025,108 @@
       "summary": "Cross-border payments account covering 190+ countries (including Pakistan) with no monthly fee, a $29.95 annual fee if under $6,000 received in 12 months, and 1.2% to 4% international bank withdrawal fees.",
       "merchantOfRecord": {
         "value": "No",
-        "note": "Payoneer is a payments account provider.",
-        "source": "https://www.payoneer.com/pricing/",
-        "checkedOn": "2026-10-22"
+        "note": "Payoneer provides accounts for receiving money from clients, marketplaces and businesses. Payoneer says it is not a bank.",
+        "source": "https://www.payoneer.com/resources/country-guides/payoneer-individual-account-in-pakistan/",
+        "checkedOn": "2026-12-31"
       },
       "facts": [
         {
           "label": "Coverage claim",
           "value": "Payoneer says it covers 190+ countries and territories and 70+ currencies. It does not publish one complete master list of all 190+ supported countries on its pricing page.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-31"
         },
         {
           "label": "Restricted and sanctioned countries",
-          "value": "Payoneer Terms & Conditions (Nov 2026, section 21.6) bar anyone residing, working or conducting business in any OFAC-sanctioned country, and Payoneer may restrict other countries at its discretion. Payoneer Checkout fraud-prevention docs list Afghanistan, Cuba, Iran, Iraq, North Korea, Somalia, South Sudan, Sudan, Syria, Yemen, Crimea, and the Donetsk and Luhansk regions of Ukraine as sanctioned/unsupported.",
+          "value": "Payoneer Terms & Conditions (November 2026, section 21.6) bar anyone residing, working or conducting business in any country restricted by OFAC, and Payoneer may restrict other countries at its discretion.",
           "source": "https://pubs.payoneer.com/legal/PayoneerTermsAndConditionsINC_Nov2026.htm",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-31"
         },
         {
           "label": "Monthly fee",
           "value": "No monthly subscription fee for a standard Payoneer account. Certain account types in specific regions may require an Annual Plan or registration fee, which Payoneer says is disclosed during registration.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-31"
         },
         {
           "label": "Annual account fee",
           "value": "$29.95 USD only if the account receives less than $6,000.00 USD (or equivalent) in any 12 consecutive months. Not charged in the first year for paid annual plans.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-22"
-        },
-        {
-          "label": "Receiving fees (Global Payment Service)",
-          "value": "Free from another Payoneer balance or via a receiving account in your local currency. 1% (minimum $1.00 USD or equivalent) via a receiving account in a non-local currency. 1% from a payer using US ACH bank debit or an EU/UK bank account. Up to 3.99% + $0.49 USD when a payer uses a credit card or US PayPal. Marketplace fees vary by marketplace.",
-          "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-31"
         },
         {
           "label": "Same-country local withdrawal",
           "value": "$1.50 USD flat to a bank account in the same country in local currency in listed supported countries (all EU countries, USA, UK, Australia, Bulgaria, Canada, China, Czech Republic, Japan, Kenya, South Korea, Mexico, Malaysia, Norway, New Zealand, Philippines, Poland, Romania, Saudi Arabia, Sweden, Singapore, Thailand, Vietnam and listed UK territories).",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-31"
         },
         {
           "label": "International and FX withdrawal fees",
           "value": "1.2% to 4% to a bank account in another currency or country (with or without currency conversion); a minimum fee of up to $20.00 USD or equivalent may apply in some countries. Moving funds between your own Payoneer currency balances costs 0.50%.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-31"
         },
         {
           "label": "Payoneer card fees",
-          "value": "$29.95 USD annual card fee; standard card delivery and additional virtual cards are free. Card purchases without FX are free in the card issuing country or up to 1.8% elsewhere; card purchases with FX are up to 3.5%.",
+          "value": "$29.95 USD annual card fee; standard card delivery and additional virtual cards are free. Card purchases without currency conversion are free where the merchant country is the same as the card issuing country, and up to 1.8% otherwise; purchases with currency conversion are up to 3.5%. Cash withdrawals in USD cost $3.15 plus up to 1.8% without currency conversion or up to 3.5% with it. Replacing a card costs $12.95 USD.",
           "source": "https://www.payoneer.com/pricing/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-31"
         },
         {
           "label": "Business vs individual accounts",
-          "value": "Supports both individuals/freelancers (no business registration required) and registered businesses (Sole Proprietor and Company). One Payoneer account per person. In India, Payoneer operates as an RBI OPGSP (receive-only; no Payoneer Card issued). Fees for customers in Nigeria carry 7.5% VAT per NRS rules.",
+          "value": "Payoneer's terms say a business or an individual engaging in commercial activity may apply, subject to identity checks and approval. Payoneer's Pakistan guide offers Individual, Sole Proprietor and Company accounts and allows only one Payoneer account per person. In India, Payoneer acts as an OPGSP under Reserve Bank of India rules: users may receive payments but not make payments, and currently are not issued a Payoneer Card. Fees for customers in Nigeria carry 7.5% VAT.",
           "source": "https://pubs.payoneer.com/legal/PayoneerTermsAndConditionsINC_Nov2026.htm",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-31"
         },
         {
           "label": "Pakistan registration and withdrawals",
           "value": "Available in Pakistan for Individual (no business registration), Sole Proprietor (FBR/NTN) and Company (SECP) accounts (guide last modified Nov 28, 2026). Individual accounts require government photo ID, selfie, proof of private residential address (no PO boxes) and a Pakistani bank account IBAN in the exact registered name; reviews usually take 3 business days. Pakistan is not on the $1.50 flat local-withdrawal list, so the standard 1.2% to 4% bank withdrawal range applies (exact Pakistan rate is shown inside the account; unknown publicly).",
           "source": "https://www.payoneer.com/resources/country-guides/payoneer-individual-account-in-pakistan/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "label": "Payoneer Checkout unsupported buyer countries",
+          "value": "Payoneer Checkout does not support buyers from Afghanistan, Cuba, Iran, Iraq, North Korea, Somalia, South Sudan, Sudan, Syria, Yemen, Crimea, or the Donetsk and Luhansk regions of Ukraine.",
+          "source": "https://checkoutdocs.payoneer.com/docs/fraud-prevention",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "label": "Receiving fees",
+          "value": "Free from another Payoneer balance or via a receiving account in your local currency. 1% (minimum $1.00 USD or equivalent) via a receiving account in a non-local currency. 1% from a payer using US ACH bank debit or an EU/UK bank account. Up to 3.99% + $0.49 USD when a payer uses a credit card or US PayPal. Marketplace fees vary by marketplace.",
+          "source": "https://www.payoneer.com/pricing/",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "label": "Receiving account currencies",
+          "value": "Payoneer says it offers receiving account details in 22 currencies, including local account details in 13 currencies: USD, EUR, GBP, JPY, AUD, CAD, SGD, HKD, AED, MXN, BRL, KRW and IDR. The same page says SWIFT receiving is available in 20 currencies in one section and 19 in others.",
+          "source": "https://www.payoneer.com/local-bank-account/",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "label": "Sending payments",
+          "value": "Sending from a Payoneer balance costs up to $4.00 USD (or EUR/GBP) to a recipient in the same country, and up to 1% plus up to $4.00 USD to a different country. Sending with a credit card costs up to 3.99%.",
+          "source": "https://www.payoneer.com/pricing/",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "label": "Withdrawal time",
+          "value": "Payoneer says withdrawals to a local bank account typically arrive within 24 hours.",
+          "source": "https://www.payoneer.com/local-bank-account/",
+          "checkedOn": "2026-12-31"
         }
       ],
       "sellerCountries": {
         "india": {
-          "status": "unknown",
-          "note": "Country eligibility was not verified on Payoneer's site.",
-          "source": "https://www.payoneer.com/pricing/"
+          "status": "conditional",
+          "note": "Payoneer publishes a guide for receiving international payments in India and withdrawing in Indian rupees. Its India terms limit the OPGSP service to receiving payments, and Payoneer currently does not issue Payoneer Cards in India.",
+          "source": "https://www.payoneer.com/resources/country-guides/how-to-receive-international-payments-in-india/",
+          "checkedOn": "2026-12-31"
         },
         "pakistan": {
           "status": "listed",
-          "note": "Payoneer publishes registration guides for Pakistan (Individual, Sole Proprietor, Company), last modified 28 Nov and 1 Sep 2026. Approval is up to Payoneer.",
+          "note": "Payoneer publishes registration guides for Individuals, Sole Proprietors and Companies in Pakistan. Approval is up to Payoneer.",
           "source": "https://www.payoneer.com/resources/country-guides/payoneer-individual-account-in-pakistan/",
-          "checkedOn": "2026-12-22"
+          "checkedOn": "2026-12-31"
         },
         "nigeria": {
           "status": "unknown",
@@ -3120,34 +3145,169 @@
         }
       },
       "seo": {
-        "title": "Payoneer Supported Countries, Fees & Annual Fee (2026)",
-        "description": "Payoneer covers 190+ countries (including Pakistan) with no monthly fee, a $29.95 annual fee if you receive under $6,000 in 12 months, free local-currency receiving accounts (1% non-local), and 1.2% to 4% bank withdrawal fees. Checked 2026-12-22.",
-        "h1": "Payoneer: supported countries, fees and annual account fee",
-        "lede": "Payoneer is a cross-border payments account (not a bank or merchant of record) covering 190+ countries and territories, including Pakistan, with no monthly subscription fee. It charges a $29.95 annual account fee only if you receive less than $6,000 in 12 consecutive months, 0% to 1% on receiving-account inflows, and 1.2% to 4% on most international bank withdrawals.",
+        "title": "Payoneer Fees & Supported Countries (2026): Pakistan, Withdrawals",
+        "description": "Payoneer covers 190+ countries, including Pakistan. There is typically no monthly fee; withdrawals cost $1.50 or 1.2% to 4%, and a $29.95 annual fee applies below $6,000 received in 12 months. Checked 2026-12-31.",
+        "h1": "Payoneer fees and supported countries, including Pakistan",
+        "lede": "Payoneer is a cross-border payments account covering 190+ countries and territories, including Pakistan and India. It typically has no monthly fee, charges $1.50 or 1.2% to 4% for bank withdrawals depending on the country and currency, and charges a $29.95 annual fee if you receive less than $6,000 in 12 consecutive months.",
+        "comparison": {
+          "title": "Payoneer vs Wise Business vs Mercury",
+          "checkedOn": "2026-12-31",
+          "columns": [
+            {
+              "name": "Payoneer"
+            },
+            {
+              "name": "Wise Business",
+              "path": "/provider/wise-business/"
+            },
+            {
+              "name": "Mercury",
+              "path": "/provider/mercury/"
+            }
+          ],
+          "rows": [
+            [
+              "Account fees",
+              "Typically no monthly fee; $29.95/yr if under $6,000 received in 12 consecutive months",
+              "No monthly fee; one-time $31 setup in the US",
+              "$0/month base plan"
+            ],
+            [
+              "Company required?",
+              "No; individuals engaging in commercial activity can apply",
+              "No; supports sole traders, freelancers and companies",
+              "Yes; US company or US territory company"
+            ],
+            [
+              "Receiving international payments",
+              "Free in local currency; 1% (minimum $1) in a non-local currency",
+              "Incoming USD wires and SWIFT: $6.11; ACH generally free",
+              "Only USD accounts; non-USD wires are converted to USD"
+            ],
+            [
+              "Non-local currency balances",
+              "Yes; 0.50% to move funds between Payoneer balances",
+              "Yes",
+              "No; Mercury only supports USD accounts"
+            ],
+            [
+              "Pakistan",
+              "Available, subject to approval",
+              "USD account details unavailable for addresses in Pakistan",
+              "Prohibited for founders living in Pakistan"
+            ]
+          ],
+          "note": "Wise and Mercury pricing shown here is from their US pages. Payoneer fees depend on location, payment method and currency.",
+          "sources": [
+            {
+              "name": "Payoneer pricing",
+              "url": "https://www.payoneer.com/pricing/"
+            },
+            {
+              "name": "Payoneer terms",
+              "url": "https://pubs.payoneer.com/legal/PayoneerTermsAndConditionsINC_Nov2026.htm"
+            },
+            {
+              "name": "Payoneer Pakistan guide",
+              "url": "https://www.payoneer.com/resources/country-guides/payoneer-individual-account-in-pakistan/"
+            },
+            {
+              "name": "Wise Business",
+              "url": "https://wise.com/business/"
+            },
+            {
+              "name": "Wise Business eligibility",
+              "url": "https://wise.com/help/articles/2977974/can-my-business-use-wise"
+            },
+            {
+              "name": "Wise USD details",
+              "url": "https://wise.com/help/articles/2810318/can-i-get-usd-account-details"
+            },
+            {
+              "name": "Wise USD receiving fees",
+              "url": "https://wise.com/help/articles/2827506/how-do-i-receive-money-with-my-usd-account-details"
+            },
+            {
+              "name": "Mercury pricing",
+              "url": "https://mercury.com/pricing"
+            },
+            {
+              "name": "Mercury eligibility",
+              "url": "https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account"
+            },
+            {
+              "name": "Mercury prohibited countries",
+              "url": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries"
+            },
+            {
+              "name": "Mercury non-USD payments",
+              "url": "https://support.mercury.com/hc/en-us/articles/34750478414740-Receiving-non-USD-payments"
+            }
+          ],
+          "affiliate": {
+            "before": "If you need a US LLC, compare formation options in the related guides or see ",
+            "name": "StartGlobal",
+            "after": ". You do not need a US company to apply for Payoneer."
+          }
+        },
         "faqs": [
           {
-            "q": "Does Payoneer charge a monthly fee?",
-            "a": "No. Payoneer states that opening a Payoneer account typically does not require a monthly subscription fee. Instead, it charges a $29.95 USD annual account fee only if your account receives less than $6,000.00 USD (or equivalent) in any 12 consecutive months. Certain account types in specific regions may require an Annual Plan or registration fee, which Payoneer discloses during registration. Checked 2026-12-22."
+            "q": "What is Payoneer?",
+            "a": "Payoneer is a financial platform for businesses and individuals that receive payments from clients, marketplaces and other businesses across borders. Payoneer says it is not a bank. Checked 2026-12-31."
           },
           {
             "q": "Which countries does Payoneer support?",
-            "a": "Payoneer says it operates across 190+ countries and territories and 70+ currencies, though it does not publish a single public list of all 190+ countries on its pricing page. Its Terms & Conditions (Nov 2026) bar anyone residing, working or conducting business in OFAC-sanctioned countries, and its Checkout fraud-prevention docs list Afghanistan, Cuba, Iran, Iraq, North Korea, Somalia, South Sudan, Sudan, Syria, Yemen, Crimea, and the Donetsk and Luhansk regions of Ukraine as sanctioned/unsupported. Local $1.50 flat-fee withdrawals apply to a shorter listed set of countries (EU, US, UK, Canada, Australia, Japan, Kenya, Philippines, Singapore, Vietnam and others). Checked 2026-12-22."
+            "a": "Payoneer says it covers 190+ countries and territories and supports 70+ currencies. It publishes registration guides for Pakistan and a receiving guide for India, but its pricing page does not give a complete country list. Its terms exclude people residing, working or conducting business in countries restricted by OFAC. Checked 2026-12-31."
           },
           {
-            "q": "Is Payoneer available in Pakistan, and what are the charges?",
-            "a": "Yes. Payoneer publishes official Pakistan registration guides (updated Nov 28, 2026) for Individual (no business registration), Sole Proprietor (FBR/NTN) and Company (SECP) accounts, with withdrawals to a local Pakistani bank account (IBAN in your exact registered name). Pakistan is not on Payoneer's $1.50 flat local-withdrawal list, so the standard 1.2% to 4% bank withdrawal fee range applies (exact per-corridor rates are shown inside your Payoneer account; exact PKR spread is unknown publicly). Receiving via a non-local currency receiving account costs 1% (minimum $1), and the $29.95 annual fee applies if you receive less than $6,000 in 12 months. Checked 2026-12-22."
+            "q": "What are Payoneer's fees?",
+            "a": "Receiving from another Payoneer balance or through a local-currency receiving account is free. Receiving through a non-local currency account costs 1%, with a $1 minimum. Same-country local-currency withdrawals cost $1.50 in listed countries; other bank withdrawals cost 1.2% to 4%. Payoneer shows the exact fee in your account before you confirm a payment. Checked 2026-12-31."
           },
           {
-            "q": "What are Payoneer's fees for receiving money and Global Payment Service?",
-            "a": "On Payoneer's pricing page (checked 2026-12-22): receiving from another Payoneer balance is free; receiving via a receiving account in your local currency is free; receiving via a receiving account in a non-local currency (Global Payment Service) is 1% with a $1.00 USD minimum; US ACH bank debit and EU/UK bank transfers from a payer cost 1%; credit card and US PayPal payments from a payer cost up to 3.99% + $0.49 USD; and marketplace payout fees vary by marketplace."
+            "q": "Does Payoneer charge a monthly fee or an annual maintenance fee?",
+            "a": "Payoneer says opening an account typically does not require a monthly subscription fee. It charges a $29.95 annual account fee only if the account receives less than $6,000, or equivalent, in any 12 consecutive months. Some account types in specific regions require an Annual Plan, and some countries may have a registration fee. Checked 2026-12-31."
           },
           {
-            "q": "What are Payoneer's international withdrawal and currency conversion fees?",
-            "a": "Withdrawing to a bank account in another currency or country costs 1.2% to 4%, and a minimum fee of up to $20.00 USD or equivalent may apply in some countries. Same-country local-currency withdrawals cost a flat $1.50 USD in listed supported countries (such as the US, UK, EU, Canada, Australia, Kenya, Philippines, Singapore and Vietnam). Converting funds between your own Payoneer currency balances costs 0.50%. Checked 2026-12-22."
+            "q": "What are Payoneer's fees and withdrawal charges in Pakistan?",
+            "a": "Pakistan is not on Payoneer's list for $1.50 same-country local-currency withdrawals, so its standard withdrawal range of 1.2% to 4% is the published rate. In some countries a minimum fee of up to $20 may apply. The exact Pakistan fee is unknown publicly; Payoneer shows it inside your account before you confirm. Checked 2026-12-31."
           },
           {
-            "q": "Can individuals and freelancers use Payoneer, or do I need a registered business?",
-            "a": "Both individuals and registered businesses can use Payoneer. Payoneer offers Individual accounts (no business registration required) for freelancers and remote workers, as well as Sole Proprietor and Company accounts for registered businesses. Only one Payoneer account per person is allowed, and Payoneer is for business/client/marketplace payments rather than personal transfers. Checked 2026-12-22."
+            "q": "How do I open a Payoneer account in Pakistan?",
+            "a": "Choose an Individual, Sole Proprietor or Company account. An Individual account needs a government photo ID, a selfie, proof of a private residential address and a bank account in the same name. Payoneer says applications are usually reviewed within 3 business days after all requested documents are submitted. Checked 2026-12-31."
+          },
+          {
+            "q": "What currencies does Payoneer support?",
+            "a": "Payoneer says it supports receiving and sending across 70+ currencies. Its receiving account page lists receiving account details in 22 currencies, including local account details in 13 currencies such as USD, EUR and GBP. Moving funds between your own Payoneer currency balances costs 0.50%. Checked 2026-12-31."
+          },
+          {
+            "q": "Is Payoneer available in India?",
+            "a": "Yes, with limits. Payoneer publishes a guide for receiving international payments in India and withdrawing to an Indian bank account in rupees. Its terms say Indian users receive payments through Payoneer as an OPGSP, cannot make payments from their balance, and currently are not issued a Payoneer Card. Checked 2026-12-31."
+          }
+        ],
+        "links": [
+          {
+            "path": "/stripe-alternatives/",
+            "name": "Stripe alternatives by country"
+          },
+          {
+            "path": "/guides/receive-international-payments-pakistan/",
+            "name": "Receive international payments in Pakistan"
+          },
+          {
+            "path": "/compare/stripe-vs-payoneer/",
+            "name": "Stripe vs Payoneer"
+          },
+          {
+            "path": "/guides/usd-account-for-non-us-company/",
+            "name": "USD account for a non-US company"
+          },
+          {
+            "path": "/guides/mercury-for-non-us-residents/",
+            "name": "Mercury for non-US residents"
+          },
+          {
+            "path": "/provider/startglobal/",
+            "name": "StartGlobal US company formation"
           }
         ]
       }
@@ -3213,6 +3373,12 @@
           "value": "May be asked during review for more proof of US activity, such as a recent statement from a brick-and-mortar US bank (US neobank statements such as Mercury are not accepted for this), contracts with US businesses, invoices from US customers, US employees or a coworking lease.",
           "source": "https://help.airwallex.com/hc/en-gb/articles/4419267227417-Documents-required-for-companies-in-the-US",
           "checkedOn": "2026-12-21"
+        },
+        {
+          "label": "Explore free Spend users",
+          "value": "Up to 5 free Spend users on the US Explore plan.",
+          "source": "https://www.airwallex.com/us/pricing",
+          "checkedOn": "2026-12-31"
         }
       ],
       "sellerCountries": {
@@ -3364,13 +3530,13 @@
           "label": "Prohibited countries",
           "value": "Based on residence, not citizenship. Sanctioned: Cuba, Iran, North Korea and Russian-occupied regions of Ukraine. 48 more prohibited countries, including Bangladesh, Croatia, Indonesia, Latvia, Nepal, Nigeria, Pakistan, the Philippines, Ukraine and Vietnam. Also applies to businesses that operate or do business in those countries. Citizens of a listed country who reside elsewhere may still be eligible after review.",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-31"
         },
         {
           "label": "International founders",
           "value": "Supports US-registered companies with founders living outside the US. Requires existing or planned US operations. Principal place of business may be US or international; registered agent, P.O. box and UPS Store addresses are not accepted.",
           "source": "https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-31"
         },
         {
           "label": "Monthly fee",
@@ -3382,37 +3548,37 @@
           "label": "International wires",
           "value": "USD international wires free to send (SHA), or a flat $15 with OUR so Mercury covers intermediary fees. Non-USD wires carry a 1% currency exchange fee. Non-USD card transactions carry a 3% currency exchange fee. ACH and domestic wires free to send and receive.",
           "source": "https://mercury.com/pricing",
-          "checkedOn": "2026-12-01"
+          "checkedOn": "2026-12-31"
         },
         {
           "label": "Banking partners",
           "value": "Choice Financial Group and Column N.A., Members FDIC. Mercury is a fintech company, not an FDIC-insured bank.",
           "source": "https://mercury.com/pricing",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-31"
         },
         {
           "label": "Documents",
           "value": "State-filed formation document; IRS EIN document (CP575, 147c or returned SS-4, or an IRS EIN confirmation screenshot temporarily); ID for each 25%+ owner and one person with operating control. International applicants may provide a passport. You can apply with a completed SS-4 and provide the official EIN within 90 days of approval.",
           "source": "https://support.mercury.com/hc/en-us/articles/28770957425172-Gathering-your-documents",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-31"
         },
         {
           "label": "Address rules",
           "value": "Legal address must be a physical US address, not a P.O. box. Physical address can be a verifiable residential or international address; P.O. boxes, virtual addresses, mail centers and registered agent addresses are not accepted. Each beneficial owner gives the physical address where they live.",
           "source": "https://support.mercury.com/hc/en-us/articles/28769699533588-Company-address-requirements",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-31"
         },
         {
           "label": "Prohibited industries",
           "value": "Money services businesses and crypto exchanges, adult entertainment, cannabis, internet gambling, and trusts. Accounts hold fiat currency only.",
           "source": "https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-31"
         },
         {
           "label": "Receiving non-USD wires",
           "value": "USD accounts only. Receives international wires in 139 non-USD currencies, converted to USD on arrival. Column N.A. converts at the mid-market rate; Choice Financial Group uses intermediary banks that typically add a 2% to 3% markup. Mercury fee for receiving international wires: unknown (not listed on the pricing page).",
           "source": "https://support.mercury.com/hc/en-us/articles/34750478414740-Receiving-non-USD-payments",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-31"
         },
         {
           "label": "Sending non-USD wires",
@@ -3424,7 +3590,19 @@
           "label": "Founders in Canada",
           "value": "Canada is not on Mercury's prohibited countries list. The company must still be formed and registered in the US or a US territory; a Canadian-only company does not qualify.",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
-          "checkedOn": "2026-12-20"
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "label": "Application information",
+          "value": "Business legal name, industry and description, physical operating address, source of funds, current or planned US operations, business documents, and the physical residential address of each beneficial owner.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "label": "Full list of prohibited countries",
+          "value": "Afghanistan, Albania, Angola, Bangladesh, Belarus, Bhutan, Bosnia and Herzegovina, Burkina Faso, Burundi, Cambodia, Cameroon, Central African Republic, Democratic Republic of the Congo, Republic of the Congo, Croatia, Eritrea, Gambia, Haiti, Indonesia, Iraq, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Maldives, Mali, Mozambique, Myanmar, Nepal, Nicaragua, Nigeria, Pakistan, Palestine, Philippines, Russia, Somalia, South Sudan, Sudan, Syria, Ukraine, Uzbekistan, Vanuatu, Venezuela, Vietnam, Yemen and Zimbabwe.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
+          "checkedOn": "2026-12-31"
         }
       ],
       "sellerCountries": {

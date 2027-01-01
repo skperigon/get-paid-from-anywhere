@@ -87,3 +87,4 @@ A merchant of record sells to your customer for you and pays you out, so you do 
 - [Stripe supported countries and fees](/provider/stripe/)
 - [StartGlobal provider page](/provider/startglobal/)
 - [doola vs Stripe Atlas for non-US founders](/compare/doola-vs-stripe-atlas/)
+- [Mercury for non-US residents: eligibility, documents and countries](/guides/mercury-for-non-us-residents/)

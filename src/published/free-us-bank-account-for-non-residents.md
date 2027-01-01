@@ -19,7 +19,7 @@ sources:
   - "https://wise.com/help/articles/2810318/can-i-get-usd-account-details"
 faqs:
   - q: "Is there a free US business bank account for non-residents?"
-    a: "Several accounts have a $0 base plan. On 2026-12-01, Mercury, Relay Starter and Airwallex Explore listed no monthly fee and no minimum balance. Wise Business is free to register but listed a one-time 31 USD fee for account details. All of them need a US company, and each has its own rules on where owners live. Transfers and currency conversion can still cost money."
+    a: "Several accounts have a $0 base plan. On 2026-12-01, Mercury, Relay Starter and Airwallex Explore listed no monthly fee and no minimum balance. As of 2026-12-31, Airwallex Explore costs $29 per month unless you hold $10,000. Wise Business is free to register but listed a one-time 31 USD fee for account details. All of them need a US company, and each has its own rules on where owners live. Transfers and currency conversion can still cost money."
   - q: "Which one is cheapest for receiving money from abroad?"
     a: "It depends on how the money arrives. Relay listed $0 for receiving domestic and international wires. Mercury listed free ACH and domestic wires both ways, but its pricing page does not list a fee for receiving international wires, so that is unknown. Wise charged 6.11 USD per incoming USD wire or Swift payment and nothing for domestic USD payments. Airwallex's pricing page does not list receiving fees, so those are unknown."
   - q: "Do these accounts have a minimum balance?"
@@ -40,7 +40,7 @@ This page is not legal, tax or banking advice. Some provider links on this site 
 | --- | --- | --- | --- | --- | --- |
 | [Mercury](/provider/mercury/) | $0 | None | None | ACH and domestic wires free. International wires in: unknown | [Pricing](https://mercury.com/pricing) |
 | [Relay](/provider/relay/) | $0 (Starter) | None | None listed | ACH, domestic wires and international wires $0 | [Pricing](https://relayfi.com/pricing) |
-| [Airwallex](/provider/airwallex/) | $0 (Explore) | None | None | Unknown. Not listed on the pricing page | [Pricing](https://www.airwallex.com/us/pricing) |
+| [Airwallex](/provider/airwallex/) | $0 or $29 (Explore, checked 2026-12-31) | $10,000 for $0 monthly fee | None listed | Unknown. Not listed on the pricing page | [Pricing](https://www.airwallex.com/us/pricing) |
 | [Wise Business](/provider/wise-business/) | No monthly fee listed | None (holding money is free) | 31 USD one time for account details | Domestic USD free. USD wire or Swift 6.11 USD each | [Pricing](https://wise.com/us/pricing/business) |
 
 Mercury, Relay and Airwallex are fintech companies that work with partner banks. Wise is a money services business, and it says its USD account details are not a bank account.
@@ -74,7 +74,7 @@ Who can open: Relay's [prohibited countries page](https://relayfi.com/hc/en-us/a
 
 ## Airwallex
 
-Airwallex's [US pricing page](https://www.airwallex.com/us/pricing) lists the Explore plan at $0 per user a month, with up to 10 free spend users, and Grow at $12 per user a month plus a platform fee. The monthly fee is charged per business legal entity. Its [business account page](https://www.airwallex.com/en-us/business-account/borderless-cash) says there is no monthly fee, no setup fee and no minimum balance.
+Airwallex's [US pricing page](https://www.airwallex.com/us/pricing), checked 2026-12-31, lists the Explore plan at $0 per month with a $10,000 minimum balance and $29 per month otherwise, with up to 5 free Spend users. Grow costs $12 per active Spend user a month plus a platform fee. Its [business account page](https://www.airwallex.com/en-us/business-account/borderless-cash) says there is no monthly fee, no setup fee and no minimum balance.
 
 Transaction fees still apply. Conversion is 0.5% above interbank rates for major currencies and 1% for others. Swift transfers are $15 to $25 each. The pricing page lists free batch transfers to 120+ countries. We did not find a fee for receiving money on the pricing page, so that is unknown.
 
@@ -100,3 +100,5 @@ The account can be free, but you need a US company first, and that is not. State
 For eligibility, documents and country lists side by side, see [US bank account for a non-resident LLC](/guides/us-bank-account-for-non-resident-llc/).
 
 If you still need to form a US company, see [doola pricing and plans](/provider/doola/).
+
+If you receive payments from international clients without a US company, see [Payoneer fees and supported countries](/provider/payoneer/).
