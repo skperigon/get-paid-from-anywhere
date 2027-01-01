@@ -1,7 +1,7 @@
 ---
 order: 316
 idea: 316
-status: ready
+status: published
 path: "compare/stripe-atlas-vs-zenbusiness"
 title: "Stripe Atlas vs ZenBusiness for Non-US Founders (2026): Costs"
 h1: "Stripe Atlas vs ZenBusiness for non-US founders"
