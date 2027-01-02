@@ -64,6 +64,6 @@ Stripe's global page says you can incorporate a US company from anywhere with St
 3. If a merchant of record lists Vietnam, open an account there first. It is the fastest route.
 4. If none does, or you sell services, plan the US company route and price it.
 
-This page is information, not legal, tax or financial advice. See all the options on the [Stripe alternatives](/stripe-alternatives/) hub.
-
 Before integrating, see the [full list of Dodo Payments supported countries](/guides/dodo-payments-supported-countries/), including its rules for government IDs.
+
+This page is information, not legal, tax or financial advice. See all the options on the [Stripe alternatives](/stripe-alternatives/) hub.

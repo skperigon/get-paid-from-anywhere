@@ -64,4 +64,6 @@ Stripe's global page says you can incorporate a US company from anywhere with St
 3. If a merchant of record lists Turkey, open an account there first. It is the fastest route.
 4. If none does, or you sell services, plan the US company route and price it.
 
+See the [full list of Dodo Payments supported countries](/guides/dodo-payments-supported-countries/) and how Dodo checks a seller's government ID.
+
 This page is information, not legal, tax or financial advice. See all the options on the [Stripe alternatives](/stripe-alternatives/) hub.
