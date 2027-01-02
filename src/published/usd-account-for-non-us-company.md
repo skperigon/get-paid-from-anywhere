@@ -105,3 +105,4 @@ Forming a US company does not guarantee approval at Mercury, Relay or Stripe. Sp
 - [Stripe Atlas alternatives](/guides/stripe-atlas-alternatives/)
 - [Wyoming vs Delaware LLC for non-residents](/guides/wyoming-vs-delaware-llc-for-non-residents/)
 - [All providers compared](/providers/)
+- [Mercury for Canadians and alternatives for Canadian companies](/guides/mercury-for-canadians/)

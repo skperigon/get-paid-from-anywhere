@@ -198,3 +198,4 @@ Some provider links on this site are affiliate links. They are marked, and the [
 - [Receive international payments in Pakistan](/guides/receive-international-payments-pakistan/)
 - [Dodo Payments supported countries](/guides/dodo-payments-supported-countries/)
 - [Moving off Lemon Squeezy: alternatives](/guides/lemon-squeezy-alternatives/)
+- [Mercury for Canadians: eligibility, addresses and CAD wire fees](/guides/mercury-for-canadians/)

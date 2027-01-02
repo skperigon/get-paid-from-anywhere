@@ -109,6 +109,12 @@
           "value": "Stripe's global page offers Stripe Treasury with stablecoins, accessible from the USA and 100+ other countries, and says payments are not supported yet. It also points to Stripe Atlas to form a US company.",
           "source": "https://stripe.com/global",
           "checkedOn": "2026-12-18"
+        },
+        {
+          "label": "Canada card pricing",
+          "value": "2.9% + CA$0.30 per successful domestic card transaction, plus 0.5% for manually entered cards, 0.8% for international cards and 2% if currency conversion is required.",
+          "source": "https://stripe.com/en-ca/pricing/local-payment-methods",
+          "checkedOn": "2027-01-01"
         }
       ],
       "sellerCountries": {
@@ -656,19 +662,19 @@
           "label": "Setup fee",
           "value": "$500 one-time. Stripe says this includes Delaware filing fees, next-day incorporation, IRS EIN filing, Cooley-designed documents, founder equity issuance, 83(b) election filing and the first year of registered agent service.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Registered agent after year one",
           "value": "$100 per year after the first year.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "State",
           "value": "Delaware only, as an LLC or a C corporation (including C-Corp subsidiaries).",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Banking and perks",
@@ -680,25 +686,25 @@
           "label": "Non-US founders",
           "value": "Stripe says founders from anywhere in the world can use Atlas to form a US company in Delaware, without being a US citizen or resident, and without a US address or Social Security number. Stripe notes that US contact and tax information can speed up tax ID processing and may be required for some banking and Stripe services.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "EIN timing",
           "value": "One to two business days with a US Social Security number, US company address and US phone number. Without all three, it can take several weeks.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Ongoing Delaware costs",
           "value": "Delaware C corporations separately pay an annual report fee and franchise tax, and Delaware LLCs pay an annual tax. The company is also responsible for applicable federal and state tax filings.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Incorporation time",
           "value": "The application takes less than 10 minutes, and most companies are incorporated within one business day.",
           "source": "https://stripe.com/atlas",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         }
       ],
       "sellerCountries": {
@@ -1180,7 +1186,7 @@
           "label": "Seller countries",
           "value": "118 countries and territories where Polar can pay out through Stripe Connect Express, per Polar's supported countries list. Polar's FAQ says this works in places where Stripe Payments is unavailable or invite-only, such as India and Pakistan.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Fees",
@@ -1290,493 +1296,493 @@
           "status": "listed",
           "note": "India is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "pakistan": {
           "status": "listed",
           "note": "Pakistan is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "nigeria": {
           "status": "listed",
           "note": "Nigeria is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "bangladesh": {
           "status": "listed",
           "note": "Bangladesh is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "brazil": {
           "status": "not-listed",
           "note": "Brazil is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "uae": {
           "status": "listed",
           "note": "The UAE is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "israel": {
           "status": "listed",
           "note": "Israel is on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "morocco": {
           "status": "not-listed",
           "note": "Morocco is not on Polar's supported payout list. It was listed when checked on 2026-11-02.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "kenya": {
           "status": "listed",
           "note": "Kenya is on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "egypt": {
           "status": "listed",
           "note": "Egypt is on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "indonesia": {
           "status": "listed",
           "note": "Indonesia is on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "philippines": {
           "status": "listed",
           "note": "The Philippines is on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "south-africa": {
           "status": "listed",
           "note": "South Africa is on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "nepal": {
           "status": "not-listed",
           "note": "Nepal is not on Polar's payout country list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "jamaica": {
           "status": "listed",
           "note": "Jamaica is on Polar's payout country list (Stripe Connect Express).",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "serbia": {
           "status": "listed",
           "note": "Serbia is on Polar's payout country list (Stripe Connect Express).",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "uruguay": {
           "status": "listed",
           "note": "Uruguay is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "armenia": {
           "status": "listed",
           "note": "Armenia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "uzbekistan": {
           "status": "listed",
           "note": "Uzbekistan is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "saudi-arabia": {
           "status": "listed",
           "note": "Saudi Arabia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "dominican-republic": {
           "status": "listed",
           "note": "Dominican Republic is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "tunisia": {
           "status": "listed",
           "note": "Tunisia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "paraguay": {
           "status": "listed",
           "note": "Paraguay is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "guatemala": {
           "status": "listed",
           "note": "Guatemala is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "panama": {
           "status": "listed",
           "note": "Panama is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "albania": {
           "status": "listed",
           "note": "Albania is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "bahrain": {
           "status": "listed",
           "note": "Bahrain is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "qatar": {
           "status": "listed",
           "note": "Qatar is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "oman": {
           "status": "listed",
           "note": "Oman is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "jordan": {
           "status": "listed",
           "note": "Jordan is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "georgia": {
           "status": "not-listed",
           "note": "Georgia is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "moldova": {
           "status": "listed",
           "note": "Moldova is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "el-salvador": {
           "status": "listed",
           "note": "El Salvador is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "bolivia": {
           "status": "listed",
           "note": "Bolivia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "honduras": {
           "status": "not-listed",
           "note": "Honduras is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "azerbaijan": {
           "status": "listed",
           "note": "Azerbaijan is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "mongolia": {
           "status": "listed",
           "note": "Mongolia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "bosnia-and-herzegovina": {
           "status": "listed",
           "note": "Bosnia and Herzegovina is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "north-macedonia": {
           "status": "listed",
           "note": "North Macedonia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "tanzania": {
           "status": "listed",
           "note": "Tanzania is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "rwanda": {
           "status": "listed",
           "note": "Rwanda is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "ethiopia": {
           "status": "listed",
           "note": "Ethiopia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "cambodia": {
           "status": "listed",
           "note": "Cambodia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "mauritius": {
           "status": "listed",
           "note": "Mauritius is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "botswana": {
           "status": "listed",
           "note": "Botswana is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "guyana": {
           "status": "listed",
           "note": "Guyana is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "bahamas": {
           "status": "listed",
           "note": "The Bahamas is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "bhutan": {
           "status": "listed",
           "note": "Bhutan is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "brunei": {
           "status": "listed",
           "note": "Brunei is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "antigua-and-barbuda": {
           "status": "listed",
           "note": "Antigua and Barbuda is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "saint-lucia": {
           "status": "listed",
           "note": "Saint Lucia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "trinidad-and-tobago": {
           "status": "listed",
           "note": "Trinidad and Tobago is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "taiwan": {
           "status": "listed",
           "note": "Taiwan is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "kuwait": {
           "status": "listed",
           "note": "Kuwait is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "namibia": {
           "status": "listed",
           "note": "Namibia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "senegal": {
           "status": "listed",
           "note": "Senegal is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "mozambique": {
           "status": "listed",
           "note": "Mozambique is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "algeria": {
           "status": "listed",
           "note": "Algeria is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "south-korea": {
           "status": "listed",
           "note": "South Korea is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "iceland": {
           "status": "listed",
           "note": "Iceland is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "macao": {
           "status": "listed",
           "note": "Macao is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "laos": {
           "status": "listed",
           "note": "Laos is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "benin": {
           "status": "listed",
           "note": "Benin is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "madagascar": {
           "status": "listed",
           "note": "Madagascar is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "angola": {
           "status": "listed",
           "note": "Angola is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "gabon": {
           "status": "listed",
           "note": "Gabon is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "gambia": {
           "status": "listed",
           "note": "Gambia is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "niger": {
           "status": "listed",
           "note": "Niger is on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "zambia": {
           "status": "not-listed",
           "note": "Zambia is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "montenegro": {
           "status": "not-listed",
           "note": "Montenegro is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "uganda": {
           "status": "not-listed",
           "note": "Uganda is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "kyrgyzstan": {
           "status": "not-listed",
           "note": "Kyrgyzstan is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "maldives": {
           "status": "not-listed",
           "note": "The Maldives is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "barbados": {
           "status": "not-listed",
           "note": "Barbados is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "fiji": {
           "status": "not-listed",
           "note": "Fiji is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "seychelles": {
           "status": "not-listed",
           "note": "Seychelles is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "kosovo": {
           "status": "not-listed",
           "note": "Kosovo is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "suriname": {
           "status": "not-listed",
           "note": "Suriname is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "malawi": {
           "status": "not-listed",
           "note": "Malawi is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "togo": {
           "status": "not-listed",
           "note": "Togo is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "burkina-faso": {
           "status": "not-listed",
           "note": "Burkina Faso is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "grenada": {
           "status": "not-listed",
           "note": "Grenada is not on Polar's supported payout list.",
           "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         }
       },
       "seo": {
@@ -1994,43 +2000,43 @@
           "label": "Eligibility rule",
           "value": "Individuals: country of government ID. Entities: incorporation country plus the ID country of every director and beneficial owner. Dodo says registering a company in a supported country does not by itself make you eligible.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Grandfathered countries",
           "value": "Since March 23, 2026, merchants from Bangladesh, Egypt, Equatorial Guinea, Eritrea, Marshall Islands, Micronesia, Morocco, Nauru, Nigeria, Tuvalu and Ukraine who joined before the change are kept. New merchants from these countries are not eligible.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "What does not count",
           "value": "Dodo says tax residence, a residence permit and a local bank account are helpful but do not replace a government ID issued by a listed country. If a director or beneficial owner can only verify with an ID from an unlisted country, the account cannot be onboarded.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Accepted countries count",
           "value": "177 countries and territories on the accepted list. Dodo says payouts are only available in listed countries and the list changes in line with FATF, OFAC, UN and EU AML/CFT directives.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Fees",
           "value": "4% + 40 cents for US domestic cards and wallets, plus 1.5% for international cards and APMs and 0.5% for subscriptions, addons and usage-based billing. India domestic INR: 4% + 15 cents. PayPal and BNPL add 3%.",
           "source": "https://dodopayments.com/pricing",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Other fees",
           "value": "Disputes $30. Refunds $1. USD SWIFT payouts: the pricing page lists \"applicable bank charges\" and no fixed amount.",
           "source": "https://dodopayments.com/pricing",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Payout fees",
           "value": "Standard payouts free, with a $5 fee if the payout is under $1,000. Standard FX on non-USD settlements. USD SWIFT payouts: the pricing page lists \"applicable bank charges\" and no fixed amount.",
           "source": "https://dodopayments.com/pricing",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Bank debits",
@@ -2066,7 +2072,7 @@
           "label": "Recovery and dispute prevention",
           "value": "Abandoned cart recovery, subscription dunning and payment retries are free to enable, with 5% charged on recovered revenue. Visa RDR $18 per dispute, Ethoca alerts $27 per alert, dispute deflections $15 each when a dispute is deflected.",
           "source": "https://dodopayments.com/pricing",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "India domestic rate",
@@ -2079,6 +2085,12 @@
           "value": "Twice a month by default, on the 4th and 18th. Higher-volume businesses can request weekly payouts; some higher-risk businesses may be paid monthly. Default minimum payout $100, adjustable down to $50. Funds typically arrive 3-5 business days after initiation.",
           "source": "https://docs.dodopayments.com/features/payouts/payout-structure",
           "checkedOn": "2026-12-28"
+        },
+        {
+          "label": "Full list of accepted countries",
+          "value": "Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Armenia, Aruba, Australia, Austria, Azerbaijan, Bahamas, Bahrain, Barbados, Belgium, Belize, Benin, Bermuda, Bhutan, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, British Virgin Islands, Brunei Darussalam, Bulgaria, Burkina Faso, Cabo Verde, Cambodia, Canada, Cayman Islands, Chile, China, Colombia, Comoros, Cook Islands, Costa Rica, Croatia, Curacao, Cyprus, Czech Republic, Denmark, Djibouti, Dominica, Dominican Republic, Ecuador, El Salvador, Estonia, Eswatini, Ethiopia, Falkland Islands, Faroe Islands, Fiji, Finland, France, French Polynesia, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Grenada, Guam, Guatemala, Guernsey, Guinea, Guinea-Bissau, Guyana, Honduras, Hong Kong, Hungary, Iceland, India, Indonesia, Ireland, Isle of Man, Israel, Italy, Jamaica, Japan, Jersey, Jordan, Kazakhstan, Kiribati, Kyrgyzstan, Latvia, Lesotho, Liberia, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Mauritania, Mauritius, Mexico, Moldova, Monaco, Mongolia, Montenegro, Montserrat, Mozambique, Namibia, Nepal, Netherlands, New Caledonia, New Zealand, Niger, North Macedonia, Norway, Oman, Palau, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Puerto Rico, Qatar, Republic of Korea, Romania, Rwanda, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Singapore, Sint Maarten, Slovakia, Slovenia, Solomon Islands, South Africa, Spain, Sri Lanka, Suriname, Sweden, Switzerland, Taiwan, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo, Tonga, Trinidad and Tobago, Tunisia, Türkiye, Turkmenistan, Turks and Caicos Islands, Uganda, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vanuatu, Vietnam, Virgin Islands, Wallis and Futuna, Zambia, Zimbabwe.",
+          "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+          "checkedOn": "2027-01-01"
         }
       ],
       "sellerCountries": {
@@ -2086,511 +2098,511 @@
           "status": "listed",
           "note": "India is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2027-01-01"
         },
         "pakistan": {
           "status": "not-listed",
           "note": "Pakistan is not on Dodo's accepted countries list. Dodo says payouts are only available in listed countries.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2027-01-01"
         },
         "nigeria": {
           "status": "grandfathered-only",
           "note": "Existing merchants from before March 23, 2026 are kept. New Nigerian merchants are not eligible.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2027-01-01"
         },
         "bangladesh": {
           "status": "grandfathered-only",
           "note": "Existing merchants from before March 23, 2026 are kept. New Bangladeshi merchants are not eligible.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-29"
+          "checkedOn": "2027-01-01"
         },
         "brazil": {
           "status": "listed",
           "note": "Brazil is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2027-01-01"
         },
         "uae": {
           "status": "listed",
           "note": "The UAE is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2027-01-01"
         },
         "israel": {
           "status": "listed",
           "note": "Israel is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2027-01-01"
         },
         "morocco": {
           "status": "grandfathered-only",
           "note": "Morocco is on Dodo's grandfathered list: merchants from before March 23, 2026 are kept, new Moroccan merchants are not eligible.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2027-01-01"
         },
         "kenya": {
           "status": "not-listed",
           "note": "Kenya is not on Dodo Payments' accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2027-01-01"
         },
         "egypt": {
           "status": "grandfathered-only",
           "note": "Egypt is grandfathered: existing merchants stay, new merchants are not eligible.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2027-01-01"
         },
         "nepal": {
           "status": "listed",
           "note": "Nepal is on Dodo Payments' accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2027-01-01"
         },
         "indonesia": {
           "status": "listed",
           "note": "Indonesia is on Dodo Payments' accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2027-01-01"
         },
         "philippines": {
           "status": "listed",
           "note": "The Philippines is on Dodo Payments' accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2027-01-01"
         },
         "south-africa": {
           "status": "listed",
           "note": "South Africa is on Dodo Payments' accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2027-01-01"
         },
         "jamaica": {
           "status": "listed",
           "note": "Jamaica is on Dodo Payments' accepted countries list. Eligibility follows the country of your government ID.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2027-01-01"
         },
         "serbia": {
           "status": "listed",
           "note": "Serbia is on Dodo Payments' accepted countries list. Eligibility follows the country of your government ID.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-11-23"
+          "checkedOn": "2027-01-01"
         },
         "uruguay": {
           "status": "listed",
           "note": "Uruguay is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-04"
+          "checkedOn": "2027-01-01"
         },
         "armenia": {
           "status": "listed",
           "note": "Armenia is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-04"
+          "checkedOn": "2027-01-01"
         },
         "uzbekistan": {
           "status": "listed",
           "note": "Uzbekistan is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-04"
+          "checkedOn": "2027-01-01"
         },
         "saudi-arabia": {
           "status": "listed",
           "note": "Saudi Arabia is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-04"
+          "checkedOn": "2027-01-01"
         },
         "dominican-republic": {
           "status": "listed",
           "note": "Dominican Republic is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-04"
+          "checkedOn": "2027-01-01"
         },
         "tunisia": {
           "status": "listed",
           "note": "Tunisia is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-04"
+          "checkedOn": "2027-01-01"
         },
         "paraguay": {
           "status": "listed",
           "note": "Paraguay is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-05"
+          "checkedOn": "2027-01-01"
         },
         "guatemala": {
           "status": "listed",
           "note": "Guatemala is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-05"
+          "checkedOn": "2027-01-01"
         },
         "panama": {
           "status": "listed",
           "note": "Panama is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-05"
+          "checkedOn": "2027-01-01"
         },
         "albania": {
           "status": "listed",
           "note": "Albania is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-05"
+          "checkedOn": "2027-01-01"
         },
         "bahrain": {
           "status": "listed",
           "note": "Bahrain is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-05"
+          "checkedOn": "2027-01-01"
         },
         "qatar": {
           "status": "listed",
           "note": "Qatar is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-05"
+          "checkedOn": "2027-01-01"
         },
         "oman": {
           "status": "listed",
           "note": "Oman is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2027-01-01"
         },
         "jordan": {
           "status": "listed",
           "note": "Jordan is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2027-01-01"
         },
         "georgia": {
           "status": "listed",
           "note": "Georgia is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2027-01-01"
         },
         "moldova": {
           "status": "listed",
           "note": "Moldova is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2027-01-01"
         },
         "el-salvador": {
           "status": "listed",
           "note": "El Salvador is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2027-01-01"
         },
         "bolivia": {
           "status": "listed",
           "note": "Bolivia is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-06"
+          "checkedOn": "2027-01-01"
         },
         "honduras": {
           "status": "listed",
           "note": "Honduras is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-07"
+          "checkedOn": "2027-01-01"
         },
         "azerbaijan": {
           "status": "listed",
           "note": "Azerbaijan is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-07"
+          "checkedOn": "2027-01-01"
         },
         "mongolia": {
           "status": "listed",
           "note": "Mongolia is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-07"
+          "checkedOn": "2027-01-01"
         },
         "bosnia-and-herzegovina": {
           "status": "listed",
           "note": "Bosnia and Herzegovina is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-08"
+          "checkedOn": "2027-01-01"
         },
         "north-macedonia": {
           "status": "listed",
           "note": "North Macedonia is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-08"
+          "checkedOn": "2027-01-01"
         },
         "tanzania": {
           "status": "listed",
           "note": "Tanzania is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-08"
+          "checkedOn": "2027-01-01"
         },
         "rwanda": {
           "status": "listed",
           "note": "Rwanda is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-08"
+          "checkedOn": "2027-01-01"
         },
         "ethiopia": {
           "status": "listed",
           "note": "Ethiopia is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-08"
+          "checkedOn": "2027-01-01"
         },
         "cambodia": {
           "status": "listed",
           "note": "Cambodia is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-08"
+          "checkedOn": "2027-01-01"
         },
         "mauritius": {
           "status": "listed",
           "note": "Mauritius is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-09"
+          "checkedOn": "2027-01-01"
         },
         "botswana": {
           "status": "listed",
           "note": "Botswana is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-09"
+          "checkedOn": "2027-01-01"
         },
         "guyana": {
           "status": "listed",
           "note": "Guyana is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-09"
+          "checkedOn": "2027-01-01"
         },
         "bahamas": {
           "status": "listed",
           "note": "The Bahamas is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-09"
+          "checkedOn": "2027-01-01"
         },
         "bhutan": {
           "status": "listed",
           "note": "Bhutan is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-09"
+          "checkedOn": "2027-01-01"
         },
         "brunei": {
           "status": "listed",
           "note": "Brunei is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-09"
+          "checkedOn": "2027-01-01"
         },
         "antigua-and-barbuda": {
           "status": "listed",
           "note": "Antigua and Barbuda is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-10"
+          "checkedOn": "2027-01-01"
         },
         "saint-lucia": {
           "status": "listed",
           "note": "Saint Lucia is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-10"
+          "checkedOn": "2027-01-01"
         },
         "trinidad-and-tobago": {
           "status": "listed",
           "note": "Trinidad and Tobago is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-10"
+          "checkedOn": "2027-01-01"
         },
         "taiwan": {
           "status": "listed",
           "note": "Taiwan is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-11"
+          "checkedOn": "2027-01-01"
         },
         "kuwait": {
           "status": "not-listed",
           "note": "Kuwait is not on Dodo's accepted countries list. Dodo says payouts are only available in listed countries.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-11"
+          "checkedOn": "2027-01-01"
         },
         "namibia": {
           "status": "listed",
           "note": "Namibia is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-11"
+          "checkedOn": "2027-01-01"
         },
         "senegal": {
           "status": "listed",
           "note": "Senegal is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-11"
+          "checkedOn": "2027-01-01"
         },
         "mozambique": {
           "status": "listed",
           "note": "Mozambique is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-11"
+          "checkedOn": "2027-01-01"
         },
         "algeria": {
           "status": "not-listed",
           "note": "Algeria is not on Dodo's accepted countries list. Dodo says payouts are only available in listed countries.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-11"
+          "checkedOn": "2027-01-01"
         },
         "south-korea": {
           "status": "listed",
           "note": "South Korea is on Dodo's accepted countries list. Dodo lists it as Republic of Korea.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-12"
+          "checkedOn": "2027-01-01"
         },
         "iceland": {
           "status": "listed",
           "note": "Iceland is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-12"
+          "checkedOn": "2027-01-01"
         },
         "macao": {
           "status": "not-listed",
           "note": "Macao is not on Dodo's accepted countries list. Dodo says payouts are only available in listed countries.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-12"
+          "checkedOn": "2027-01-01"
         },
         "laos": {
           "status": "not-listed",
           "note": "Laos is not on Dodo's accepted countries list. Dodo says payouts are only available in listed countries.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-12"
+          "checkedOn": "2027-01-01"
         },
         "benin": {
           "status": "listed",
           "note": "Benin is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-12"
+          "checkedOn": "2027-01-01"
         },
         "madagascar": {
           "status": "listed",
           "note": "Madagascar is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-12"
+          "checkedOn": "2027-01-01"
         },
         "angola": {
           "status": "not-listed",
           "note": "Angola is not on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2027-01-01"
         },
         "gabon": {
           "status": "listed",
           "note": "Gabon is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2027-01-01"
         },
         "gambia": {
           "status": "listed",
           "note": "Gambia is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2027-01-01"
         },
         "niger": {
           "status": "listed",
           "note": "Niger is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2027-01-01"
         },
         "zambia": {
           "status": "listed",
           "note": "Zambia is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2027-01-01"
         },
         "montenegro": {
           "status": "listed",
           "note": "Montenegro is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2027-01-01"
         },
         "uganda": {
           "status": "listed",
           "note": "Uganda is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2027-01-01"
         },
         "kyrgyzstan": {
           "status": "listed",
           "note": "Kyrgyzstan is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2027-01-01"
         },
         "maldives": {
           "status": "listed",
           "note": "The Maldives is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2027-01-01"
         },
         "barbados": {
           "status": "listed",
           "note": "Barbados is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2027-01-01"
         },
         "fiji": {
           "status": "listed",
           "note": "Fiji is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2027-01-01"
         },
         "seychelles": {
           "status": "listed",
           "note": "Seychelles is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2027-01-01"
         },
         "kosovo": {
           "status": "not-listed",
           "note": "Kosovo is not on Dodo's accepted countries list. Dodo says payouts are only available in listed countries.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2027-01-01"
         },
         "suriname": {
           "status": "listed",
           "note": "Suriname is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2027-01-01"
         },
         "malawi": {
           "status": "listed",
           "note": "Malawi is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2027-01-01"
         },
         "togo": {
           "status": "listed",
           "note": "Togo is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2027-01-01"
         },
         "burkina-faso": {
           "status": "listed",
           "note": "Burkina Faso is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2027-01-01"
         },
         "grenada": {
           "status": "listed",
           "note": "Grenada is on Dodo's accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2027-01-01"
         },
         "ukraine": {
           "status": "grandfathered-only",
           "note": "Ukraine is on Dodo's grandfathered list: merchants from before March 23, 2026 are kept, new Ukrainian merchants are not eligible.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2027-01-01"
         },
         "vietnam": {
           "status": "listed",
           "note": "Vietnam is on Dodo Payments' accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2027-01-01"
         },
         "turkey": {
           "status": "listed",
           "note": "Turkey (listed as Turkiye) is on Dodo Payments' accepted countries list.",
           "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2027-01-01"
         }
       }
     },
@@ -3530,13 +3542,13 @@
           "label": "Prohibited countries",
           "value": "Based on residence, not citizenship. Sanctioned: Cuba, Iran, North Korea and Russian-occupied regions of Ukraine. 48 more prohibited countries, including Bangladesh, Croatia, Indonesia, Latvia, Nepal, Nigeria, Pakistan, the Philippines, Ukraine and Vietnam. Also applies to businesses that operate or do business in those countries. Citizens of a listed country who reside elsewhere may still be eligible after review.",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
-          "checkedOn": "2026-12-31"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "International founders",
           "value": "Supports US-registered companies with founders living outside the US. Requires existing or planned US operations. Principal place of business may be US or international; registered agent, P.O. box and UPS Store addresses are not accepted.",
           "source": "https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account",
-          "checkedOn": "2026-12-31"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Monthly fee",
@@ -3554,7 +3566,7 @@
           "label": "Banking partners",
           "value": "Choice Financial Group and Column N.A., Members FDIC. Mercury is a fintech company, not an FDIC-insured bank.",
           "source": "https://mercury.com/pricing",
-          "checkedOn": "2026-12-31"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Documents",
@@ -3566,43 +3578,61 @@
           "label": "Address rules",
           "value": "Legal address must be a physical US address, not a P.O. box. Physical address can be a verifiable residential or international address; P.O. boxes, virtual addresses, mail centers and registered agent addresses are not accepted. Each beneficial owner gives the physical address where they live.",
           "source": "https://support.mercury.com/hc/en-us/articles/28769699533588-Company-address-requirements",
-          "checkedOn": "2026-12-31"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Prohibited industries",
           "value": "Money services businesses and crypto exchanges, adult entertainment, cannabis, internet gambling, and trusts. Accounts hold fiat currency only.",
           "source": "https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account",
-          "checkedOn": "2026-12-31"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Receiving non-USD wires",
           "value": "USD accounts only. Receives international wires in 139 non-USD currencies, converted to USD on arrival. Column N.A. converts at the mid-market rate; Choice Financial Group uses intermediary banks that typically add a 2% to 3% markup. Mercury fee for receiving international wires: unknown (not listed on the pricing page).",
           "source": "https://support.mercury.com/hc/en-us/articles/34750478414740-Receiving-non-USD-payments",
-          "checkedOn": "2026-12-31"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Sending non-USD wires",
           "value": "Outgoing international wires can be converted from USD to 40+ currencies, including CAD, EUR and GBP, for a 1% currency conversion fee at the mid-market rate on business days. Currencies not listed must be sent in USD.",
           "source": "https://support.mercury.com/hc/en-us/articles/28772836414228-Sending-non-USD-international-wires",
-          "checkedOn": "2026-11-28"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Founders in Canada",
           "value": "Canada is not on Mercury's prohibited countries list. The company must still be formed and registered in the US or a US territory; a Canadian-only company does not qualify.",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
-          "checkedOn": "2026-12-31"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Application information",
           "value": "Business legal name, industry and description, physical operating address, source of funds, current or planned US operations, business documents, and the physical residential address of each beneficial owner.",
           "source": "https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account",
-          "checkedOn": "2026-12-31"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Full list of prohibited countries",
           "value": "Afghanistan, Albania, Angola, Bangladesh, Belarus, Bhutan, Bosnia and Herzegovina, Burkina Faso, Burundi, Cambodia, Cameroon, Central African Republic, Democratic Republic of the Congo, Republic of the Congo, Croatia, Eritrea, Gambia, Haiti, Indonesia, Iraq, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Maldives, Mali, Mozambique, Myanmar, Nepal, Nicaragua, Nigeria, Pakistan, Palestine, Philippines, Russia, Somalia, South Sudan, Sudan, Syria, Ukraine, Uzbekistan, Vanuatu, Venezuela, Vietnam, Yemen and Zimbabwe.",
           "source": "https://support.mercury.com/hc/en-us/articles/28771710754580-Prohibited-countries",
-          "checkedOn": "2026-12-31"
+          "checkedOn": "2027-01-01"
+        },
+        {
+          "label": "Minimum age",
+          "value": "Anyone listed as a beneficial owner and/or team member on the account must be 18 years of age or older.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28770467511060-Eligibility-and-requirements-for-opening-a-Mercury-account",
+          "checkedOn": "2027-01-01"
+        },
+        {
+          "label": "International wire timing",
+          "value": "USD and non-USD international wires are listed as taking 1 to 3 business days.",
+          "source": "https://mercury.com/pricing",
+          "checkedOn": "2027-01-01"
+        },
+        {
+          "label": "Weekend and holiday exchange rates",
+          "value": "On available business days, funds are exchanged at the current mid-market rate. On weekends and holidays, Mercury uses the cached rate from the previous business day.",
+          "source": "https://support.mercury.com/hc/en-us/articles/28772836414228-Sending-non-USD-international-wires",
+          "checkedOn": "2027-01-01"
         }
       ],
       "sellerCountries": {
@@ -3872,13 +3902,13 @@
           "label": "Starter plan",
           "value": "$297 per year plus state fees. Includes LLC or C Corp formation, EIN, operating agreement or corporate bylaws, registered agent service and a US business address.",
           "source": "https://help.doola.com/what-is-doola-starter-plan-",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Bank account help",
           "value": "Starter includes guidance to apply for a US bank account through Mercury.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Other plans",
@@ -3890,7 +3920,7 @@
           "label": "Non-US founders",
           "value": "doola says you do not need to be a US citizen and that it serves 175+ countries.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Formation time",
@@ -3902,13 +3932,13 @@
           "label": "Tax filing and annual reports",
           "value": "The comparison table on doola's pricing page marks annual state report filing and business IRS tax filings as not included in Starter. Tax and Compliance includes federal and state tax filing and a 1:1 tax consultation.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-28"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "State fees",
           "value": "State fees vary by state and are not included in doola's plans. doola says they are paid directly to the state through doola.",
           "source": "https://www.doola.com/pricing/",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Billing",
@@ -4238,7 +4268,13 @@
           "label": "Non-US founders",
           "value": "ZenBusiness says non-US citizens can form and own a US LLC, including foreign individuals and companies, and that you do not need a visa or a particular immigration status to form or own one.",
           "source": "https://www.zenbusiness.com/llc-for-non-us-residents/",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
+        },
+        {
+          "label": "Annual report filings",
+          "value": "Pro and Premium include state-required annual report filings and up to 2 amendments per year.",
+          "source": "https://www.zenbusiness.com/pricing-formation-plans/",
+          "checkedOn": "2027-01-01"
         }
       ],
       "sellerCountries": {}
@@ -4302,19 +4338,19 @@
           "label": "LLC formation",
           "value": "$399 one-time, with all state and government fees included. Includes a name check, state filing, the first year of registered agent service and help opening a US business bank account.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Registered agent after year one",
           "value": "$99 per year.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Ongoing compliance",
           "value": "Pay as you go: state annual report $299 per year, bookkeeping priced by transaction volume, federal tax filing priced by revenue. Or Managed LLC at $149 per month, which covers registered agent, annual reports, bookkeeping and federal tax filing. Formation is billed separately.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Delaware C Corp",
@@ -4332,25 +4368,25 @@
           "label": "EIN",
           "value": "Not stated. The pricing and LLC formation pages do not list an EIN as part of the $399 formation (unknown).",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "US business address",
           "value": "Sold separately. US Mailing Address is $9.99 per month or $99 per year with 10 scanned mails a year, extra mail $2.99 each, or $299 per year for unlimited mail.",
           "source": "https://startglobal.co/pricing/",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Bank account help",
           "value": "Included with formation. StartGlobal says it guides you to remote providers such as Mercury, Wise, Bluevine or Lili, depending on where you live.",
           "source": "https://startglobal.co/llc-formation/business-bank-account/",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Non-US founders",
           "value": "StartGlobal says you do not need US citizenship, residency, an SSN or a visa, and that it serves founders from 150+ countries.",
           "source": "https://startglobal.co/llc-formation/",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Excluded countries",
@@ -4362,7 +4398,7 @@
           "label": "Founder requirements",
           "value": "StartGlobal says all you need to form an LLC is a valid ID and basic business information, and that no US visit is required.",
           "source": "https://startglobal.co/llc-formation/",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         },
         {
           "label": "Operating agreement",
@@ -4374,7 +4410,7 @@
           "label": "Refunds",
           "value": "The LLC page advertises a 100% refund. The terms say an LLC formation service fee is refunded only if requested before formation documents are submitted to the state; after submission, no refund is available. The terms also describe state filing fees as separate from service fees, while the pricing page says the $399 price includes them.",
           "source": "https://startglobal.co/terms/",
-          "checkedOn": "2026-12-30"
+          "checkedOn": "2027-01-01"
         }
       ],
       "sellerCountries": {},
