@@ -1,7 +1,7 @@
 ---
 order: 317
 idea: 317
-status: ready
+status: published
 path: "compare/doola-vs-zenbusiness"
 title: "doola vs ZenBusiness for Non-US Founders (2027): LLC Costs"
 h1: "doola vs ZenBusiness for non-US founders"
